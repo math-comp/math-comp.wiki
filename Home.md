@@ -6,5 +6,5 @@ An umbrella/show-case to foster MC related projects and MC itself.
 
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
-- Gotchas
+- [[Gotchas|gotchas]]
 - [[Good practices|good practices]]
