@@ -6,5 +6,10 @@ An umbrella/show-case to foster MC related projects and MC itself.
 
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
-- Gotchas
+
+# Tips
+
 - [[Good practices|good practices]]
+- Gotchas
+
+# Using the Mathematical Components libraries
