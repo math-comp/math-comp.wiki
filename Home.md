@@ -1,10 +1,18 @@
 # The Math Comp github organization
 
-An umbrella/show-case to foster MC related projects and MC itself.
+The aim of the organisation is to foster projects that are related to or built on the Mathematical Components libraries. 
+
+The present wiki is devoted to the tips and tricks that help installing and using the libraries: teaching material, comments from users, extended documentation... Feel free to contribute! Writing permission is however loosely moderated (we try to ban robots): in order to get it, just contact 
+<a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr">the admins</a>.
 
 # Getting Started
 
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
-- [[Gotchas|gotchas]]
+
+# Tips
+
 - [[Good practices|good practices]]
+- [[Gotchas|gotchas]]
+
+# Using the Libraries
