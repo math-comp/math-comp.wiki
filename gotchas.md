@@ -9,13 +9,13 @@
   lemma
 
   ```
-  apply (ifP idP).
+  apply (iffP idP).
   ```
 
-- This works with more complicated reflexion lemmas, for example:
+- This works with more complicated reflexion lemmas than ``idP`` , for example:
 
   ```
-  reflect (forall s1, s1 \in P1 -> ...) [forall (x | x \in E), ...]
+  reflect (forall x, x \in E -> ...) [forall (x | x \in E), ...]
   ```
 
   is proved using:
@@ -24,7 +24,7 @@
   apply (iffP forall_inP)
   ```
 
-- proving the equality of two booleans:
+- proving the equality of two booleans by double implications:
 
   ```
   apply/idP/idP.
