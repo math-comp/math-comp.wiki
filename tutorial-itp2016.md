@@ -6,7 +6,7 @@
 Satellite workshop of [ITP 2016](https://itp2016.inria.fr/)
 
 ### Program
- 1. *Tactic language and Boolean predicates* (09:00 - 10:30, by Enrico Tassi. [Slides](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/lesson1.html))
+ 1. *Tactic language and Boolean predicates* (09:00 - 10:30, by Enrico Tassi. [Slides](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/lesson1.html), [Basic cheatsheet](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/basic-cheatsheet.pdf), [Advanced cheatscheet](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/cheatsheet.pdf))
 
     The first lecture introduces the proof language Ssreflect, the **S**mall **s**cale **reflect**ion methodology --and in particular boolean reflection.  The Mathematical Components library indeed features some systematic formalization patterns, like for instance representing decidable predicates with their decision procedures, which departs from the style employed in other large libraries. Supported by a concise and robust language of proof commands, this formalization style has scaled up to large proofs like the one of the Odd Order Theorem.
 
