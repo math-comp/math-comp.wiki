@@ -14,11 +14,11 @@ Satellite workshop of [ITP 2016](https://itp2016.inria.fr/)
 
     The second lecture is devoted to the formalisation of iterated operations, their notations and generic theory.  "Big" operators are the first example of an algebraic theory: whenever an operation validates an interface, e.g. the Monoid laws, the Mathematical Components library provides notations for its iterated form and a comprehensive palette of lemmas to manipulate them. 
 
- 3. *Finite types and finite graphs* (14:00 - 15:30, by Yves Bertot)
+ 3. *Finite types and finite graphs* (14:00 - 15:30, by Yves Bertot [Slides](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/lesson3.html))
 
     The third lecture introduces the basic notion of finite type and its usage in the finite graphs library. This initial part of the Mathematical Components library has a low entrance barrier but can be already used to model many concrete problems expressed in terms of relations and of their transitive closure.
 
- 4. *The matrix library* (16:00 - 17:30, by Cyril Cohen)
+ 4. *The matrix library* (16:00 - 17:30, by Cyril Cohen [Slides](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/lesson4.html))
 
     The last lecture presents the matrix library.  Matrices are built using most of the concepts presented in the previous lectures and constitute the socle of the linear algebra library.  Matrices and their compact notations also provide a convenient device to model algorithms on graphs.
 
