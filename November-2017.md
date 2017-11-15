@@ -3,6 +3,7 @@
  - Emilio Gallego Arias
  - Assia Mahboubi
  - Enrico Tassi
+ - Cyril Cohen
 
 # Tentative Program 
 
