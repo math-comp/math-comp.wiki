@@ -4,6 +4,9 @@
  - Assia Mahboubi
  - Enrico Tassi
  - Cyril Cohen
+ - Laurent Théry
+ - Laurence Rideau
+ - Yves Bertot
 
 # Tentative Program 
 
