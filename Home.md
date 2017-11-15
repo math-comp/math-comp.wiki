@@ -19,4 +19,4 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 
-- [[November 21-22 2017, Sophia Antipolis|Nov17]]
+- [[November 21-22 2017, Sophia Antipolis|November 2017]]
