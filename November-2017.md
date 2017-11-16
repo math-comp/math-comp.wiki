@@ -1,12 +1,13 @@
 # Participants
  - Xavier Allamigeon
+ - Yves Bertot
+ - Cyril Cohen
  - Emilio Gallego Arias
  - Assia Mahboubi
- - Enrico Tassi
- - Cyril Cohen
- - Laurent Théry
  - Laurence Rideau
- - Yves Bertot
+ - Enrico Tassi
+ - Laurent Théry
+
 
 # Tentative Program 
 
