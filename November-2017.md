@@ -7,6 +7,7 @@
  - Laurence Rideau
  - Enrico Tassi
  - Laurent Théry
+ - Damien Rouhling
 
 
 # Tentative Program 
