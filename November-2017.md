@@ -12,9 +12,9 @@
 
 
 # Location
-Fermat F102, Inria Sophia Antipolis
-2004 route des Lucioles, 06902 Sophia Antipolis
-Inria bus stop or Templier bus stop.
+    Fermat F102, Inria Sophia Antipolis
+    2004 route des Lucioles, 06902 Sophia Antipolis
+    Inria or Templier bus stops
 https://goo.gl/maps/8YJtHAqpkm92
 
 # Tentative Program 
