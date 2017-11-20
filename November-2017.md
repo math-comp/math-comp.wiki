@@ -9,6 +9,8 @@
  - Laurent Théry
  - Damien Rouhling
 
+# Location
+Fermat F102, Inria Sophia Antipolis
 
 # Tentative Program 
 
