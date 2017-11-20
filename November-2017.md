@@ -2,13 +2,14 @@
  - Xavier Allamigeon
  - Yves Bertot
  - Cyril Cohen
+ - Maxime Dénès
  - Emilio Gallego Arias
  - Assia Mahboubi
  - Laurence Rideau
  - Enrico Tassi
  - Laurent Théry
  - Damien Rouhling
- - Maxime Dénès
+
 
 # Location
 Fermat F102, Inria Sophia Antipolis
