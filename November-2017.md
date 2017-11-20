@@ -6,9 +6,9 @@
  - Emilio Gallego Arias
  - Assia Mahboubi
  - Laurence Rideau
+ - Damien Rouhling
  - Enrico Tassi
  - Laurent Théry
- - Damien Rouhling
 
 
 # Location
