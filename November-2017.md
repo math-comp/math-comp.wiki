@@ -8,6 +8,7 @@
  - Enrico Tassi
  - Laurent Théry
  - Damien Rouhling
+ - Maxime Dénès
 
 # Location
 Fermat F102, Inria Sophia Antipolis
