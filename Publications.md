@@ -35,6 +35,10 @@ Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification o
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying Concurrent Algorithms with Histories and Subjectivity_. ESOP 2015.
 
+Emilio Gallego Arias, Pierre Jouvelot. _Adventures in the (not so) Complex Space_. The 7th Coq Workshop.
+
+Emilio Gallego Arias, Olivier Hermant, Pierre Jouvelot. _A Taste of Sound Reasoning in Faust_. Thirteenth Linux Audio Conference.
+
 # 2014 #
 
 Jónathan Heras, Ekaterina Komendantskaya:
