@@ -115,6 +115,10 @@ Aleksandar Nanevski, Anindya Banerjee and Deepak Garg. _Verification of Informat
 Kasper Svendsen, Lars Birkedal and Aleksandar Nanevski. _Partiality, State and Dependent Types_,
 International Conference on Typed Lambda Calculi and Applications (TLCA)
 
+Georges Gonthier, Beta Ziliani, Aleksandar Nanevski and Derek Dreyer,
+_How to Make Ad Hoc Proof Automation Less Ad Hoc_, 
+International Conference on Functional Programming (ICFP)
+
 # 2010 #
 
 Georges Gonthier, Assia Mahboubi, _An introduction to small scale reflection in Coq_, Journal of Formalized Reasoning
