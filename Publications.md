@@ -15,14 +15,18 @@ _Formalized linear algebra over Elementary Divisor Rings in Coq_. Logical Method
 Cyril Cohen, Boris Djalal:
 _Formalization of a newton series representation of polynomials_. CPP 
 
-Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee, Germán Andrés Delbianco: _Hoare-style Specifications as Correctness Conditions for Non-linearizable Concurrent Objects_. OOPSLA 2016.
+Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee, Germán Andrés Delbianco. _Hoare-style Specifications as Correctness Conditions for Non-linearizable Concurrent Objects_. OOPSLA 2016.
 
 Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
 _using Coq and the Ssreflect extension_, Master’s thesis.
 
 # 2015 #
 
-Emilio Jesus Gallego Arias, Olivier Hermant, Pierre Jouvelot, _Verification of Faust Signal Processing Programs in Coq_, Workshop on Coq for PL
+Emilio Jesus Gallego Arias, Olivier Hermant, Pierre Jouvelot, _Verification of Faust Signal Processing Programs in Coq_, Workshop on Coq for PL.
+
+Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification of Fine-grained Concurrent Programs_. PLDI 2015. 
+
+Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying Concurrent Algorithms with Histories and Subjectivity_. ESOP 2015.
 
 # 2014 #
 
@@ -39,6 +43,8 @@ Cyril Cohen and Anders Mörtberg, _A Coq Formalization of Finitely Presented Mod
 Anders Mörtberg, _Formalizing Refinements and Constructive Algebra in Type Theory_, PhD
 
 Evmorfia-Iro Bartzia and Pierre-Yves Strub, _A Formal Library for Elliptic Curves in the Coq Proof Assistant_, ITP
+
+Aleksandar Nanevski, Ruy Ley-Wild, Ilya Sergey and Germán Andrés Delbianco. _Communicating State Transition Systems for Fine-Grained Concurrent Resources_. ESOP 2014.
 
 # 2013 #
 Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
