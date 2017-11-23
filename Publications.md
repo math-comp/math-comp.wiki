@@ -116,6 +116,8 @@ Georges Gonthier, Assia Mahboubi, _An introduction to small scale reflection in 
 
 Thierry Coquand, Anders Mörtberg and Vincent Siles, _Coherent and Strongly Discrete Rings in Type Theory_, CPP
 
+Aleksandar Nanevski, Viktor Vafeiadis and Josh Berdine. _Structuring the Verification of Heap-Manipulating Programs_. POPL
+
 # 2009 # 
 
 Maxime Dénès, Benjamin Lesage, Yves Bertot, and Adrien Richard, _Formal proof of theorems on genetic regulatory networks_, SYNACS, IEEE.
