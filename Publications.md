@@ -25,3 +25,6 @@ _Interfacing Coq + SSReflect with GAP_. Electr. Notes Theor. Comput. Sci. 285
 
 Iain Whiteside, David Aspinall, Gudmund Grov:
 _An Essence of SSReflect_. AISC/MKM/Calculemus
+
+Reynald Affeldt, Manabu Hagiwara:
+Formalization of Shannon's Theorems in SSReflect-Coq. ITP 
