@@ -36,9 +36,9 @@ Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification o
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying Concurrent Algorithms with Histories and Subjectivity_. ESOP 2015.
 
-Emilio Gallego Arias, Pierre Jouvelot. _http://feever.fr/Papers/Coq7_submission_7.pdf_[Pdf](http://feever.fr/Papers/Coq7_submission_7.pdf). The 7th Coq Workshop.
+Emilio Gallego Arias, Pierre Jouvelot. _Adventures in the (not so)Complex Space_.[Pdf](http://feever.fr/Papers/Coq7_submission_7.pdf). The 7th Coq Workshop.
 
-Emilio Gallego Arias, Olivier Hermant, Pierre Jouvelot. _A Taste of Sound Reasoning in Faust_. Thirteenth Linux Audio Conference.
+Emilio Gallego Arias, Olivier Hermant, Pierre Jouvelot. _A Taste of Sound Reasoning in Faust_.[Pdf](http://feever.fr/Papers/lac-final-camera-ready.pdf). Thirteenth Linux Audio Conference.
 
 Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
 _Mtac: A Monad for Typed Tactic Programming in Coq_, Journal of Functional Programming (JFP)
