@@ -9,10 +9,15 @@ _Certifying Standard and Stratified Datalog Inference Engines_ in SSReflect. ITP
 
 # 2014 #
 
+Jónathan Heras, Ekaterina Komendantskaya:
+_Proof Pattern Search in Coq/SSReflect_. CoRR abs/1402.0081 
+
 # 2013 #
 Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
 _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14(4)
 
+Jónathan Heras, Ekaterina Komendantskaya:
+_Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039 
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
