@@ -110,7 +110,10 @@ _Point-Free, Set-Free Concrete Linear Algebra_. ITP
 
 Christian Doczkal, Gert Smolka, _Constructive Formalization of Hybrid Logic with Eventualities_, CPP
 
-Aleksandar Nanevski, Anindya Banerjee and Deepak Garg. Verification of Information Flow and Access Control Policies with Dependent Types, IEEE Symposium on Security and Privacy (S&P)
+Aleksandar Nanevski, Anindya Banerjee and Deepak Garg. _Verification of Information Flow and Access Control Policies with Dependent Types_, IEEE Symposium on Security and Privacy (S&P)
+
+Kasper Svendsen, Lars Birkedal and Aleksandar Nanevski. _Partiality, State and Dependent Types_,
+International Conference on Typed Lambda Calculi and Applications (TLCA)
 
 # 2010 #
 
