@@ -21,4 +21,7 @@ _Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
-_Interfacing Coq + SSReflect with GAP_. Electr. Notes Theor. Comput. Sci. 285:
+_Interfacing Coq + SSReflect with GAP_. Electr. Notes Theor. Comput. Sci. 285
+
+Iain Whiteside, David Aspinall, Gudmund Grov:
+_An Essence of SSReflect_. AISC/MKM/Calculemus
