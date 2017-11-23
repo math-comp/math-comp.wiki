@@ -15,6 +15,8 @@ _Formalization of a newton series representation of polynomials_. CPP
 
 # 2015 #
 
+Emilio Jesus Gallego Arias, Olivier Hermant, Pierre Jouvelot, _Verification of Faust Signal Processing Programs in Coq_, Workshop on Coq for PL
+
 # 2014 #
 
 Jónathan Heras, Ekaterina Komendantskaya:
@@ -24,6 +26,13 @@ Frédéric Chyzak, Assia Mahboubi, Thomas Sibut-Pinote, Enrico Tassi:
 _A Computer-Algebra-Based Formal Proof of the Irrationality of ζ(3)_. ITP 
 
 Christian Doczkal, Gert Smolka, _Completeness and Decidability Results for CTL in Coq_, ITP
+
+Cyril Cohen and Anders Mörtberg, _A Coq Formalization of Finitely Presented Modules_, ITP
+
+Anders Mörtberg, _Formalizing Refinements and Constructive Algebra in Type Theory_, PhD
+
+Evmorfia-Iro Bartzia and Pierre-Yves Strub, _A Formal Library for Elliptic Curves in the Coq Proof Assistant_, ITP
+
 # 2013 #
 Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
 _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14(4)
@@ -31,8 +40,11 @@ _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14
 Jónathan Heras, Ekaterina Komendantskaya:
 _Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039 
 
-Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP,
+Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP
 
+Georges Gonthier, Beta Ziliani, Aleksandar Nanevski, Derek Dreyer, _How to make ad hoc proof automation less ad hoc_, Journal of Functional Programming
+
+Andrew Kennedy, Nick Benton, Jonas B. Jensen, Pierre-Evariste Dagand, _Coq: the world's best macro assembler?_, PPDP, ACM
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
@@ -52,7 +64,15 @@ Christian Doczkal, Gert Smolka, _Constructive Completeness for Modal Logic with 
 Georges Gonthier, Enrico Tassi, _A Language of Patterns for Subterm Selection_, ITP
 
 Maxime Dénès, Anders Mörtberg and Vincent Siles, _A Refinement-Based Approach to Computational Algebra in Coq_, ITP
-# 2011
+
+Jónathan Heras, Maxime Dénès, Gadea Mata, Anders Mörtberg, María Poza and Vincent Siles, _Towards a Certified Computation of Homology Groups for Digital Images_ CTIC
+
+Assia Mahboubi, Cyril Cohen, _Formal proofs in real algebraic geometry: from ordered fields to quantifier elimination_, LMCS
+
+Cyril Cohen, _Formalized algebraic numbers: construction and first-order theory_, PhD thesis 
+
+
+# 2011 #
 
 Jónathan Heras, María Poza, Maxime Dénès, Laurence Rideau:
 _Incidence Simplicial Matrices Formalized in Coq/SSReflect_. Calculemus/MKM 2011: 30-44
@@ -62,6 +82,13 @@ _Point-Free, Set-Free Concrete Linear Algebra_. ITP
 
 Christian Doczkal, Gert Smolka, _Constructive Formalization of Hybrid Logic with Eventualities_, CPP
 # 2010 #
+
 Georges Gonthier, Assia Mahboubi, _An introduction to small scale reflection in Coq_, Journal of Formalized Reasoning
+
+Thierry Coquand, Anders Mörtberg and Vincent Siles, _Coherent and Strongly Discrete Rings in Type Theory_, CPP
+
 # 2009# 
+
 Maxime Dénès, Benjamin Lesage, Yves Bertot, and Adrien Richard, _Formal proof of theorems on genetic regulatory networks_, SYNACS, IEEE.
+
+François Garillot, Georges Gonthier, Assia Mahboubi, Laurence Rideau, _Packaging Mathematical Structures_, TPHOLs
