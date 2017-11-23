@@ -1,6 +1,6 @@
 # 2017 #
 
-Xavier Allamigeon and Ricardo D. Katz: A formalization of convex polyhedra based on the simplex method. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
+Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra based on the simplex method_. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
 
 Véronique Benzaken, Evelyne Contejean, Stefania Dumbrava:
 _Certifying Standard and Stratified Datalog Inference Engines_ in SSReflect. ITP 2017
