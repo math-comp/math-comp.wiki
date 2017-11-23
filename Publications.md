@@ -106,6 +106,9 @@ Georges Gonthier:
 _Point-Free, Set-Free Concrete Linear Algebra_. ITP 
 
 Christian Doczkal, Gert Smolka, _Constructive Formalization of Hybrid Logic with Eventualities_, CPP
+
+Aleksandar Nanevski, Anindya Banerjee and Deepak Garg. Verification of Information Flow and Access Control Policies with Dependent Types, IEEE Symposium on Security and Privacy (S&P)
+
 # 2010 #
 
 Georges Gonthier, Assia Mahboubi, _An introduction to small scale reflection in Coq_, Journal of Formalized Reasoning
