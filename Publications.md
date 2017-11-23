@@ -81,6 +81,10 @@ Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and
 _Mtac: A Monad for Typed Tactic Programming in Coq_,
 International Conference on Functional Programming (ICFP)
 
+German Andres Delbianco and Aleksandar Nanevski,
+_ Hoare-Style Reasoning with (Algebraic) Continuations_,
+International Conference on Functional Programming (ICFP)
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
