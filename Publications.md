@@ -7,6 +7,8 @@ _Certifying Standard and Stratified Datalog Inference Engines in SSReflect_. ITP
 
 Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _Concurrent Data Structures Linked in Time_. ECOOP 2017. 
 
+Germán Andrés Delbianco. _Hoare-style Reasoning with Higher-order Control: Continuations and Concurrency_. PhD in Computer Science thesis, Universidad Politécnica de Madrid, Spain. July 2017
+
 # 2016 #
 
 Guillaume Cano, Cyril Cohen, Maxime Dénès, Anders Mörtberg, Vincent Siles:
