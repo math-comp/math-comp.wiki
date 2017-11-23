@@ -73,6 +73,10 @@ Andrew Kennedy, Nick Benton, Jonas B. Jensen, Pierre-Evariste Dagand, _Coq: the 
 
 Ruy Ley-Wild and Aleksandar Nanevski. _Subjective Auxiliary State for Coarse-Grained Concurrency_. POPL 2013. 
 
+Aleksandar Nanevski, Anindya Banerjee, Deepak Garg,
+_Dependent Type Theory for Verification of Information Flow and Access Control Policies_,
+ACM Transactions on Programming Languages and Systems (TOPLAS), 35(2):6:1-6:41
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
