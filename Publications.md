@@ -47,17 +47,21 @@ Evmorfia-Iro Bartzia and Pierre-Yves Strub, _A Formal Library for Elliptic Curve
 Aleksandar Nanevski, Ruy Ley-Wild, Ilya Sergey and Germán Andrés Delbianco. _Communicating State Transition Systems for Fine-Grained Concurrent Resources_. ESOP 2014.
 
 # 2013 #
+
+Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP
+
+Germán Andrés Delbianco, Aleksandar Nanevski. _Hoare-Style Reasoning with (Algebraic) Continuations_. ICFP 2013.
+
+Georges Gonthier, Beta Ziliani, Aleksandar Nanevski, Derek Dreyer, _How to make ad hoc proof automation less ad hoc_, Journal of Functional Programming
+
 Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
 _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14(4)
 
 Jónathan Heras, Ekaterina Komendantskaya:
 _Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039 
 
-Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP
-
-Georges Gonthier, Beta Ziliani, Aleksandar Nanevski, Derek Dreyer, _How to make ad hoc proof automation less ad hoc_, Journal of Functional Programming
-
 Andrew Kennedy, Nick Benton, Jonas B. Jensen, Pierre-Evariste Dagand, _Coq: the world's best macro assembler?_, PPDP, ACM
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
