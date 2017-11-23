@@ -1,3 +1,7 @@
+# 2018 #
+
+George Pîrlea and Ilya Sergey. _Mechanising Blockchain Consensus_. CPP 2018
+
 # 2017 #
 
 Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra based on the simplex method_. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
