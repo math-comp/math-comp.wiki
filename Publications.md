@@ -14,3 +14,6 @@ Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
 _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14(4)
 
 # 2012 #
+
+Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
+_Interfacing Coq + SSReflect with GAP_. Electr. Notes Theor. Comput. Sci. 285:
