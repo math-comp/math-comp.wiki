@@ -52,7 +52,9 @@ Anders Mörtberg, _Formalizing Refinements and Constructive Algebra in Type Theo
 Evmorfia-Iro Bartzia and Pierre-Yves Strub, _A Formal Library for Elliptic Curves in the Coq Proof Assistant_, ITP
 
 Aleksandar Nanevski, Ruy Ley-Wild, Ilya Sergey and Germán Andrés Delbianco. _Communicating State Transition Systems for Fine-Grained Concurrent Resources_. ESOP 2014.
+
 Ilya Sergey. _Programs and Proofs: Mechanizing Mathematics with Dependent Types_. Lecture notes with exercises.
+
 # 2013 #
 
 Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP
