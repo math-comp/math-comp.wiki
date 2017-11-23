@@ -30,6 +30,9 @@ _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14
 
 Jónathan Heras, Ekaterina Komendantskaya:
 _Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039 
+
+Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP,
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
@@ -47,6 +50,8 @@ _A Machine-Checked Proof of the Odd Order Theorem_. ITP
 Christian Doczkal, Gert Smolka, _Constructive Completeness for Modal Logic with Transitive Closure_, CPP
 
 Georges Gonthier, Enrico Tassi, _A Language of Patterns for Subterm Selection_, ITP
+
+Maxime Dénès, Anders Mörtberg and Vincent Siles, _A Refinement-Based Approach to Computational Algebra in Coq_, ITP
 # 2011
 
 Jónathan Heras, María Poza, Maxime Dénès, Laurence Rideau:
