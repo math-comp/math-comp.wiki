@@ -20,6 +20,9 @@ _Formalization of a newton series representation of polynomials_. CPP
 Jónathan Heras, Ekaterina Komendantskaya:
 _Proof Pattern Search in Coq/SSReflect_. CoRR abs/1402.0081 
 
+Frédéric Chyzak, Assia Mahboubi, Thomas Sibut-Pinote, Enrico Tassi:
+_A Computer-Algebra-Based Formal Proof of the Irrationality of ζ(3)_. ITP 
+
 # 2013 #
 Jónathan Heras, Thierry Coquand, Anders Mörtberg, Vincent Siles:
 _Computing persistent homology within Coq/SSReflect_. ACM Trans. Comput. Log. 14(4)
