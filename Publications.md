@@ -1,6 +1,7 @@
 # 2018 #
 
 George Pîrlea and Ilya Sergey. _Mechanising Blockchain Consensus_. CPP 2018
+
 Ilya Sergey, James R. Wilcox, and Zachary Tatlock. _Programming and Proving with Distributed Protocols_. POPL 2018
 # 2017 #
 
