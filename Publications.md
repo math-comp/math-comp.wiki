@@ -4,6 +4,14 @@ Véronique Benzaken, Evelyne Contejean, Stefania Dumbrava:
 _Certifying Standard and Stratified Datalog Inference Engines_ in SSReflect. ITP 2017
 
 # 2016 #
+Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
+_using Coq and the Ssreflect extension_, Master’s thesis
+
+Guillaume Cano, Cyril Cohen, Maxime Dénès, Anders Mörtberg, Vincent Siles:
+_Formalized linear algebra over Elementary Divisor Rings in Coq_. Logical Methods in Computer Science 12(2) 
+
+Cyril Cohen, Boris Djalal:
+_Formalization of a newton series representation of polynomials_. CPP 
 
 # 2015 #
 
