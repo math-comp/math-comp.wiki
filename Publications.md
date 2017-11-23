@@ -59,7 +59,9 @@ Ilya Sergey. _Programs and Proofs: Mechanizing Mathematics with Dependent Types_
 
 Cyril Cohen, Maxime Dénès and Anders Mörtberg, _Refinements for free!_, CPP
 
-Germán Andrés Delbianco, Aleksandar Nanevski. _Hoare-Style Reasoning with (Algebraic) Continuations_. ICFP 2013.
+Germán Andrés Delbianco, Aleksandar Nanevski.
+_Hoare-Style Reasoning with (Algebraic) Continuations_.
+International Conference on Functional Programming (ICFP).
 
 Georges Gonthier, Beta Ziliani, Aleksandar Nanevski, Derek Dreyer, _How to make ad hoc proof automation less ad hoc_, Journal of Functional Programming
 
@@ -79,10 +81,6 @@ ACM Transactions on Programming Languages and Systems (TOPLAS), 35(2):6:1-6:41
 
 Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
 _Mtac: A Monad for Typed Tactic Programming in Coq_,
-International Conference on Functional Programming (ICFP)
-
-German Andres Delbianco and Aleksandar Nanevski,
-_ Hoare-Style Reasoning with (Algebraic) Continuations_,
 International Conference on Functional Programming (ICFP)
 
 # 2012 #
