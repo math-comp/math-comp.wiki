@@ -29,6 +29,8 @@ _An Essence of SSReflect_. AISC/MKM/Calculemus
 Reynald Affeldt, Manabu Hagiwara:
 _Formalization of Shannon's Theorems in SSReflect-Coq_. ITP 
 
+Georges Gonthier, Andrea Asperti, Jeremy Avigad, Yves Bertot, Cyril Cohen, François Garillot, Stéphane Le Roux, Assia Mahboubi, Russell O'Connor, Sidi Ould Biha, Ioana Pasca, Laurence Rideau, Alexey Solovyev, Enrico Tassi, Laurent Théry:
+_A Machine-Checked Proof of the Odd Order Theorem_. ITP
 # 2011
 
 Jónathan Heras, María Poza, Maxime Dénès, Laurence Rideau:
