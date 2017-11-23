@@ -62,6 +62,8 @@ _Statistical Proof-Patterns in Coq/SSReflect_. CoRR abs/1301.6039
 
 Andrew Kennedy, Nick Benton, Jonas B. Jensen, Pierre-Evariste Dagand, _Coq: the world's best macro assembler?_, PPDP, ACM
 
+Ruy Ley-Wild and Aleksandar Nanevski. _Subjective Auxiliary State for Coarse-Grained Concurrency_. POPL 2013. 
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
