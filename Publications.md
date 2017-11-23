@@ -77,6 +77,10 @@ Aleksandar Nanevski, Anindya Banerjee, Deepak Garg,
 _Dependent Type Theory for Verification of Information Flow and Access Control Policies_,
 ACM Transactions on Programming Languages and Systems (TOPLAS), 35(2):6:1-6:41
 
+Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
+_Mtac: A Monad for Typed Tactic Programming in Coq_,
+International Conference on Functional Programming (ICFP)
+
 # 2012 #
 
 Vladimir Komendantsky, Alexander Konovalov, Steve Linton:
