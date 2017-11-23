@@ -5,15 +5,20 @@ Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra base
 Véronique Benzaken, Evelyne Contejean, Stefania Dumbrava:
 _Certifying Standard and Stratified Datalog Inference Engines_ in SSReflect. ITP 2017
 
+Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _Concurrent Data Structures Linked in Time_. ECOOP 2017. 
+
 # 2016 #
-Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
-_using Coq and the Ssreflect extension_, Master’s thesis
 
 Guillaume Cano, Cyril Cohen, Maxime Dénès, Anders Mörtberg, Vincent Siles:
 _Formalized linear algebra over Elementary Divisor Rings in Coq_. Logical Methods in Computer Science 12(2) 
 
 Cyril Cohen, Boris Djalal:
 _Formalization of a newton series representation of polynomials_. CPP 
+
+Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee, Germán Andrés Delbianco: _Hoare-style Specifications as Correctness Conditions for Non-linearizable Concurrent Objects_. OOPSLA 2016.
+
+Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
+_using Coq and the Ssreflect extension_, Master’s thesis.
 
 # 2015 #
 
