@@ -3,6 +3,7 @@
 George Pîrlea and Ilya Sergey. _Mechanising Blockchain Consensus_. CPP 2018
 
 Ilya Sergey, James R. Wilcox, and Zachary Tatlock. _Programming and Proving with Distributed Protocols_. POPL 2018
+
 # 2017 #
 
 Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra based on the simplex method_. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
@@ -38,6 +39,9 @@ Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying
 Emilio Gallego Arias, Pierre Jouvelot. _Adventures in the (not so) Complex Space_. The 7th Coq Workshop.
 
 Emilio Gallego Arias, Olivier Hermant, Pierre Jouvelot. _A Taste of Sound Reasoning in Faust_. Thirteenth Linux Audio Conference.
+
+Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
+_Mtac: A Monad for Typed Tactic Programming in Coq_, Journal of Functional Programming (JFP)
 
 # 2014 #
 
@@ -86,6 +90,10 @@ ACM Transactions on Programming Languages and Systems (TOPLAS), 35(2):6:1-6:41
 Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
 _Mtac: A Monad for Typed Tactic Programming in Coq_,
 International Conference on Functional Programming (ICFP)
+
+Gordon Stewart, Anindya Banerjee and Aleksandar Nanevski,
+_Dependent Types for Enforcement of Information Flow and Erasure Policies in Heterogeneous Data Structures_,
+Symposium on Principles and Practice of Declarative Programming (PPDP).
 
 # 2012 #
 
