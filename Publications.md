@@ -43,3 +43,6 @@ _A Machine-Checked Proof of the Odd Order Theorem_. ITP
 
 Jónathan Heras, María Poza, Maxime Dénès, Laurence Rideau:
 _Incidence Simplicial Matrices Formalized in Coq/SSReflect_. Calculemus/MKM 2011: 30-44
+
+Georges Gonthier:
+Point-Free, Set-Free Concrete Linear Algebra. ITP 
