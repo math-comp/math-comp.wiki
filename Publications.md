@@ -28,3 +28,8 @@ _An Essence of SSReflect_. AISC/MKM/Calculemus
 
 Reynald Affeldt, Manabu Hagiwara:
 Formalization of Shannon's Theorems in SSReflect-Coq. ITP 
+
+# 2011
+
+Jónathan Heras, María Poza, Maxime Dénès, Laurence Rideau:
+Incidence Simplicial Matrices Formalized in Coq/SSReflect. Calculemus/MKM 2011: 30-44
