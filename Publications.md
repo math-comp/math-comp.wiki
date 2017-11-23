@@ -3,7 +3,7 @@
 Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra based on the simplex method_. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
 
 Véronique Benzaken, Evelyne Contejean, Stefania Dumbrava:
-_Certifying Standard and Stratified Datalog Inference Engines_ in SSReflect. ITP 2017
+_Certifying Standard and Stratified Datalog Inference Engines in SSReflect_. ITP 2017
 
 Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _Concurrent Data Structures Linked in Time_. ECOOP 2017. 
 
