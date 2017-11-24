@@ -8,14 +8,21 @@ Ilya Sergey, James R. Wilcox, and Zachary Tatlock. _Programming and Proving with
 
 Xavier Allamigeon and Ricardo D. Katz: _A formalization of convex polyhedra based on the simplex method_. In  Proceedings of the 8th International Conference on Interactive Theorem Proving.  
 
+Cyril Cohen, Damien Rouhling: _A Formal Proof in Coq of LaSalle's Invariance Principle_. ITP 2017
+
 Véronique Benzaken, Evelyne Contejean, Stefania Dumbrava:
 _Certifying Standard and Stratified Datalog Inference Engines in SSReflect_. ITP 2017
 
 Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _Concurrent Data Structures Linked in Time_. ECOOP 2017. 
 
-Germán Andrés Delbianco. _Hoare-style Reasoning with Higher-order Control: Continuations and Concurrency_. PhD in Computer Science thesis, Universidad Politécnica de Madrid, Spain. July 2017
+Germán Andrés Delbianco: _Hoare-style Reasoning with Higher-order Control: Continuations and Concurrency_. PhD in Computer Science thesis, Universidad Politécnica de Madrid, Spain. July 2017
 
-Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto. _Formalization of Karp-Miller Tree Construction on Petri Nets_. CPP 2017.
+Reynald Affeldt, Cyril Cohen: _Formal Foundations of 3D Geometry to Model Robot Manipulators_.
+CPP 2017
+
+Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto: _Formalization of Karp-Miller Tree Construction on Petri Nets_. CPP 2017.
+
+Cyril Cohen, Damien Rouhling: _A refinement-based approach to large scale reflection for algebra_. JFLA 2017
 
 # 2016 #
 
