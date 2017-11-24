@@ -30,6 +30,8 @@ Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee, Germán Andrés Delbianco. _
 Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
 _using Coq and the Ssreflect extension_, Master’s thesis.
 
+F. Cerqueira, F. Stutz, and B. Brandenburg, _Prosa: A Case for Readable Mechanized Schedulability Analysis_, Proceedings of the 28th Euromicro Conference on Real-Time Systems (ECRTS 2016).
+
 # 2015 #
 
 Emilio Jesus Gallego Arias, Olivier Hermant, Pierre Jouvelot, _Verification of Faust Signal Processing Programs in Coq_, Workshop on Coq for PL.
