@@ -15,6 +15,8 @@ Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _
 
 Germán Andrés Delbianco. _Hoare-style Reasoning with Higher-order Control: Continuations and Concurrency_. PhD in Computer Science thesis, Universidad Politécnica de Madrid, Spain. July 2017
 
+Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto. _Formalization of Karp-Miller Tree Construction on Petri Nets_. CPP 2017
+
 # 2016 #
 
 Guillaume Cano, Cyril Cohen, Maxime Dénès, Anders Mörtberg, Vincent Siles:
