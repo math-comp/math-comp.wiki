@@ -15,7 +15,7 @@ Germán Andrés Delbianco, Ilya Sergey, Aleksandar Nanevski, Anindya Banerjee: _
 
 Germán Andrés Delbianco. _Hoare-style Reasoning with Higher-order Control: Continuations and Concurrency_. PhD in Computer Science thesis, Universidad Politécnica de Madrid, Spain. July 2017
 
-Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto. _Formalization of Karp-Miller Tree Construction on Petri Nets_. CPP 2017
+Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto. _Formalization of Karp-Miller Tree Construction on Petri Nets_. CPP 2017.
 
 # 2016 #
 
@@ -31,6 +31,8 @@ Timmy Weerwag, _Verifying an elliptic curve cryptographic algorithm_
 _using Coq and the Ssreflect extension_, Master’s thesis.
 
 F. Cerqueira, F. Stutz, and B. Brandenburg, _Prosa: A Case for Readable Mechanized Schedulability Analysis_, Proceedings of the 28th Euromicro Conference on Real-Time Systems (ECRTS 2016).
+
+Ken'ichi Kuga, Manabu Hagiwara, and Mitsuharu Yamamoto. _Formalization of Bing's Shrinking Method in Geometric Topology_. CICM 2016.
 
 # 2015 #
 
