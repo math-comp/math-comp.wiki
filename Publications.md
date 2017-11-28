@@ -24,6 +24,8 @@ Mitsuharu Yamamoto, Shogo Sekine, and Saki Matsumoto: _Formalization of Karp-Mil
 
 Cyril Cohen, Damien Rouhling: _A refinement-based approach to large scale reflection for algebra_. JFLA 2017
 
+Evmorfia-Iro Bartzia: _A Formalization of Elliptic Curves for Cryptography_, PhD thesis, [Pdf](https://pastel.archives-ouvertes.fr/tel-01563979/), Université Paris-Saclay.
+
 # 2016 #
 
 Guillaume Cano, Cyril Cohen, Maxime Dénès, Anders Mörtberg, Vincent Siles:
