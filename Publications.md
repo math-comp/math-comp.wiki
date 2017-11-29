@@ -47,7 +47,7 @@ Ken'ichi Kuga, Manabu Hagiwara, and Mitsuharu Yamamoto. _Formalization of Bing's
 
 Gallego Arias, Emilio Jesús and Pierre Jouvelot. _Adventures in the (not so)Complex Space_. [Paper/Code/Slides](https://github.com/ejgallego/mini-dft-coq). The 7th Coq Workshop.
 
-Gallego Arias, Emilio Jesús and Hermant, Olivier and Jouvelot, Pierre. _A Taste of Sound Reasoning in Faust_. [Paper/Code/Slides](https://github.com/ejgallego/mini-faust-coq)). Thirteenth Linux Audio Conference.
+Gallego Arias, Emilio Jesús and Hermant, Olivier and Jouvelot, Pierre. _A Taste of Sound Reasoning in Faust_. [Paper/Code/Slides](https://github.com/ejgallego/mini-faust-coq). Thirteenth Linux Audio Conference.
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification of Fine-grained Concurrent Programs_. PLDI 2015. 
 
