@@ -45,15 +45,13 @@ Ken'ichi Kuga, Manabu Hagiwara, and Mitsuharu Yamamoto. _Formalization of Bing's
 
 # 2015 #
 
-Emilio Jesus Gallego Arias, Olivier Hermant, Pierre Jouvelot, _Verification of Faust Signal Processing Programs in Coq_, Workshop on Coq for PL.
+Gallego Arias, Emilio Jesús and Pierre Jouvelot. _Adventures in the (not so)Complex Space_. [Paper/Code/Slides](https://github.com/ejgallego/mini-dft-coq). The 7th Coq Workshop.
+
+Gallego Arias, Emilio Jesús and Hermant, Olivier and Jouvelot, Pierre. _A Taste of Sound Reasoning in Faust_. [Paper/Code/Slides](https://github.com/ejgallego/mini-faust-coq)). Thirteenth Linux Audio Conference.
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification of Fine-grained Concurrent Programs_. PLDI 2015. 
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying Concurrent Algorithms with Histories and Subjectivity_. ESOP 2015.
-
-Emilio Gallego Arias, Pierre Jouvelot. _Adventures in the (not so)Complex Space_. [ Pdf ](http://feever.fr/Papers/Coq7_submission_7.pdf) . The 7th Coq Workshop.
-
-Emilio Gallego Arias, Olivier Hermant, Pierre Jouvelot. _A Taste of Sound Reasoning in Faust_. [ Pdf ](http://feever.fr/Papers/lac-final-camera-ready.pdf) . Thirteenth Linux Audio Conference.
 
 Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
 _Mtac: A Monad for Typed Tactic Programming in Coq_, Journal of Functional Programming (JFP)
