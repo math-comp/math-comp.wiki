@@ -36,3 +36,7 @@ https://goo.gl/maps/8YJtHAqpkm92
  - Survey users about the documentation: what is missing in the existing content, what are they ready to provide with their own new contributions (Georges)
  - How to get a feet in Software foundations, and the PL community of Coq users. (Enrico)
  - How to improve visibility: teaching material, website, gallery, etc. (Assia)
+
+# Minutes
+
+The minutes of the meeting are [[here|Minutes-2017-11-21-and-22]].
