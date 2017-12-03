@@ -43,6 +43,15 @@ F. Cerqueira, F. Stutz, and B. Brandenburg, _Prosa: A Case for Readable Mechaniz
 
 Ken'ichi Kuga, Manabu Hagiwara, and Mitsuharu Yamamoto. _Formalization of Bing's Shrinking Method in Geometric Topology_. CICM 2016.
 
+Kyosuke Nakano, Manabu Hagiwara,
+_Formalization of binary symmetric erasure channel based on infotheo_. Proceeding of International Symposium on Information Theory
+ and its Application 2016 (ISITA 2016)
+
+Reynald Affeldt, Jacques Garrigue, Takafumi Saikawa,
+_Formalization of Reed-Solomon codes and progress report on formalization of LDPC codes_.
+Proceeding of International Symposium on Information Theory
+ and its Application 2016 (ISITA 2016)
+
 # 2015 #
 
 Gallego Arias, Emilio Jesús and Pierre Jouvelot. _Adventures in the (not so)Complex Space_. [Paper/Code/Slides](https://github.com/ejgallego/mini-dft-coq). The 7th Coq Workshop.
@@ -75,6 +84,9 @@ Evmorfia-Iro Bartzia and Pierre-Yves Strub, _A Formal Library for Elliptic Curve
 Aleksandar Nanevski, Ruy Ley-Wild, Ilya Sergey and Germán Andrés Delbianco. _Communicating State Transition Systems for Fine-Grained Concurrent Resources_. ESOP 2014.
 
 Ilya Sergey. _Programs and Proofs: Mechanizing Mathematics with Dependent Types_. Lecture notes with exercises.
+
+Ryosuke Obi, Manabu Hagiwara, Reynald Affeldt,
+_Formalization of the variable-length source coding theorem: Direct part_. Proceeding of International Symposium on Information Theory and its Application 2014 (ISITA 2014)
 
 # 2013 #
 
