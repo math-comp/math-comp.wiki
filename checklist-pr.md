@@ -10,7 +10,9 @@
   + is it documented or has the documentation been updated
 - Check if updates meet all reviewers recommendations, and that
   nothing non-reviewed has been introduced.
-  + If so, merge now.
+- Check if the history of the pull request is clean and rebased onto master. Clean histories are linear and each commit must have a good log message. No merges should be found in such a branch.
+- If all checks pass
+  + Merge now.
   + Otherwise, identify what is missing and ping either a reviewer or
     the author.
 
