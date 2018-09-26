@@ -20,3 +20,4 @@ ssreflect plugin, automation...
 - Raynald Affeldt
 - Georges Gonthier
 - Cyril Cohen
+- Emilio J. Gallego Arias
