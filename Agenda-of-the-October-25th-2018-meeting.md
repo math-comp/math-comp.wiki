@@ -1,0 +1,13 @@
+- frequency of the meetings, and next date (tentative proposal: 1 meeting per month)
+
+- news from the libraries, current live projects, longer term ones : status,
+goals, merge plans,...
+
+e.g.: multivariate polynomials, ordered structures, real and complex analysis,
+ssreflect plugin, automation...
+
+- API change policy (e.g. what exactly do we guarantee by increasing  x, y or z, in a x.y.z version of mathcomp)
+
+- current pull requests / bug reports
+
+- if times allows: documentation/website/wiki/book
