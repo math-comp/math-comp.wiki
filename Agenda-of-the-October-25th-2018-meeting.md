@@ -1,3 +1,5 @@
+# Proposed topics:
+
 - frequency of the meetings, and next date (tentative proposal: 1 meeting per month)
 
 - news from the libraries, current live projects, longer term ones : status,
