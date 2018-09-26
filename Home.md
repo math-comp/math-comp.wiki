@@ -19,4 +19,6 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 
+- [[October 25th 2018, Visio]] -> [[Agenda|Agenda-2018-10-25]]
+
 - [[November 21-22 2017, Sophia Antipolis|November 2017]] -> [[Minutes|Minutes-2017-11-21-and-22]] 
