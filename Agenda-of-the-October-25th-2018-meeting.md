@@ -13,3 +13,12 @@ ssreflect plugin, automation...
 - current pull requests / bug reports
 
 - if times allows: documentation/website/wiki/book
+
+# Participants (to be confirmed):
+
+- Pierre-Yves Strub
+- Assia Mahboubi
+- Enrico Tassi
+- Raynald Affeldt
+- Georges Gonthier
+- Cyril Cohen
