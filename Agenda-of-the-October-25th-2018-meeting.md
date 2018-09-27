@@ -22,3 +22,4 @@ ssreflect plugin, automation...
 - Cyril Cohen
 - Emilio J. Gallego Arias
 - Damien Rouhling
+- Laurence Rideau
