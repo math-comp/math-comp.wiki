@@ -21,3 +21,4 @@ ssreflect plugin, automation...
 - Georges Gonthier
 - Cyril Cohen
 - Emilio J. Gallego Arias
+- Damien Rouhling
