@@ -10,7 +10,7 @@ ssreflect plugin, automation...
 
 - current pull requests / bug reports
 
-- if times allows: documentation/website/wiki/book
+- if times allows: documentation/website/wiki/book/gallery
 
 # Participants (to be confirmed):
 
