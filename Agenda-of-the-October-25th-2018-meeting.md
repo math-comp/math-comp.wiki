@@ -23,3 +23,4 @@ ssreflect plugin, automation...
 - Emilio J. Gallego Arias
 - Damien Rouhling
 - Laurence Rideau
+- Laurent Théry
