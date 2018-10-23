@@ -10,6 +10,8 @@ ssreflect plugin, automation...
 
 - current pull requests / bug reports
 
+- Primitive projections
+
 - if times allows: documentation/website/wiki/book/gallery
 
 # Participants (to be confirmed):
