@@ -1,3 +1,5 @@
+
+***
 # Proposed topics:
 
 - frequency of the meetings, and next date (tentative proposal: 1 meeting per month)
@@ -26,3 +28,4 @@ ssreflect plugin, automation...
 - Damien Rouhling
 - Laurence Rideau
 - Laurent Théry
+***
