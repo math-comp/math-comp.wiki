@@ -183,7 +183,7 @@
    + has beginning of an answer in Lean
  - proof of Abel–Ruffini theorem with Sophie and Pierre-Yves
  - availability of CIFRE scholarship with Denis Cousineau
-   * smarter ~Search= command?
+   * smarter ~Search~ command?
    * Laurent observes that Coq's hammer does not work with SSReflect
  - Marie to instantiate complex numbers with reals
 *** Pierre-Yves
