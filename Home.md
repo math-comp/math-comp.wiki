@@ -19,6 +19,6 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 
-- October 25th 2018, Visioconference -> [[Agenda|Agenda-of-the-October-25th-2018-meeting]]
+- October 25th 2018, Visioconference -> [[Agenda|Agenda-of-the-October-25th-2018-meeting,-14h-to--18h]]
 
 - [[November 21-22 2017, Sophia Antipolis|November 2017]] -> [[Minutes|Minutes-2017-11-21-and-22]] 
