@@ -1,3 +1,5 @@
+_[EDIT by Cyril] This should be merged with CONTRIBUTING.md_
+
 ### Statement-macros
 There is quite a number of "macros" to state lemmas, like `commutative`, `associative`, ... (see ssrfun.v)
 There are also macros to localize a statement, like `{in A, P}`, ... (see ssrbool.v)
