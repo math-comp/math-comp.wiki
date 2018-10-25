@@ -62,6 +62,10 @@ Ilya Sergey, Aleksandar Nanevski and Anindya Banerje. _Mechanized Verification o
 
 Ilya Sergey, Aleksandar Nanevski and Anindya Banerjee. _Specifying and Verifying Concurrent Algorithms with Histories and Subjectivity_. ESOP 2015.
 
+Reynald Affeldt and Jacques Garrigue.
+_Formalization of error-correcting codes: from Hamming to modern coding theory_. 
+ITP 2015.
+
 Beta Ziliani, Derek Dreyer, Neelakantan R. Krishnaswami, Aleksandar Nanevski and Viktor Vafeiadis,
 _Mtac: A Monad for Typed Tactic Programming in Coq_, Journal of Functional Programming (JFP)
 
@@ -87,6 +91,10 @@ Ilya Sergey. _Programs and Proofs: Mechanizing Mathematics with Dependent Types_
 
 Ryosuke Obi, Manabu Hagiwara, Reynald Affeldt,
 _Formalization of the variable-length source coding theorem: Direct part_. Proceeding of International Symposium on Information Theory and its Application 2014 (ISITA 2014)
+
+Reynald Affeldt, Manabu Hagiwara, and Jonas Sénizergues.
+_Formalization of Shannon's theorems_.
+Journal of Automated Reasoning, 2014
 
 # 2013 #
 
