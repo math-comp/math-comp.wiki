@@ -28,4 +28,5 @@ ssreflect plugin, automation...
 - Damien Rouhling
 - Laurence Rideau
 - Laurent Théry
+- Maxime Dénès
 ***
