@@ -21,7 +21,7 @@ ssreflect plugin, automation...
 - Pierre-Yves Strub
 - Assia Mahboubi
 - Enrico Tassi
-- Raynald Affeldt
+- Reynald Affeldt
 - Georges Gonthier
 - Cyril Cohen
 - Emilio J. Gallego Arias
