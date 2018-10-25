@@ -16,3 +16,31 @@
   + Otherwise, identify what is missing and ping either a reviewer or
     the author.
 
+# Checklist for reviewing a PR
+
+## What to do?
+1. Perform the following checks (Bureaucratic and Contents)
+2. Comment the contents of the files
+3. Write a review about it, asking for changes and add tickboxes to the original post
+4. (Optional) Contribute by suggesting changes or even PR/commits.
+5. If you need help, tag a friend or ask a review from them.
+
+## Bureaucratic checks
+- Is the PR rebased or at least mergable with master? If not, ask the author of the PR to do it.
+- Is the history tidy? (no merge, as few commit as possible) If not, ask the author to tidy up.
+- ChangeLog and doc are present and complete? If not, ask for it.
+
+## Contents checks
+- Are the ChangeLog and doc understandable by whomever it concerns?
+- Are the naming convention consistent, between themselves and with the library?
+- Are the proof scripts syntactically correct and stable enough wrt changes?
+- Are the modifications located in the right part of the section/file/package/library?
+- Are the results general/specific enough? Are they not superseeded by material from the library?
+- (If applicable.) Play with the contents in a local workdir, find limits and corner cases.
+
+# Preparing a local workdor (to play with the PR)
+- make a local checkout of PR: https://gist.github.com/piscisaureus/3342247 (once and for all)
+- git remote update (before starting reviewing)
+- make a branch (e.g. named `wip<numPR>`), then checkout (or add worktree of) the PR.
+- Compile, play, test, alter, find bugs, etc...
+
