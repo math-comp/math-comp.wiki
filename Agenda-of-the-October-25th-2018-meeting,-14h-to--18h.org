@@ -24,8 +24,8 @@
 * memo
 ** frequency of the meetings, and next date
  - one meeting every two months
-   + virtual meeting during December https://framadate.org/oWQ9vLF1xbl74VcU
-   + face-to-face meeting in February https://framadate.org/k3esao1uTosdxIMO
+   + virtual meeting during December [[https://framadate.org/oWQ9vLF1xbl74VcU][https://framadate.org/oWQ9vLF1xbl74VcU]]
+   + face-to-face meeting in February [[https://framadate.org/k3esao1uTosdxIMO][https://framadate.org/k3esao1uTosdxIMO]]
    + Cyril to framadate (see linkks above)
 ** news from the libraries, current live projects, longer term ones
 *** Laurence
