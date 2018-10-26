@@ -130,7 +130,7 @@
    + ~near~ tactics improve on ~bigenough~ for epsilon-delta reasoning,
      could make their way to MathComp
    + Assia: nice to have tactics for that but seems not ready because
-     difficult hard to use; some problems come to Coq (management of
+     difficult to use; some problems come from Coq (management of
      existentials) but there also might be interface problems, looks
      like hacks
    + Cyril: ~near~ tactics are for backward chaining, efficient when
@@ -163,24 +163,24 @@
      * uses mathcomp-analysis for velocity
    + monadic equational reasoning
      * need to "rewrite under lambdas"
-     + relation with https://github.com/erikmd/ssr-under-tac?
+     * relation with https://github.com/erikmd/ssr-under-tac?
    + coloring issues for minted when used with SSReflect
      * issue already mentioned by Florent Hivert
 *** Assia
  - cleaning the proof of irrationality of zeta(3)
    + compiles with Coq 8.4, uses CoqEAL
      * which parts are to go to MathComp? what depends on computing aspects?
-   + the approach of "equivalence for free" (a recently accepted paper)
+   + the approach of "equivalences for free" (a recently accepted paper)
      seems to lead to less code
    + added the definition of multinomial coefficients that generalize
      binomial coefficients
  - working on reals with Pierre-Yves
-   + one issue is how to go smoothly between ~bool= and ~Prop~ in a
+   + one issue is how to go smoothly between ~bool~ and ~Prop~ in a
      classical setting
  - formalization of Tate's algorithm from elliptic curves
    + one issue is the definition of the conductor
  - how to define differentiable manifolds in Coq
-   + has beginning of an answer in Lean
+   + has a beginning of an answer in Lean
  - proof of Abel–Ruffini theorem with Sophie and Pierre-Yves
  - availability of CIFRE scholarship with Denis Cousineau
    * smarter ~Search~ command?
@@ -200,7 +200,7 @@
  - [[https://github.com/math-comp/math-comp/pull/163][PR 163]]
    + linter in awk to format the code in a standard manner, not
      developed anymore
-   + to by put on stand-by
+   + to put on stand-by
    + recommendations are written in [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md][CONTRIBUTING.md]]
  - [[https://github.com/math-comp/math-comp/pull/211][PR 211]]
    + rewriting with AC, following discussions with Kazuhiko
@@ -208,7 +208,7 @@
      * input: a wanted ordering with parentheses
      * reorganizes terms but does not solve equalities
    + recognizes the ~.[AC~ symbol, using ~Monoid.com_law~ as an abstraction
-   + Enrico thinks that is a lot of Ltac (hacks?) and should maybe use OCaml
+   + Enrico thinks that it is a lot of Ltac (hacks?) and should maybe use OCaml
      - TODO: try to use ML
    + discussion on why using ~cbv~, bug when when using ~ltac:~ in a
      ~Notation~
