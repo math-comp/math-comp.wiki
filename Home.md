@@ -15,6 +15,10 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
 
+# Contributing
+- writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
+- reviewing and following PR, please read [[Checklist-for-following,-reviewing-and-playing-with-a-PR]]
+
 # Using the Libraries
 
 # Meetings
