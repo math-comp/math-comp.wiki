@@ -194,9 +194,9 @@
 ** CANCELED API change policy
 ** current pull requests / bug reports
  - [[https://github.com/math-comp/math-comp/pull/230][PR 230]]
-   + Use ~eq_irrelevance~ instead of ~bool_irrelevance~?
-   + Georges rather to keep ~bool_irrelevance~ but change the name to
-     match the definition
+   + Use ~eq_irrelevance~ instead of ~bool_irrelevance~
+   + Georges rather to keep ~bool_irrelevance~ but change the definition to
+     match the name
  - [[https://github.com/math-comp/math-comp/pull/163][PR 163]]
    + linter in awk to format the code in a standard manner, not
      developed anymore
