@@ -1,0 +1,13 @@
+* Agenda of the December Meeting (Date TBD : [[https://framadate.org/oWQ9vLF1xbl74VcU]])
+- Status of the next meeting, which should happen in February, and date and location should have been picked by then, cf [[https://framadate.org/k3esao1uTosdxIMO]]
+- news from the libraries, current live projects, longer term ones :
+  status, goals, merge plans,...
+  - Demo of new ssreflect features (should be release in June 2019, and usable in released mathcomp from December 2019)
+  - Demo of near by Cyril
+- Making a new release? 1.7.2? 1.8.1?
+  Discuss API change policy (e.g. what exactly do we guarantee by increasing
+  x, y or z, in a x.y.z version of mathcomp)
+- current pull requests / bug reports
+  - PR for integration of finmap into mathcomp (should be available in December)
+  - ...
+- if times allows: documentation/website/wiki/book/gallery
