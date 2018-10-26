@@ -38,7 +38,7 @@
 - Are the results general/specific enough? Are they not superseeded by material from the library?
 - (If applicable.) Play with the contents in a local workdir, find limits and corner cases.
 
-# Preparing a local workdor (to play with the PR)
+# Preparing a local workdir (to play with the PR)
 - make a local checkout of PR: https://gist.github.com/piscisaureus/3342247 (once and for all)
 - git remote update (before starting reviewing)
 - make a branch (e.g. named `wip<numPR>`), then checkout (or add worktree of) the PR.
