@@ -9,17 +9,24 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
+- [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]]
 
 # Tips
 
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
+- [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
 
 # Contributing
 - writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
 - reviewing and following PR, please read [[Checklist-for-following,-reviewing-and-playing-with-a-PR]]
 
 # Using the Libraries
+
+- Overview of the main library (graphs are a bit outdated):
+  + [[Mathematical Components library|http://ssr.msr-inria.inria.fr/doc/mathcomp-1.5/]]
+  + [[SSReflect library|http://ssr.msr-inria.inria.fr/doc/ssreflect-1.5/]]
+- See [[math-comp's github|https://github.com/math-comp]] for up-to-date information and more libraries
 
 # Meetings
 ## Next Meetings
