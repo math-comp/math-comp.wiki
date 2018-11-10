@@ -14,6 +14,16 @@ Lectures:
 - [Advanced Coq Winter School 2016 for master students](https://team.inria.fr/marelle/en/advanced-coq-winter-school-2016/) by Cyril Cohen, Laurence Rideau, Enrico Tassi, Laurent Théry
 - [Coq Winter School 2017-2018 (SSReflect & MathComp)](https://team.inria.fr/marelle/en/coq-winter-school-2017-2018-ssreflect-mathcomp/) by Yves Bertot, Cyril Cohen, Laurence Rideau, Enrico Tassi and Laurent Thery
 
+Cheatsheets:
+- [Basic cheat sheet](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/basic-cheatsheet.pdf)
+- [Advanced cheat sheet](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/cheatsheet.pdf)
+- [ssrbool.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/ssrbool_doc.pdf),
+  [ssrnat.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/ssrnat_doc.pdf),
+  [bigop.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/bigop_doc.pdf),
+  [finset.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/finset_doc.pdf),
+  [fingroup.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/fingroup_doc.pdf)
+
+
 SSReflect Reference manual:
 - [A Small Scale Reflection Extension for the Coq system ](https://hal.inria.fr/inria-00258384/en) by Georges Gonthier, Assia Mahboubi, and Enrico Tassi
 
