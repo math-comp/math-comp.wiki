@@ -24,9 +24,9 @@ Cheatsheets:
   [finset.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/finset_doc.pdf),
   [fingroup.v](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/fingroup_doc.pdf)
 
-
 SSReflect Reference manual:
 - [A Small Scale Reflection Extension for the Coq system ](https://hal.inria.fr/inria-00258384/en) by Georges Gonthier, Assia Mahboubi, and Enrico Tassi
+  + the same [htmlized as a part](https://coq.inria.fr/distrib/current/refman/proof-engine/ssreflect-proof-language.html) of Coq reference manual
 
 Conference videos (Georges Gonthier about the Mathematical Components project):
 - [Mechanizing the Odd Order Theorem: Local Analysis](https://www.youtube.com/watch?v=TczaUx0B92M), Institute for Advanced Study, 2011-01-20
