@@ -31,7 +31,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
-- [[December Visioconference|Agenda-of-the-December-Video-Meeting-(Date-TBD)]].
+- [[December Visioconference|Agenda-of-the-December-10th-2018-meeting-9h30-to-12h30]].
 - [[February IRL meeting|Agenda-of-the-February-IRL-Meeting-(Date-and-place-TBD)]]. Please answer [[poll|https://framadate.org/k3esao1uTosdxIMO]]
 ## Previous Meetings
 - [[October 25th 2018, Visioconference|Agenda-of-the-October-25th-2018-meeting,-14h-to--18h]]
