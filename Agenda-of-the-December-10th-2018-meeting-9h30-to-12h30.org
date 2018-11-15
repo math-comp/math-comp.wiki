@@ -7,7 +7,7 @@
 - Making a new release? 1.7.2? 1.8.1?
   Discuss API change policy (e.g. what exactly do we guarantee by increasing
   x, y or z, in a x.y.z version of mathcomp)
-- Animation of the community and changing/confirming a privileged medium of interaction between user and dev (following up https://github.com/math-comp/math-comp/issues/244)
+- Animation of the community and changing/confirming a privileged medium of interaction between user and dev (following up [[https://github.com/math-comp/math-comp/issues/244][#244]])
 - current pull requests / bug reports
   - PR for integration of finmap into mathcomp (should be available in December)
   - ...
