@@ -15,3 +15,14 @@
 
 * Minutes:
 - Next meeting: we fix February 2019 in Sophia-Antipolis, but we let people update the doodle and fix the date by mail later
+
+- ssr/ipats2:
+  - `[^ ... ]` -> bug: should honor `Arguments .. : rename`
+  - `()` -> remove?
+  - remove exception for `move=> []`
+  - `/3/` non existent -> error
+  - `ltac:(...)` -> check scope bound variables
+  - `/ltac:x [ ]` -> dispatch and not case
+
+- near:
+  - 
