@@ -39,5 +39,7 @@
   - who devotes time to that channel?
   - doodle for discussing this, 2h (TODO: Cyril)
 
-- under:
-  - 
+- PR:
+  - CI, do things on on gitlab.com (TODO: Cyril)
+  - other PR (finmap, permutations) discussed later then the authors will be ready
+  - `_ : Type` merge + changes (TODO: Cyril) 
