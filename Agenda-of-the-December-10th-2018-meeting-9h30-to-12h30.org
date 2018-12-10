@@ -12,3 +12,6 @@
   - PR for integration of finmap into mathcomp (should be available in December)
   - ...
 - if times allows: documentation/website/wiki/book/gallery
+
+* Minutes:
+- Next meeting: we fix February 2019 in Sophia-Antipolis, but we let people update the doodle and fix the date by mail later
