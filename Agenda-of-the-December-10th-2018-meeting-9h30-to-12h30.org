@@ -19,10 +19,25 @@
 - ssr/ipats2:
   - `[^ ... ]` -> bug: should honor `Arguments .. : rename`
   - `()` -> remove?
-  - remove exception for `move=> []`
+  - TODO: (next PR?) remove exception for `move=> []`
   - `/3/` non existent -> error
   - `ltac:(...)` -> check scope bound variables
   - `/ltac:x [ ]` -> dispatch and not case
 
 - near:
+  - `\forall x, \near ..` + `near=> x` + `near: x` to hide an existential
+  - abstract/near: merge?
+ 
+- release:
+  - GG thinks that using semantic versioning is hard because even minor changes (renaming) break things
+  - we talk next time about making the release
+
+- documentation:
+  - website: kill ssr2 website (TODO: Maxime)
+  - communication channel that is easier than the mailing list, that is very technical
+  - we could open a gitter and collect FAQ
+  - who devotes time to that channel?
+  - doodle for discussing this, 2h (TODO: Cyril)
+
+- under:
   - 
