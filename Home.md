@@ -27,6 +27,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
   + [[Mathematical Components library|http://ssr.msr-inria.inria.fr/doc/mathcomp-1.5/]]
   + [[SSReflect library|http://ssr.msr-inria.inria.fr/doc/ssreflect-1.5/]]
 - See [[math-comp's github|https://github.com/math-comp]] for up-to-date information and more libraries
+  + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative
 - See the many [[papers|https://github.com/math-comp/math-comp/wiki/Publications]] for applications of the libraries
 
 # Meetings
