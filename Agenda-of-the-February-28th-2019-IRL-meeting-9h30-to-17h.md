@@ -7,6 +7,7 @@ Suggested topics:
    + Missing theory of valuation
 
 - Tactic language
+   + `under` (assuming @erikmd will attend)
 
 - Documentation
 
