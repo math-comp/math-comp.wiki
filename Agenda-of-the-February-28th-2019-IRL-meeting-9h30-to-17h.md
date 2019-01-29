@@ -10,6 +10,8 @@ Suggested topics:
 
 - Documentation
 
+- PRs to be discussed
+
 - Automation
 
 - Computations
