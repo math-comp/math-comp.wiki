@@ -1,1 +1,17 @@
 # February, Thu 28, 2019 IRL Meeting, Sophia Antipolis, room Kahn K4
+
+Suggested topics:
+
+- Libraries
+   + Roadmap for merging finmap and multinomial
+   + Missing theory of valuation
+
+- Tactic language
+
+- Documentation
+
+- Automation
+
+- Computations
+
+- Organization of a forthcoming Mathcomp event
