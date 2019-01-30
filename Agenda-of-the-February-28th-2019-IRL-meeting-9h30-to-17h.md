@@ -3,7 +3,7 @@
 Suggested topics:
 
 - Libraries
-   + Roadmap for merging finmap and multinomial
+   + Roadmap for merging big-enough, finmap and multinomial
    + Missing theory of valuation
 
 - Tactic language
