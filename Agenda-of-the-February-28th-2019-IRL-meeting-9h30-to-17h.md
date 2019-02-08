@@ -5,6 +5,7 @@ Suggested topics:
 - Libraries
    + Roadmap for merging big-enough, finmap and multinomial
    + Missing theory of valuation
+   + UTF8 notations
 
 - Tactic language
    + `under` (assuming @erikmd will attend)
