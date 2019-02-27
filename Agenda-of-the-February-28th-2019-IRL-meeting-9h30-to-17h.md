@@ -18,4 +18,10 @@ Suggested topics:
 
 - Computations
 
+- CI
+   + Anticipate a policy for removing [temp. images in GitLab CI](https://gitlab.com/math-comp/math-comp/container_registry)? (when [this API](https://gitlab.com/gitlab-org/gitlab-ce/issues/21608) will be implemented)
+
+- Misc.
+   + Version naming for upcoming release?
+
 - Organization of a forthcoming Mathcomp event
