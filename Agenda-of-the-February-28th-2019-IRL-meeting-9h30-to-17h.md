@@ -41,19 +41,19 @@ Suggested topics:
    + `under` (assuming @erikmd will attend)
      - slides by erik
      - started as a tactic in Ltac1 discussed with cyril
-     - to apply some tactics under a bigop
+     - to apply some tactics under a bigop or so
        + instead of evar and rewrite
      - now written in OCaml with enrico
        + two tactics
          * under
-	   - pattern to locate the place where to rewrite
+           - pattern to locate the place where to rewrite
            - discussion on the handling of binders in the two branches
              opened by the under tactics
-	   - discussion on the ordering of the syntax
+           - discussion on the ordering of the syntax
          * over
-           - terminator tactics
-     - demo using eq_bigr (the extensionality lemma for bigops)
-     - detailed feedback appears as a comment by enrico in the [PR #9651](https://github.com/coq/coq/pull/9651)
+           - terminator tactic
+     - demo using eq_big (the extensionality lemma for bigops)
+     - detailed feedback appears as a comment by enrico in the [PR #9651](https://github.com/coq/coq/pull/9651#issuecomment-468335876)
 
 - Documentation
   + [issue #9669](https://github.com/coq/coq/issues/9669) by enrico about the documentation of by [t1|t2]
@@ -66,8 +66,10 @@ Suggested topics:
 
 - CI
    + Anticipate a policy for removing [temp. images in GitLab CI](https://gitlab.com/math-comp/math-comp/container_registry)? (when [this API](https://gitlab.com/gitlab-org/gitlab-ce/issues/21608) will be implemented)
-
+     * OK to consider a periodic task to remove temporary images, when the corresponding branch has been removed (typically by coqbot when the PR has been merged)
+  
 - Misc.
    + Version naming for upcoming release?
+     * 1.8.0
 
 - Organization of a forthcoming Mathcomp event
