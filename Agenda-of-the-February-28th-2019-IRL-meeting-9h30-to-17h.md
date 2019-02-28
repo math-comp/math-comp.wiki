@@ -4,36 +4,38 @@ Suggested topics:
 
 - Libraries
    + Roadmap for merging big-enough, finmap and multinomial
-    - status
-      + bigenough subsumed by near
-      + finmap is in the progress to be merged in mathcomp in the form
-        of several PRs
-      + multinomial needs to be reworked
-      + finmap refactored to extract order and norm
-    - what to do?
-      + assia: can't we have an incremental roadmap?
-      + cyril: regarding finmap
-        * it is mostly a matter of copy-pasting chunks of code from
-          finmap.v into mathcomp (into seq, etc.)
-	* there is a performance issue
-      + maxime: potential issues should not block a merge
-      + the merge of finmap is blocking other merges
-      + assia: can it be done by the next meeting?
-	* hopefully another one with near?
-	  - Grab Existential variables... requires a plugin
-      + assia: is the dependency of multinomial w.r.t. bigenough
-        important?
-	* mpoly uses bigenough only 21 times
-      + enrico: target which version?
-	* cyril: let's target 1.9
-    - maxime: computation with finmap? is it part of the long-term plan?
-      + cyril: the current finmap does not compute
-      + erik: coqEAL provides computation
-	* does not rely on finmap but uses AVL trees from the standard
-          library
-      + assia: rename finmap? (no)
-   + Missing theory of valuation
-   + UTF8 notations
+     - status
+       + bigenough subsumed by near
+       + finmap is in the progress to be merged in mathcomp in the form
+         of several PRs
+       + multinomial needs to be reworked
+       + finmap refactored to extract order and norm
+     - what to do?
+       + assia: can't we have an incremental roadmap?
+       + cyril: regarding finmap
+         * it is mostly a matter of copy-pasting chunks of code from
+           finmap.v into mathcomp (into seq, etc.)
+	 * there is a performance issue
+       + maxime: potential issues should not block a merge
+       + the merge of finmap is blocking other merges
+       + assia: can it be done by the next meeting?
+	 * hopefully another one with near?
+           - Grab Existential variables... requires a plugin
+       + assia: is the dependency of multinomial w.r.t. bigenough
+         important?
+	 * mpoly uses bigenough only 21 times
+       + enrico: target which version?
+	 * cyril: let's target 1.9
+     - maxime: computation with finmap? is it part of the long-term plan?
+       + cyril: the current finmap does not compute
+       + erik: coqEAL provides computation
+	 * does not rely on finmap but uses AVL trees from the standard
+           library
+       + assia: rename finmap? (no)
+    + Missing theory of valuation
+       - not discussed
+    + UTF8 notations
+       - not discussed
 
 - Tactic language
    + `under` (assuming @erikmd will attend)
