@@ -53,10 +53,10 @@ Suggested topics:
          * over
            - terminator tactic
      - demo using eq_big (the extensionality lemma for bigops)
-     - detailed feedback appears as a comment by enrico in the [PR #9651](https://github.com/coq/coq/pull/9651#issuecomment-468335876)
+     - detailed feedback appears as a comment by enrico in the [PR coq/coq#9651](https://github.com/coq/coq/pull/9651#issuecomment-468335876)
 
 - Documentation
-  + [issue #9669](https://github.com/coq/coq/issues/9669) by enrico about the documentation of by [t1|t2]
+  + [issue coq/coq#9669](https://github.com/coq/coq/issues/9669) by enrico and [PR coq/coq#9672](https://github.com/coq/coq/pull/9672) (about the documentation of `by [t1|t2]`)
 
 - PRs to be discussed
 
