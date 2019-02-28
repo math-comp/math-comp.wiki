@@ -51,10 +51,10 @@ Suggested topics:
          * over
            - terminator tactics
      - demo using eq_bigr (the extensionality lemma for bigops)
-     - detailed feedback to appear as a comment by enrico in the PR #9651
+     - detailed feedback appears as a comment by enrico in the [PR #9651](https://github.com/coq/coq/pull/9651)
 
 - Documentation
-  + issue #9669 by enrico about the documentation of by [t1|t2]
+  + [issue #9669](https://github.com/coq/coq/issues/9669) by enrico about the documentation of by [t1|t2]
 
 - PRs to be discussed
 
