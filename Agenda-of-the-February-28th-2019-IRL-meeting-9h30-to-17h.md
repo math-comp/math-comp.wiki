@@ -26,7 +26,8 @@
 
 ## Minutes
 
-### CI (Erik)
+
+### CI (Erik presenting)
 
 PR -> Gitlab mirror -> 5 versions of Coq (8.6, 8.7 8.8 8.9 dev) on docker
 Documentation https://github.com/coq-community/docker-coq/wiki
@@ -175,9 +176,8 @@ Only one blocking PR for the release 1.8.0.
        + enrico: target which version?
          * cyril: let's target 1.9
      - maxime: computation with finmap? is it part of the long-term plan?
-       + cyril: the current finmap does not compute
-       + erik: coqEAL provides computation
-         * does not rely on finmap but uses AVL trees from the standard
+       + cyril: the current finmap does not compute and is not supposed to.
+       + erik: coqEAL provides computation for multinomials but does not rely on finmap but uses AVL trees from the standard
            library
        + assia: rename finmap? (no)
     + Missing theory of valuation
