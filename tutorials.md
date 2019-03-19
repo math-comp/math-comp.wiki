@@ -6,7 +6,7 @@ Books:
 Introductions:
 - [An introduction to small scale reflection in Coq](http://jfr.unibo.it/article/view/1979) by Georges Gonthier and Assia Mahboubi
 - [ITP 2013 tutorial: The Mathematical Components library](http://videos.rennes.inria.fr/Conference-ITP/indexAssiaMahboubiEnricoTassi.html) by Assia Mahboubi and Enrico Tassi
-- [[ITP 2016 tutorial: Mathematical Components, an Introduction|tutorial-itp2016]] by Yves Bertot, Cyril Cohen, Enrico Tassi and Laurent Thery.
+- [[ITP 2016 tutorial: Mathematical Components, an Introduction|tutorial-itp2016]] by Yves Bertot, Cyril Cohen, Assia Mahboubi, Enrico Tassi and Laurent Thery.
 - [Introduction to Mathematical Components](https://www.jstage.jst.go.jp/article/jssst/34/2/34_2_64/_pdf) by Reynald Affeldt (in Japanese, 日本語)
 
 Lectures:
