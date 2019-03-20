@@ -2,11 +2,11 @@
 
 Suggestions
 
+- Documentation
+
 - Automation
 
 - Computations
-
-- Documentation
 
 - Libraries
   + Missing theories (e.g. valuation)
