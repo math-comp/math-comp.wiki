@@ -32,8 +32,9 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
-- [[March 22nd 2019, Paris|Agenda-of-the-March-22nd-2019-IRL-meeting-9h30-to-17h]].
+- [[April 23rd 2019, Visioconference|Agenda-of-the-April-23rd-2019-meeting-9h30-to-12h30]].
 ## Previous Meetings
+- [[March 22nd 2019, Paris|Agenda-of-the-March-22nd-2019-IRL-meeting-9h30-to-17h]].
 - [[February 28th 2019, Sophia Antipolis|Agenda-of-the-February-28th-2019-IRL-meeting-9h30-to-17h]].
 - [[December 10th 2018, Visioconference|Agenda-of-the-December-10th-2018-meeting-9h30-to-12h30]].
 - [[October 25th 2018, Visioconference|Agenda-of-the-October-25th-2018-meeting,-14h-to--18h]]
