@@ -12,7 +12,7 @@
   nothing non-reviewed has been introduced.
 - Check if the history of the pull request is clean and rebased onto master. Clean histories are linear and each commit must have a good log message. No merges should be found in such a branch.
 - If all checks pass
-  + Merge now.
+  + Merge now (Create a merge commit).
   + Otherwise, identify what is missing and ping either a reviewer or
     the author.
 
