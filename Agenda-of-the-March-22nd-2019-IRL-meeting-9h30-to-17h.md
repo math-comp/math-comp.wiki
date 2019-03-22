@@ -32,3 +32,25 @@ Suggestions
 - Computations
 
 - Automation
+
+# Minutes
+## Roadmap for mathcomp
+- have one or two tutorials at most
+  + how to install
+  + how to use (reuse mathcomp winter school)
+- the current "tutorial" page should be renamed "bibliography"
+  + have a comprehensive list of publications
+  + either on a webpage which is not followed by search engines?
+  + or a bibtex?
+- updated deprecated tutorials (at least 2 + manual) on HAL
+- website
+  + Laurence is in charge of the website
+  + Maxime volunteers for moving the website to the root of
+    math-comp.github.io
+  + rephrase the main page: Cyril
+    * remove the link to reference manual
+    * mathcomp logo and not MSR
+    * links in both direction with mcb
+    * link to the install
+  + decide on a mathcomp logo: Enrico
+- include the tutorial in the CI and release process
