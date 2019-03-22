@@ -27,8 +27,9 @@
 
 ## Bureaucratic checks
 - Is the PR rebased or at least mergable with master? If not, ask the author of the PR to do it.
-- Is the history tidy? (no merge, as few commit as possible) If not, ask the author to tidy up.
+- Is the history tidy? (no merge, only meaningful commits) If not, ask the author to tidy up.
 - ChangeLog and doc are present and complete? If not, ask for it.
+- Check that there is a milestone.
 
 ## Contents checks
 - Are the ChangeLog and doc understandable by whomever it concerns?
