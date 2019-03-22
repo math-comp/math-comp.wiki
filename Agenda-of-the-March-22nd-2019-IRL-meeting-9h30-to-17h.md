@@ -2,30 +2,33 @@
 
 Suggestions
 
+- interns linked with mathcomp
+
 - Documentation
   + what is needed?
-  + Assia will show examples
+  + Let's find relevant examples
   + problems linked with ssr doc merged in coq's
-
-- Organization of an event
-
-- Automation
-
-- Computations
-
-- Libraries
-  + Missing theories (e.g. valuation)
-  + UTF8 notations
 
 - Current news
   + PR math-comp/math-comp#270
   + release
-  + interns linked with mathcomp
   + PR math-comp/math-comp#221
   + PR math-comp/math-comp#203
+  + dependent and positive finfun
+
+- Organization of an event
 
 - Roadmaps towards merges
   + finmap
   + multinomial
 
+- Libraries
+  + Missing theories (e.g. valuation)
+  + UTF8 notations
+
 - General list of current projects
+ + for discussion next time
+
+- Computations
+
+- Automation
