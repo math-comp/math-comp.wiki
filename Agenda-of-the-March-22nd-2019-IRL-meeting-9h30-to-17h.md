@@ -7,7 +7,7 @@ Suggestions
 - Documentation
   + what is needed?
   + Let's find relevant examples
-  + problems linked with ssr doc merged in coq's
+  + editing the ssr doc inside coq's
 
 - Current news
   + PR math-comp/math-comp#270
