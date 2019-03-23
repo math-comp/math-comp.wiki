@@ -185,7 +185,7 @@ Present : Reynald Affeldt,
 9. End of the meeting.
 
 
-## Roadmap for mathcomp
+## Roadmap for mathcomp website
 - have one or two tutorials at most
   + how to install
   + how to use (reuse mathcomp winter school)
