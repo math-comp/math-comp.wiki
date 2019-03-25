@@ -129,7 +129,7 @@ Present : Reynald Affeldt,
    - Some other improvements are discussed.
 
    - Kazuhiko : he has a modification to fintype that would make
-   the extraction of finfun run in linear time.
+   the extraction of finfun application (`fun_of_fin`) run in constant time.
    - Georges :  the proposed modification may not be compatible with the way the
    new version of finfun works now.
    - Georges : also PR #221 should be included in the Abel branch.
