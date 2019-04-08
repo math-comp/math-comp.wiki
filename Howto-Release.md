@@ -63,6 +63,6 @@ The Mathematical Components team
 - make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
 - `git checkout master && git pull origin master`
 - `git checkout -b mathcomp-1.8.0` 
-- `cp -r ~/work/mathcomp/opam/released/packages released/`
-- `git commit -a -m 'update mathcomp'`
+- `cp -r ~/work/math-comp/opam/released/packages released/`
+- `git commit -a -m 'update mathcomp packages'`
 - `git push`
