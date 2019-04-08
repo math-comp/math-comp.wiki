@@ -59,6 +59,10 @@ The Mathematical Components team
 ```
 
 ## Opam packages
+- run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
 - make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
 - `git checkout master && git pull origin master`
 - `git checkout -b mathcomp-1.8.0` 
+- `cp -r ~/work/mathcomp/opam/released/packages released/`
+- `git commit -a -m 'update mathcomp'`
+- `git push`
