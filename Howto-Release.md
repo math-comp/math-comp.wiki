@@ -12,13 +12,17 @@ Current model:
 - close milestone (button `Close` in the list of milestones).
 
 ## Check status of master (back from lunch)
-- CI green: look for green badge "pipeline" in https://github.com/math-comp/math-comp/
+- CI green
+  + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
+  + check if all supported Coq versions are checked by CI
 - `CHANGELOG.md` complete:
+  + check supported Coq versions are listed
   + top entry is the one about to be released (no "unreleased" section)
   + all relevant changes are listed: double check git history (commits)
 
+
 ## Release
-- https://github.com/math-comp/math-comp/releases/new
+- Go to https://github.com/math-comp/math-comp/releases/new in order to draft a new release
 - write in the `Tag version` text entry the version to be released prefixed with "mathcomp-",
   eg "mathcomp-1.8.0" and leave @ target "master"
 - title is "The Mathematical Components library X.Y.Z"
@@ -53,3 +57,8 @@ Best regards,
 -- 
 The Mathematical Components team 
 ```
+
+## Opam packages
+- make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
+- `git checkout master && git pull origin master`
+- `git checkout -b mathcomp-1.8.0` 
