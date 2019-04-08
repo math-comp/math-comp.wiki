@@ -32,6 +32,11 @@ Current model:
 - release the lock by sending an email on mathcomp-dev
 
 ## Advertise the release
+- compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.7.0 to 1.8.0):
+```sh
+git log mathcomp-1.7.0..mathcomp-1.8.0 --use-mailmap | grep Author: | sort -u | cut -d : -f 2 | cut -d '<' -f 1 | sed -e 's/ *$//' | tr -s '\n' ','
+ 
+```
 - write to the coq club and ssreflect mailing lists (currently `coq-club@inria.fr` and `ssreflect@msr-inria.inria.fr` ) a message following this template
 ```email
 Subject: MathComp X.Y.Z released
@@ -41,6 +46,7 @@ We are proud to announce the immediate availability of the Mathematical Componen
 
 This release is compatible with Coq 8.Y1, 8.Y2 and X.Y
 The main changes are  [... (if any) ...]
+We thank the following contributors ...
 See https://github.com/math-comp/math-comp/releases/tag/mathcomp-X.Y.Z to download or see the `CHANGELOG.md`.
 
 Best regards,
