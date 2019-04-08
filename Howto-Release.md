@@ -44,13 +44,12 @@ git log mathcomp-1.7.0..mathcomp-1.8.0 --use-mailmap | grep Author: | sort -u | 
 - write to the coq club and ssreflect mailing lists (currently `coq-club@inria.fr` and `ssreflect@msr-inria.inria.fr` ) a message following this template
 ```email
 Subject: MathComp X.Y.Z released
-# MathComp X.Y.Z released
 
 We are proud to announce the immediate availability of the Mathematical Components library version X.Y.Z.
 
 This release is compatible with Coq 8.Y1, 8.Y2 and X.Y
 The main changes are  [... (if any) ...]
-We thank the following contributors ...
+The contributors to this version are: ...
 See https://github.com/math-comp/math-comp/releases/tag/mathcomp-X.Y.Z to download or see the `CHANGELOG.md`.
 
 Best regards,
