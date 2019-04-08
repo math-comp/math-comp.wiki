@@ -4,6 +4,7 @@ Current model:
 - only 1 released branch (master)
 - all releases are tags on master (no branch for, say, 1.8.x releases)
 - changing the model requires "mergers" to be informed (eventually to be discussed to the next meeting)
+- the current process should take about 2h if everything goes well.
 
 ## Before you start the actual process (let's say in the morning before lunch)
 - send email to mathcomp-dev telling your colleagues to please don't merge until further notice
