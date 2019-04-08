@@ -65,4 +65,4 @@ The Mathematical Components team
 - `git checkout -b mathcomp-1.8.0` 
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
-- `git push`
+- `git push` (the follow the link printed by git in order to open the pull request) 
