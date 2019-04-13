@@ -35,6 +35,6 @@ The different steps are summarized below on a hypothetical example:
     ```
     where `github-branch` denotes the **name of the GitHub source branch of the PR, assuming it is part of the upstream `math-comp` repo**.
     If the PR is opened from a math-comp **fork**, the two `- /^github-branch$/` lines should be skipped.
-1. so the upcoming build CI in `pr-1234` (as well as in the `github-branch`, if specified) will use the relevant fourcolor branch, while after the merge in `master`, the regular branch of fourcolor will be used for all subsequent builds in `master`.
+1. so the upcoming CI builds in `pr-1234` (as well as in the `github-branch`, if specified) will use the relevant fourcolor branch, while after the merge in `master`, the regular branch of fourcolor will be used for all subsequent builds in `master`.
 1. after math-comp `master` has been built and pushed to https://hub.docker.com/r/mathcomp/mathcomp-dev, the downstream PR containing the non-backward-compatible patch can be merged.
 1. finally (for cleaning purposes), the commit that had changed the `.gitlab-ci.yml` file to configure the overlay can be reverted in `master` using [`git revert 〈COMMIT_HASH〉`](https://git-scm.com/docs/git-revert), as it is now a "no-op".
