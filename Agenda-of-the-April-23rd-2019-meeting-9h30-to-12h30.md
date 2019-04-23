@@ -57,3 +57,8 @@ CHECKPOINT in September
    - theory of symmetric polynomials
 5. Extension to polynomials that are symmetric on a subset of variables
 ```
+
+## Documentation
+
+Special meeting:
+Cyril, Assia, Georges, Marie, Reynald,...
