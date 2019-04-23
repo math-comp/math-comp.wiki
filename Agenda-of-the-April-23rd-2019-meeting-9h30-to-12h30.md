@@ -30,10 +30,15 @@ and it takes into accounts some problems we have encountered.
   Recommends having one file for released CHANGELOG and another one for unreleased.
 
 ## Various discussions on PR
-we discussed PRs #302, #203, #270, #328 and #259
+we discussed the following PRs:
+- #302 Georges will review,
+- #203 Maxime will ping people,
+- #270 Kazuiko and Cyril will adjust the final details before calling for reviews,
+- #328 Yves will do what he can and leave the rest to someone else and
+- #259 the PR will be merged without dependent finmap, which can be dealt with in a second round.
 
 ## Multinomials roadmap
-```
+
 Merge of dependencies:
 - merge finmap (with or without dependent finfun)
 - merge order
@@ -57,7 +62,6 @@ CHECKPOINT in September
    - homogenous polynomials
    - theory of symmetric polynomials
 5. Extension to polynomials that are symmetric on a subset of variables
-```
 
 ## Documentation
 
