@@ -65,4 +65,4 @@ Cyril, Assia, Georges, Marie, Reynald,...
 
 ## Next meeting
 
-Doodle upcomming
+Doodle https://framadate.org/5vp8jZ1embtJpLT8
