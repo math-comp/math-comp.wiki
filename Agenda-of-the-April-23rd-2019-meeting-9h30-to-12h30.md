@@ -62,7 +62,7 @@ CHECKPOINT in September
 ## Documentation
 
 Let's plan a special meeting. The participants may include
-Cyril, Assia, Georges, Marie, Reynald,...
+Cyril, Assia, Georges, Marie, Reynald, Enrico...
 
 ## Next meeting
 
