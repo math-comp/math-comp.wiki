@@ -46,6 +46,9 @@ Multinomials
 2. (Cyril) define eval as the compose of alg_lift and mon_lift
    (Cyril) define multinomials compositions using "lift"
 3. (PY) erase the beginning of mpoly and import monalg instead.
+
+CHECKPOINT in September
+
 4. try to to adapt the rest of mpoly, heavily parallelisable:
    - order monomials
    - theory of eval
