@@ -39,14 +39,14 @@ Merge of dependencies:
 - merge near
 
 Multinomials
-1. define alg_lift from 
+1. (Cyril) define alg_lift from 
    https://github.com/hivert/Coq-Combi/blob/Shuffle/theories/Dendri/shufflealg.v
-1. define monom_lift.
+   define monom_lift.
    https://github.com/math-comp/multinomials/issues/19#issuecomment-417678133
 1. order monomials (imports from mpoly)
-2. define eval as the compose of alg_lift and mon_lift
-2. define multinomials compositions using "lift"
-3. erase the beginning of mpoly and import monalg instead.
+2. (Cyril) define eval as the compose of alg_lift and mon_lift
+   (Cyril) define multinomials compositions using "lift"
+3. (PY) erase the beginning of mpoly and import monalg instead.
 4. try to to adapt the rest of mpoly
    - theory of eval
    - theory of composition
