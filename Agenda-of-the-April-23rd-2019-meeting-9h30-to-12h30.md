@@ -46,7 +46,7 @@ Multinomials
 1. order monomials (imports from mpoly)
 2. define eval as the compose of alg_lift and mon_lift
 2. define multinomials compositions using "lift"
-3. erase the beginng of mpoly (up to
+3. erase the beginning of mpoly and import monalg instead.
 4. try to to adapt the rest of mpoly
    - theory of eval
    - theory of composition
