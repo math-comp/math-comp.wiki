@@ -1,11 +1,11 @@
 - Discussing release model:
- + should we backport to 1.8.1 or refrain from merging pr for further milestones?
- + should we even have a 1.8.1 (backward compatible with 1.8.0)?
+  + should we backport to 1.8.1 or refrain from merging pr for further milestones?
+  + should we even have a 1.8.1 (backward compatible with 1.8.0)?
 - Roadmap for merging multinomials
 - Documentation
 
 # Minutes
-- Release model
+## Release model
 Enrico (by mail): release every 1 year, sooner if more content
 Georges: release minor versions for bugfixes, release every 6 month, and sooner if more content.
          What about development that goes to ssreflect, ssrbool and ssrfun?
@@ -16,7 +16,7 @@ Conclusion:
 - Release every 6 month / 1 year, and sooner if more content
 - We put additional content to ssreflect, ssrbool and ssrfun both in Coq and mathcomp
 
-- CI and big changes
+## CI and big changes
 Georges: how to make the CI pass on breaking changes
 Maxime: Coq uses overlays
 Cyril: Erik has documented it here https://github.com/math-comp/math-comp/wiki/How-to-add-overlays-for-PRs
