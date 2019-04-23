@@ -25,6 +25,8 @@ and it takes into accounts some problems we have encountered.
 - Cyril: Kazuiko did this for the order branch, and we should remove them before merging
 - Georges: agrees
 
-
+## Avoiding issues with CHANGELOG
+- Georges: How to avoid having old PR put changes into the wrong section of the CHANGELOG
+- 
 
 
