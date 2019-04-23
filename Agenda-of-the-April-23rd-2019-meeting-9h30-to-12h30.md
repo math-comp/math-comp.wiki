@@ -26,7 +26,7 @@ and it takes into accounts some problems we have encountered.
 - Georges: agrees
 
 ## Avoiding issues with CHANGELOG
-- Georges: How to avoid having old PR put changes into the wrong section of the CHANGELOG
-- 
+- Georges: How to avoid having old PR put changes into the wrong section of the CHANGELOG?
+  Recommends having one file for released CHANGELOG and another one for unreleased.
 
 
