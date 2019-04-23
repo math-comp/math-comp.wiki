@@ -47,7 +47,7 @@ Multinomials
    (Cyril) define multinomials compositions using "lift"
 3. (PY) erase the beginning of mpoly and import monalg instead.
 4. try to to adapt the rest of mpoly, heavily parallelisable:
-   - order monomials (imports from mpoly)
+   - order monomials
    - theory of eval
    - theory of composition
    - homogenous polynomials
