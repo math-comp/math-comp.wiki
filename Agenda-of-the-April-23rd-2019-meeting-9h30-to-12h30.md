@@ -29,4 +29,28 @@ and it takes into accounts some problems we have encountered.
 - Georges: How to avoid having old PR put changes into the wrong section of the CHANGELOG?
   Recommends having one file for released CHANGELOG and another one for unreleased.
 
+## Various discussions on PR
 
+## Multinomials battelplan
+```
+Merge of dependencies:
+- merge finmap (with or without dependent finfun)
+- merge order
+- merge near
+
+Multinomials
+1. define alg_lift from 
+   https://github.com/hivert/Coq-Combi/blob/Shuffle/theories/Dendri/shufflealg.v
+1. define monom_lift.
+   https://github.com/math-comp/multinomials/issues/19#issuecomment-417678133
+1. order monomials (imports from mpoly)
+2. define eval as the compose of alg_lift and mon_lift
+2. define multinomials compositions using "lift"
+3. erase the beginng of mpoly (up to
+4. try to to adapt the rest of mpoly
+   - theory of eval
+   - theory of composition
+   - homogenous polynomials
+   - theory of symmetric polynomials
+5. Extension to polynomials that are symmetric on a subset of variables
+```
