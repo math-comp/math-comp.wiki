@@ -31,7 +31,7 @@ and it takes into accounts some problems we have encountered.
 
 ## Various discussions on PR
 
-## Multinomials battelplan
+## Multinomials roadmap
 ```
 Merge of dependencies:
 - merge finmap (with or without dependent finfun)
