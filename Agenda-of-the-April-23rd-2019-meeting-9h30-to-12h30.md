@@ -62,3 +62,7 @@ CHECKPOINT in September
 
 Special meeting:
 Cyril, Assia, Georges, Marie, Reynald,...
+
+## Next meeting
+
+Doodle upcomming
