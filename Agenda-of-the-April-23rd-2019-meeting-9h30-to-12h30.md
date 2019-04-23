@@ -30,6 +30,7 @@ and it takes into accounts some problems we have encountered.
   Recommends having one file for released CHANGELOG and another one for unreleased.
 
 ## Various discussions on PR
+we discussed PRs #302, #203, #270, #328 and #259
 
 ## Multinomials roadmap
 ```
