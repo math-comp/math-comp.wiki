@@ -33,7 +33,7 @@ and it takes into accounts some problems we have encountered.
 we discussed the following PRs:
 - #302 Georges will review,
 - #203 Maxime will ping people,
-- #270 Kazuiko and Cyril will adjust the final details before calling for reviews,
+- #270 Kazuhiko and Cyril will adjust the final details before calling for reviews,
 - #328 Yves will do what he can and leave the rest to someone else and
 - #259 the PR will be merged without dependent finmap, which can be dealt with in a second round.
 
