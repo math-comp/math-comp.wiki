@@ -22,7 +22,7 @@ Conclusion:
 - Cyril: Erik has documented it here https://github.com/math-comp/math-comp/wiki/How-to-add-overlays-for-PRs
 and it takes into accounts some problems we have encountered.
 - Georges: There could also be a strategy of putting aliases for old names to new names, but does not like it
-- Cyril: Kazuiko did this for the order branch, and we should remove them before merging
+- Cyril: Kazuhiko did this for the order branch, and we should remove them before merging
 - Georges: agrees
 
 ## Avoiding issues with CHANGELOG
