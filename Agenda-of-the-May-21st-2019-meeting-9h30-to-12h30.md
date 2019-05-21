@@ -41,8 +41,18 @@
   + big-enough/near convergence? postponed to next meeting
   + hierarchy tests (#340) needs a fix to the make file, Enrico self assigns
   + PR (#203) evolves during the meeting and the ball is back in Cyril's field
-  + dune (316) ask how devel process works (load vo files in PG for example)
+  + dune (#316) ask how devel process works (load vo files in PG for example)
 
+* Topics for interns/PhD
+  + next meeting, running out of time
+
+* Computing in MC:
+  + Yves: intern wants to debug code by running it before he wants to prove it correct. Initially written in Python, and there it computes, then you go to Coq in `R : rcfType` and does not compute anymore. Yves hijacked locally the type variable `R` and notations, with some pain since one needs a bit of overloading for `==`, that he resolved to different symbols to avoid the problem. This was enough to get executable code in Coq and debug.
+    - Georges: hierarchy is transparent, you could admit the properties. This solves the overloading issue. You may still want to hijack square root for efficiency
+  + Assia: irrationality of \zeta(2) needs some computations
+    - ssralg->ring via ltac
+    - used to be using CoqEAL, now ported to current MC, no more CoqEAL? Cyril just released a version, but won't work out of the box (define the morph?) so some effort is needed
+    - options B, recent paper by Nicolas (title contains parametricity, univalence and transport): performance issue because of TC
 
  
 
