@@ -53,6 +53,7 @@
     - ssralg->ring via ltac
     - used to be using CoqEAL, now ported to current MC, no more CoqEAL? Cyril just released a version, but won't work out of the box (define the morph?) so some effort is needed
     - options B, recent paper by Nicolas (title contains parametricity, univalence and transport): performance issue because of TC
+  + discussion: seems a Coq problem in the large, not MC specific
 
  
 
