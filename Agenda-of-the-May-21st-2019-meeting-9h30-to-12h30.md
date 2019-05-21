@@ -24,3 +24,18 @@
   - Shepherd: Enrico
   - Guinea pig: Georges
 
+* PR check:
+  + Multinomial: September, nothing moves before that (#270)
+  + Finmap: nothing moves, just kept compiling (#259)
+    - Assia: can we chop it into smaller PRs?
+    - Cyril: yes, but I want to know where to cut 
+  + Fixpoint in finset (#382) is ready (a dependency of Finmap's PR)
+  + indexing functions for finTypes (#317) needs progress and Georges shall talk offline with Kazuhiko
+  + generalize sort (#328) easy to fix broken CI, should go in with other improvements, namely:
+    - some versions of the current lemmas for the more general sort
+    - use nonPropType or more maximal implicit arguments to repair views that now are too polymorphic
+  + invariant of merge sort (#361) is about complexity and we provide no theory, so it seems a bit out of place.
+    Georges has a pending review with these comments, just submitted.
+
+
+
