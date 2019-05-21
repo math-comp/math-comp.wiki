@@ -8,6 +8,8 @@
 
 # Minutes
 
+* Participants: Cyril, Yves, Maxime, Enrico, Kazuhiko, Pierre-Yves, Assia, Marie, Georges, Reynald 
+
 * 8.10 beta1 -> math-comp 1.8 fails to build. Two options
   - 1.8.1 : minimal changes just to make it build:
     + make a new branch from tag mathcomp-1.8.0
@@ -20,7 +22,7 @@
 
 * Shorten backward compatibility (may need to fix opam file)
 
-* Decision: release 1.9.0 is done by/before Just 1st, may 22
+* Decision: release 1.9.0 is done by/before Just 1st... drum roll... may 22nd!
   - Shepherd: Enrico
   - Guinea pig: Georges
 
@@ -34,8 +36,14 @@
   + generalize sort (#328) easy to fix broken CI, should go in with other improvements, namely:
     - some versions of the current lemmas for the more general sort
     - use nonPropType or more maximal implicit arguments to repair views that now are too polymorphic
-  + invariant of merge sort (#361) is about complexity and we provide no theory, so it seems a bit out of place.
+  + invariant of merge sort (#346) is about complexity and we provide no theory, so it seems a bit out of place.
     Georges has a pending review with these comments, just submitted.
+  + big-enough/near convergence? postponed to next meeting
+  + hierarchy tests (#340) needs a fix to the make file, Enrico self assigns
+  + PR (#203) evolves during the meeting and the ball is back in Cyril's field
+  + dune (316) ask how devel process works (load vo files in PG for example)
 
+
+ 
 
 
