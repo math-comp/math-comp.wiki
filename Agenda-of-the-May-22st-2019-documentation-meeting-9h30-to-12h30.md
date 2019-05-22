@@ -43,3 +43,8 @@ Maxime was afraid of dis-synchronization between this and the code, who and how 
   - explain in a few sentences which mathematical/CS intuitions do not apply to mathcomp
   - have a link to the winter schools. (e.g. "here is what you can do with matrices")
 - Assia: have a showcase.
+- Cyril: put keywords in comments of lemma, to help search engines and to point to appropriate documentation.
+- Reynald:
+  - reference to papers using theorems
+  - Gather winter school scripts in a repo and put them in the CI
+## Actions
