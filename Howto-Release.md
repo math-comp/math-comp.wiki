@@ -7,6 +7,7 @@ Current model:
 - the current process should take about 2h if everything goes well.
 
 ## Before you start the actual process (let's say in the morning before lunch)
+- (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
 - send email to mathcomp-dev telling your colleagues to please don't merge until further notice
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
