@@ -11,3 +11,10 @@
 
 ## Coq package management
 - raise the issue at the _User and Developper Coq meeting_
+
+# Visibility on Internet
+## Browing the web
+- "Mathematical Componenets" : site mcb -> put the link to lib earlier in the page
+- "Ssreflect" : 
+  - stackover
+  - ssreflect coq doc -> put a reference to mathcomp early
