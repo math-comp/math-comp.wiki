@@ -12,8 +12,10 @@ Current model:
   (eventually change the milestone of not-fixed/not-merged items)
 - close milestone (button `Close` in the list of milestones).
 - start rebuilding the doc by typing `cd docs/htmldoc && make` (it rebuilds the entire mathcomp)
-  + as of today building the doc, in particular the browsable graph, requires the lua scripting language
+  + building the doc, in particular the browsable graph, requires the lua scripting language
     see https://github.com/math-comp/math-comp/blob/master/docs/htmldoc/buildlibgraph
+  + building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
+    utility (brew package gnu-sed on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
 
 ## Check status of master (back from lunch)
 - CI green
