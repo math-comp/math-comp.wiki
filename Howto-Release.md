@@ -33,7 +33,7 @@ Current model:
 - Go to https://github.com/math-comp/math-comp/releases/new in order to draft a new release
 - write in the `Tag version` text entry the version to be released prefixed with "mathcomp-",
   eg "mathcomp-1.8.0" and leave @ target "master"
-- title is "The Mathematical Components library X.Y.Z"
+- title is "The Mathematical Components Library X.Y.Z"
 - In the description message list:
   + compatible Coq versions
   + main changes if any
