@@ -1,0 +1,1 @@
+Follow-up of https://github.com/math-comp/math-comp/wiki/Agenda-of-the-May-22nd-2019-documentation-meeting-9h30-to-12h30
