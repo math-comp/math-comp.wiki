@@ -11,11 +11,13 @@ Current model:
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - close milestone (button `Close` in the list of milestones).
+- start rebuilding the doc by typing `cd docs/htmldoc && make` (it rebuilds the entire mathcomp)
 
 ## Check status of master (back from lunch)
 - CI green
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
+- doc was successfully rebuilt: commit changes in docs/ with `git add docs/ && git commit -m 'doc regenerated'`
 - `CHANGELOG.md` complete:
   + check supported Coq versions are listed
   + top entry is the one about to be released (no "unreleased" section)
