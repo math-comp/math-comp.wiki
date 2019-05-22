@@ -40,4 +40,5 @@ Maxime was afraid of dis-synchronization between this and the code, who and how 
   - two levels:
     - instruction by instructions first
     - combining to go faster
+  - explain in a few sentences which mathematical/CS intuitions do not apply to mathcomp
 
