@@ -37,7 +37,7 @@ Current model:
 - In the description message list:
   + compatible Coq versions
   + main changes if any
-  + convenience link to the `CHANGELOG.md` file
+  + convenience link to the `CHANGELOG.md` file, eg `[CHANGELOG.md](https://github.com/math-comp/math-comp/blob/master/CHANGELOG.md)`
 - save the draft release
 - check it looks OK in https://github.com/math-comp/math-comp/releases
 - edit it one more and this time click "Publish the release"
