@@ -12,6 +12,8 @@ Current model:
   (eventually change the milestone of not-fixed/not-merged items)
 - close milestone (button `Close` in the list of milestones).
 - start rebuilding the doc by typing `cd docs/htmldoc && make` (it rebuilds the entire mathcomp)
+  + as of today building the doc, in particular the browsable graph, requires the lua scripting language
+    see https://github.com/math-comp/math-comp/blob/master/docs/htmldoc/buildlibgraph
 
 ## Check status of master (back from lunch)
 - CI green
