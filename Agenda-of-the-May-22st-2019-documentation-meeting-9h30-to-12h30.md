@@ -1,3 +1,5 @@
+Participants: Georges, Reynald, Marie, Assia, Enrico, Cyril.
+
 # Installation troubleshooting
 
 ## Troubleshooting opam
@@ -19,10 +21,14 @@
   - stackover
   - ssreflect coq doc -> put a reference to mathcomp early
 
-# Typical questions (by Assia)
+# Documenting the library
+## Typical questions (by Assia)
 - What exists? E.g. elementary number theory (scattered over `ssrnat`, `div`, `prime`). How to find which files are relevant?
 - Notations? Part of the information is in the headers, but this may not be enough
 - How do I make some types of proof steps?
   e.g. natural recursion, case analysis, ...
-  
+- where to find examples of use? (by Marie)
+- Enrico: search "number theory site:math-comp.github.io" or "trichotomy site:math-comp.github.io".
+- Assia: for trichotomy no pointer from the code to the documentation on how to use it.
 
+##
