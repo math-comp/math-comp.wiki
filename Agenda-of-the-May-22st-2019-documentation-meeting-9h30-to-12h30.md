@@ -47,4 +47,6 @@ Maxime was afraid of dis-synchronization between this and the code, who and how 
 - Reynald:
   - reference to papers using theorems
   - Gather winter school scripts in a repo and put them in the CI
+
 ## Actions
+TBD on July 1st, 2019
