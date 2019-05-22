@@ -30,6 +30,7 @@ Participants: Georges, Reynald, Marie, Assia, Enrico, Cyril.
 - where to find examples of use? (by Marie)
 - Enrico: search "number theory site:math-comp.github.io" or "trichotomy site:math-comp.github.io".
 - Assia: for trichotomy no pointer from the code to the documentation on how to use it.
+- Marie: How to use the hierarchy of morphisms and sub-structures? (Examples)
 
 Maxime was afraid of dis-synchronization between this and the code, who and how to maintain.
 
@@ -37,6 +38,6 @@ Maxime was afraid of dis-synchronization between this and the code, who and how 
 - Marie:
   - have examples of basic theorems in using each libraries
   - two levels:
-    - instruction by intructions first
+    - instruction by instructions first
     - combining to go faster
 
