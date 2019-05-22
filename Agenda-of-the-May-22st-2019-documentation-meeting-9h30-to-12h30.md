@@ -31,4 +31,12 @@ Participants: Georges, Reynald, Marie, Assia, Enrico, Cyril.
 - Enrico: search "number theory site:math-comp.github.io" or "trichotomy site:math-comp.github.io".
 - Assia: for trichotomy no pointer from the code to the documentation on how to use it.
 
-##
+Maxime was afraid of dis-synchronization between this and the code, who and how to maintain.
+
+## Suggestions
+- Marie:
+  - have examples of basic theorems in using each libraries
+  - two levels:
+    - instruction by intructions first
+    - combining to go faster
+
