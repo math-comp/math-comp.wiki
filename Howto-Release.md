@@ -18,7 +18,7 @@ Current model:
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
 - doc was successfully rebuilt
-  + commit changes in docs/ with `git add docs/ && git commit -m 'doc regenerated'`
+  + commit changes in docs/ with `git add docs/ && git commit -m 'htmldoc regenerated'`
 - `CHANGELOG.md` complete:
   + check supported Coq versions are listed
   + top entry is the one about to be released (no "unreleased" section)
