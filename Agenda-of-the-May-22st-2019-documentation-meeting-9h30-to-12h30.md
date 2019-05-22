@@ -7,6 +7,7 @@
 
 ## Alternative nix
 - more stable and flexible.
+- Cyril will use Assia as a Guinea Pig 
 
 ## Coq package management
 - raise the issue at the _User and Developper Coq meeting_
