@@ -88,7 +88,7 @@ To prepare the configuration and automatically build the images:
 - now follow [the instructions of the paragraph *Dockerize a new stable release of math-comp*](https://github.com/erikmd/docker-hub-helper#dockerize-a-new-stable-release-of-math-comp):
   - create the appropriate local branches with `… dhh create …`
   - browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/builds/edit
-  - in the Docker Hub interface, add automated build rules for each created branch (e.g. `1.9.0-coq-8.10`)
+  - in the Docker Hub interface, add automated build rules for each created branch (e.g. `1.9.0-coq-8.10`) and click on `Save`
   - simulate a push with `dhh push -n`
   - run `dhh push` (this pushes all needed branches, waiting 2s between each branch, and triggers Docker Hub's automated builds) 
 - monitor the builds with one of the URLs below (anyway, an e-mail notification will be sent in case of failure):
