@@ -75,3 +75,24 @@ The Mathematical Components team
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
 - `git push` (the follow the link printed by git in order to open the pull request) 
+
+## Docker images
+Relevant links include:
+- https://hub.docker.com/r/mathcomp/mathcomp/ (the Docker Hub repo that will gather the Docker images)
+- https://github.com/math-comp/docker-mathcomp (the GitHub repo hosting the corresponding Dockerfiles)
+- https://github.com/erikmd/docker-hub-helper (a CLI tool to help maintaining the `docker-mathcomp` Git repo)
+
+To prepare the configuration and automatically build the images:
+- *if you had already cloned `docker-mathcomp`,* follow [these instructions](https://github.com/erikmd/docker-hub-helper#update-if-the-remote-repo-was-forced-pushed-by-another-maintainer-or-so) to ensure you have retrieved the latest version of all branches. This step involves the command `dhh branches` (and if applicable, `dhh reset --all`) .
+- *otherwise,* run `git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`
+- now follow [these instructions](https://github.com/erikmd/docker-hub-helper#dockerize-a-new-stable-release-of-math-comp):
+  - create the appropriate local branches with `… dhh create …`
+  - browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/builds/edit
+  - in the Docker Hub interface, add automated build rules for each created branch (e.g. `1.9.0-coq-8.10`)
+  - simulate a push with `dhh push -n`
+  - run `dhh push` (this pushes all needed branches, waiting 2s between each branch, and triggers Docker Hub's automated builds) 
+- monitor the builds with one of the URLs below (anyway, an e-mail notification will be sent in case of failure):
+  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/builds
+  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/timeline
+  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/tags
+- announce the immediate availability of Docker images for the new release (useful for the CI of mathcomp-based projects)
