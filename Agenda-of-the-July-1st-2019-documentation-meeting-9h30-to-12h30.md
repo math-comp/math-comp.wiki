@@ -27,3 +27,5 @@ Decisions:
   - Issues regarding windows -> test coq windows installer (cf https://github.com/coq/coq/issues/10455)
 - Open zulip <- Cyril
 - Followup with nix (with Marie and PY). <- Cyril
+- Put one mathcomp school tutorial on the website. <- Marie tells us which is the easiest.
+- 
