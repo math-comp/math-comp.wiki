@@ -25,5 +25,5 @@ Decisions:
   - Change stylesheet
   - Minimal website (install (href INSTALL.md) + change contact + getting started) <- Assia
   - Issues regarding windows -> test coq windows installer (cf https://github.com/coq/coq/issues/10455)
-- Open zulip
-- Followup with nix (with Marie and PY).
+- Open zulip <- Cyril
+- Followup with nix (with Marie and PY). <- Cyril
