@@ -1,3 +1,5 @@
+Follow-up of https://github.com/math-comp/math-comp/wiki/Agenda-of-the-May-22nd-2019-documentation-meeting-9h30-to-12h30
+
 # Agenda
 - Installation and update (nix, opam, etc)
 - Tutorials: mathcomp in a hurry (mathcomp schools material, is one promoted?)
@@ -24,6 +26,4 @@ Decisions:
   - Minimal website (install (href INSTALL.md) + change contact + getting started) <- Assia
   - Issues regarding windows -> test coq windows installer (cf https://github.com/coq/coq/issues/10455)
 - Open zulip
-
-
-Follow-up of https://github.com/math-comp/math-comp/wiki/Agenda-of-the-May-22nd-2019-documentation-meeting-9h30-to-12h30
+- Followup with nix (with Marie and PY).
