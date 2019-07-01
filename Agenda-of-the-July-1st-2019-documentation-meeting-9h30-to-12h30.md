@@ -20,7 +20,7 @@ Follow-up of https://github.com/math-comp/math-comp/wiki/Agenda-of-the-May-22nd-
   - Getting started
   - Where to talk?
 
-Decisions:
+## Decisions:
 - Test ".org" website by Reynald
   - Change stylesheet
   - Minimal website (install (href INSTALL.md) + change contact + getting started) <- Assia
@@ -28,4 +28,3 @@ Decisions:
 - Open zulip <- Cyril
 - Followup with nix (with Marie and PY). <- Cyril
 - Put one mathcomp school tutorial on the website. <- Marie tells us which is the easiest.
-- 
