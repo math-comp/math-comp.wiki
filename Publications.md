@@ -1,5 +1,3 @@
-(an [older list](http://coqfinitgroup.gforge.inria.fr/ssreflect_world.html) with less papers but arranged as categories)
-
 # 2018 #
 
 George Pîrlea and Ilya Sergey. _Mechanising Blockchain Consensus_. CPP 2018
