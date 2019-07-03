@@ -1,3 +1,5 @@
+(contents moved [here](https://math-comp.github.io/papers.html) on 2019-07-02)
+
 # 2018 #
 
 George Pîrlea and Ilya Sergey. _Mechanising Blockchain Consensus_. CPP 2018
