@@ -1,3 +1,5 @@
+(contents has been duplicated [here](https://math-comp.github.io/documentation.html) on 2019-07-02)
+
 ## Books
 - [Programs and Proofs: Mechanizing Mathematics with Dependent Types](http://ilyasergey.net/pnp/) by Ilya Sergey
 - [Mathematical Components](https://math-comp.github.io/mcb/) by Assia Mahboubi and Enrico Tassi
