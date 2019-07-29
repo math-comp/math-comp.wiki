@@ -77,6 +77,10 @@ The Mathematical Components team
 - `git push` (the follow the link printed by git in order to open the pull request) 
 
 ## Docker images
+If the new mathcomp release drops compatibility with a given old release of Coq (say, 8.7), you need first to:
+- Browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/tags
+- Click on `latest-coq-8.7` → `Delete`.
+
 Relevant links include:
 - https://hub.docker.com/r/mathcomp/mathcomp/ (the Docker Hub repo that will gather the Docker images)
 - https://github.com/math-comp/docker-mathcomp (the GitHub repo hosting the corresponding Dockerfiles)
