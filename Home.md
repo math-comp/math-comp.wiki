@@ -33,8 +33,9 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
-- [[July 1st 2019, Documentation Visioconference|Agenda-of-the-July-1st-2019-documentation-meeting-9h30-to-12h30]].
+
 ## Previous Meetings
+- [[July 1st 2019, Documentation Visioconference|Agenda-of-the-July-1st-2019-documentation-meeting-9h30-to-12h30]].
 - [[May 22nd 2019, Documentation Visioconference|Agenda-of-the-May-22nd-2019-documentation-meeting-9h30-to-12h30]].
 - [[May 21st 2019, Visioconference|Agenda-of-the-May-21st-2019-meeting-9h30-to-12h30]].
 - [[April 23rd 2019, Visioconference|Agenda-of-the-April-23rd-2019-meeting-9h30-to-12h30]].
