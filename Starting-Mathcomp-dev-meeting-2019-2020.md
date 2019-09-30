@@ -1,6 +1,6 @@
 # Join the meeting
 
-TBA
+October 16th, 10h-13h (Europe/Paris). visio.inria.fr 304#4680
 
 # Agenda
 
