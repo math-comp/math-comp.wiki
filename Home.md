@@ -33,6 +33,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
+[[October 16th 2019, Kick-off'19 Visioconference| Starting-Mathcomp-dev-meeting-2019-2020]]
 
 ## Previous Meetings
 - [[July 1st 2019, Documentation Visioconference|Agenda-of-the-July-1st-2019-documentation-meeting-9h30-to-12h30]].
