@@ -5,6 +5,6 @@ See [here](https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md#na
 for the MathComp naming conventions.
 
 - `Search template.` only looks in the _conclusions_ of lemmas.
-To search everywhere, including premises, use `Search _ template.`.
+To search everywhere, including premises: `Search _ template.`
 
 - `Search _ (~~ ?b -> ~~ ?c).` does not find the contraposition lemmas from `ssrbool` because the search mechanism does not insert `is_true` coercions. See [issue #10808](https://github.com/coq/coq/issues/10808) to find out more.
