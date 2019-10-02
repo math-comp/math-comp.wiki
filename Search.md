@@ -13,4 +13,4 @@ To search everywhere, including premises: `Search _ template.`
 see [issue #8663](https://github.com/coq/coq/issues/8663).
 
 - To filter out some unwanted results use `-` prefix: `Search eq odd -coprime`.
-This will search for all lemmas that are equations (`eq`) involving odd numbers (`odd), excluding the lemmas about  coprimality.
+This will search for all lemmas that are equations (`eq`) involving odd numbers (`odd`), excluding the lemmas about  coprimality (`-coprime`).
