@@ -11,6 +11,10 @@ To search everywhere, including premises: `Search _ template.`
 
 - Strings and pattern indications can be interleaved, but the first indication _only_ has a special status if it is a pattern, the command: `Search "bij" (_ =1 _).` lists all the lemmas whose statement, including premises, features a `=1` and whose name contains the string `bij`.
 
+- The `Search` command does _not_ look inside definitions.
+This means `Search _ (?x + ?y = ?y + ?x).` will not find `addnC` lemma, but `Search _ commutative addn.` will.
+Notice that `Search _ commutative (_ + _).` won't help either.
+
 - `Search _ (~~ ?b -> ~~ ?c).` does not find the contraposition lemmas from `ssrbool` because the search mechanism does not insert `is_true` coercions. See [issue #10808](https://github.com/coq/coq/issues/10808) to find out more.
 
 - `Search "contra" in ssrbool.` does not work if `ssrbool` is imported from `mathcomp` and not `Coq` namespace.
