@@ -15,6 +15,8 @@ To search everywhere, including premises: `Search _ template.`
 The same happens for `ssreflect` and `ssrfun` modules.
 See [issue #206](https://github.com/math-comp/math-comp/issues/206) for more detail.
 
+- Patterns with holes should be surrounded by parentheses: `Search _ (_ + _).`.
+
 - SSReflect's Search tool does not take the Search Blacklist table into account,
 see [issue #8663](https://github.com/coq/coq/issues/8663).
 
