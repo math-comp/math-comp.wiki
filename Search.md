@@ -6,8 +6,10 @@
 See [here](https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md#naming-conventions-non-exhaustive)
 for the MathComp naming conventions.
 
-- `Search template.` only looks in the _conclusions_ of lemmas.
+- `Search pattern.` only looks in the _conclusions_ of lemmas.
 To search everywhere, including premises: `Search _ template.`
+
+- Strings and pattern indications can be interleaved, but the first indication _only_ has a special status if it is a pattern, the command: `Search "bij" (_ =1 _).` lists all the lemmas whose statement, including premises, features a `=1` and whose name contains the string `bij`.
 
 - `Search _ (~~ ?b -> ~~ ?c).` does not find the contraposition lemmas from `ssrbool` because the search mechanism does not insert `is_true` coercions. See [issue #10808](https://github.com/coq/coq/issues/10808) to find out more.
 
