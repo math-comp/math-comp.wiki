@@ -15,6 +15,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
+- [[Using Search command|Search]]
 - [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
 
 # Contributing
