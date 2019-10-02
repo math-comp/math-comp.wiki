@@ -40,5 +40,5 @@ This will search for all lemmas that are equations (`eq`) involving odd numbers 
 - To find a lemma saying that `?x - ?x = 0` one either has to know there is `self_inverse` definition:
 `Search _ self_inverse subn.`
 or use the following combination of patterns:
-`Search _ subn 0 -1.`. Here, `-1` is to exclude irrelevant entries with `1` (`S O`), `2` (`S (S O)), etc. as those contain zeros.
+`Search _ subn 0 -1.`. Here, `-1` is to exclude irrelevant entries with `1` (`S O`), `2` (`S (S O)`), etc. as those contain zeros.
 In both cases one needs to know he name of the operation behind the `-` notation (`subn`) 
