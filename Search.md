@@ -29,6 +29,7 @@ see [issue #8663](https://github.com/coq/coq/issues/8663).
 - The Search tool looks _only_ inside (directly or indirectly) `Require`d modules.
 
 - There is no a [Hoogle](https://hoogle.haskell.org)-like API search engine for Coq at the moment.
+One cannot search for lemmas in some global environment, e.g. in the opam Coq ecosystem.
 
 - To filter out some unwanted results use `-` prefix: `Search eq odd -coprime`.
 This will search for all lemmas that are equations (`eq`) involving odd numbers (`odd`), excluding the lemmas about  coprimality (`-coprime`).
