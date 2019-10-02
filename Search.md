@@ -1,8 +1,8 @@
 ## Search tips, tricks, and gotchas
 
-- Typical search pattern: `Search _ "prefix" "suffix"* (symbol|pattern)* in library.`.
+- Typical search pattern: `Search _ "prefix" "suffix"* (symbol|pattern)* in library.`
 See [here](https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md#naming-conventions-non-exhaustive)
-for the naming conventions.
+for the MathComp naming conventions.
 
 - `Search template.` only looks in the _conclusions_ of lemmas.
 To search everywhere, including premises, use `Search _ template.`.
