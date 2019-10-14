@@ -9,9 +9,11 @@ Add here your suggestions :
 - Merging [coq-void](https://github.com/arthuraa/coq-void)?
 - Meeting frequency (what about weekly short virtual meetings?)
 - Summary of [PR270](https://github.com/math-comp/math-comp/pull/270) : dispatching order and norm.
+  + can we merge by the end of the month?
 - Status of finmap
 - Next live meeting
 - News from Portland
 - Installation instructions
+- Documentation for naming conventions of structures and modules (where to put caps?)
 
 
