@@ -105,4 +105,4 @@ As of July 2019, one *opam issue* has to be taken into account for the `mathcomp
 - https://github.com/ocaml/opam/issues/3828
 - This only affects the `coqorg/coq:dev` image and children images based upon it.
 - **Workaround:** similarly to the [Dockerfile for branch `1.9.0-coq-dev`](https://github.com/math-comp/docker-mathcomp/blob/1.9.0-coq-dev/Dockerfile#L16-L29), for both `opam clean` lines, remove the `-c` flag that is present otherwise in the [Dockerfile for other branches](https://github.com/math-comp/docker-mathcomp/blob/master/Dockerfile#L16-L29).
-- This workaround will be not needed anymore once [PR ocaml/opam#3831](https://github.com/ocaml/opam/pull/3831) will be released with opam 2.1.0.
+- This workaround will be not needed anymore once [PR ocaml/opam#3831](https://github.com/ocaml/opam/pull/3831) will be released with opam 2.0.6.
