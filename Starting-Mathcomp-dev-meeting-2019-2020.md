@@ -4,6 +4,9 @@ October 16th, 10h-13h (Europe/Paris). visio.inria.fr 304#4680
 
 # Agenda
 
+- 10h (15', including connexion issues): Meetings (frequency + next live)
+- 10h15
+
 Add here your suggestions :
 
 - Merging [coq-void](https://github.com/arthuraa/coq-void)?
