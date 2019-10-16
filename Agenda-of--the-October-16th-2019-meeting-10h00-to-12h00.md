@@ -39,15 +39,16 @@ repository?
 - PYS: needs more distributive stuff and would like to have this now
 
 Discussion about about #270 (dispatching order and norm)
-- Assia: review is hard, canges large, motivations are unclear
+- Assia: review is hard, changes large, motivations are unclear
 - Kazuhiko: reply on the PR with some motivations and technical
   issues that should be solved by the PR
 - Reynald: says he is using this PR for MC analysis and it works for him
-- Assia explains that the lack of doc (eg migration instructions, HOWTO take
-  advantage of the new features) and communication with the PR authors made
+- Assia explains that the lack of doc (e.g. unclear or misleading file headers, 
+  no migration instructions, what are the new intended features, HOWTO take 
+  advantage of them) and communication with the PR authors made
   it harder to review, more frequent meetings can surely help
 - Maxime gives his perspective: description of the PR is quite low level, hard
-  to distill from it the piece of info Assia is looking for. It makes sense for
+  to distil from it the piece of info Assia is looking for. It makes sense for
   PR authors and reviewers to meet/skype with the sole purpose of working on
   the PR (it is a way to allocate a time slot shared among all parties involved)
 
@@ -55,7 +56,7 @@ Coq-void: Enrico thinks we should merge it, it is vacuously OK (and useful). But
 there is no PR for it, and we should ask Arthur. Enrico does it:
 https://github.com/arthuraa/coq-void/issues/1
 
-We postpone "news from Portland"
+We postpone "news from Portland".
 
 We postpone "Installation instructions", little news is that there are now some
 instructions for Windows.
