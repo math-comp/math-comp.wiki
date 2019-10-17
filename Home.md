@@ -34,9 +34,11 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
-[[October 16th 2019, Kick-off'19 Visioconference| Starting-Mathcomp-dev-meeting-2019-2020]]
+
+TBA
 
 ## Previous Meetings
+- [[October 16th 2019, Kick-off'19 Visioconference| https://github.com/math-comp/math-comp/wiki/Agenda-of--the-October-16th-2019-meeting-10h00-to-12h00]]
 - [[July 1st 2019, Documentation Visioconference|Agenda-of-the-July-1st-2019-documentation-meeting-9h30-to-12h30]].
 - [[May 22nd 2019, Documentation Visioconference|Agenda-of-the-May-22nd-2019-documentation-meeting-9h30-to-12h30]].
 - [[May 21st 2019, Visioconference|Agenda-of-the-May-21st-2019-meeting-9h30-to-12h30]].
