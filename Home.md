@@ -35,7 +35,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 # Meetings
 ## Next Meetings
 
-TBA
+[[October 31st, Visioconderence|https://github.com/math-comp/math-comp/wiki/Agenda-of-October-31-meeting-10:00-to-11:00]]
 
 ## Previous Meetings
 - [[October 16th 2019, Kick-off'19 Visioconference| https://github.com/math-comp/math-comp/wiki/Agenda-of--the-October-16th-2019-meeting-10h00-to-12h00]]
