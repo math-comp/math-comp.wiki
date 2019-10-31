@@ -8,9 +8,9 @@
 This is a compatibility breaking change. So we probably should have more discussion before merging.
 * Release of Coq 8.10, taking advantage of new features and dropping support for old versions of Coq
 
-# Parcipants
+# Participants
 
- Reynald Affeld, Yves Bertot, Cyril Cohen, Christian Doczkal, Georges Gonthier, Laurent Théry
+ Reynald Affeld, Yves Bertot, Cyril Cohen, Christian Doczkal, Georges Gonthier, Laurent Théry, Kazuhiko Sakaguchi
   
 # Minutes
 
