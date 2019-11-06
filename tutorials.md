@@ -16,6 +16,7 @@
 - [Coq/SSReflect/MathComp Tutorial](https://staff.aist.go.jp/reynald.affeldt/ssrcoq/) by Reynald Affeldt (in Japanese, 日本語)
 - [Advanced Coq Winter School 2016 for master students](https://team.inria.fr/marelle/en/advanced-coq-winter-school-2016/) by Cyril Cohen, Laurence Rideau, Enrico Tassi, Laurent Théry
 - [Coq Winter School 2017-2018 (SSReflect & MathComp)](https://team.inria.fr/marelle/en/coq-winter-school-2017-2018-ssreflect-mathcomp/) by Yves Bertot, Cyril Cohen, Laurence Rideau, Enrico Tassi and Laurent Théry
+- [Coq Winter School 2018-2019 (SSReflect & MathComp)](https://team.inria.fr/marelle/en/coq-winter-school-2018-2019-ssreflect-mathcomp/) by Yves Bertot, Cyril Cohen, Laurence Rideau, Enrico Tassi and Laurent Théry
 
 ## Cheatsheets
 - [Basic cheat sheet](http://www-sop.inria.fr/marelle/math-comp-tut-16/MathCompWS/basic-cheatsheet.pdf)
@@ -37,4 +38,3 @@
 - [Proof Engineering, from the Four Colour to the Odd Order Theorem](https://www.microsoft.com/en-us/research/video/proof-engineering-from-the-four-colour-to-the-odd-order-theorem/), Microsoft, 2016-07-16
 - [Computer-aided mathematical proof](https://www.newton.ac.uk/seminar/20170713090010001), Isaac Newton Institute, 2017-07-13
 - [The Logic of Real Proofs](https://www.youtube.com/watch?v=_NDD_jXGwk8), Federated Logic Conference, 2018-07-14
-
