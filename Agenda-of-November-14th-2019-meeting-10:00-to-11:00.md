@@ -5,3 +5,13 @@
   * finmap status
   * PR 270 status
   * documentation for naming conventions of structures and modules (incomming PR on `CONTRIBUTING.md`)
+
+# Minutes
+
+## Release
+
+- Coq 8.10 is out, should we release?
+- Enrico: takes 3h top, maybe good time since we are in a stable situation
+- GG: a finmap related change should go in before, something about general induction, eg `elim: x {2}x (ltnSn x)`; it could break on sets built on finmap since there are more occurrences of the set. We could avoid breakage with an helper lemma. GG does the PR.
+- Plan: we add the lemma for general induction then we release, RM are GG and Yves
+- RM postpone PR and issues from milestone 1.10 to 1.11 
