@@ -24,5 +24,6 @@
 ## PR270
 
 - progress report: 1 renaming to do before merge
+- some improvements can be made afterwards
 
 # Next fortnightly meeting is scheduled Nov 27 10AM do discuss finmap
