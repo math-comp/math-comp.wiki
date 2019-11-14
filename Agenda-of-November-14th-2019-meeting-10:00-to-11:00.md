@@ -27,4 +27,8 @@
 - some improvements can be made afterwards
 - let's merge just after the release
 
+## Documentation of naming conventions
+
+- merged
+
 # Next fortnightly meeting is scheduled Nov 27 10AM do discuss finmap
