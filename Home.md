@@ -22,6 +22,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
 - reviewing and following PR, please read [[Checklist-for-following,-reviewing-and-playing-with-a-PR]]
 - In case your PR breaks a dependency of math-comp, [[How-to-add-overlays-for-PRs]], so that it uses another branch of your dependency to run the test.
+- For release managers, [[Howto-Release.md]].
 
 # Using the Libraries
 
