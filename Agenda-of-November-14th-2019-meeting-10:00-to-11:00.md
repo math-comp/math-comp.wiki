@@ -25,5 +25,6 @@
 
 - progress report: 1 renaming to do before merge
 - some improvements can be made afterwards
+- let's merge just after the release
 
 # Next fortnightly meeting is scheduled Nov 27 10AM do discuss finmap
