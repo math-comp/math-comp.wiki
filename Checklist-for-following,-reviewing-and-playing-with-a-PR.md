@@ -11,6 +11,8 @@
 - Check if updates meet all reviewers recommendations, and that
   nothing non-reviewed has been introduced.
 - Check if the history of the pull request is clean and rebased onto master. Clean histories are linear and each commit must have a good log message. No merges should be found in such a branch.
+- Verify that automatic checks done by CI are successful
+  + In case of failure ask the author to prepare an overlay as described in [[How-to-add-overlays-for-PRs]]
 - If all checks pass
   + Merge now (Create a merge commit).
   + Otherwise, identify what is missing and ping either a reviewer or
