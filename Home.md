@@ -35,10 +35,10 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Meetings
 ## Next Meetings
-
-[[November 14th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-14th-2019-meeting-10:00-to-11:00]]
-
+- [[December 11th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-December-11th-2019-meeting-13:00-to-14:00]]
 ## Previous Meetings
+- [[November 28th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-27th-2019-meeting-10:00-to-11:30]]
+- [[November 14th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-14th-2019-meeting-10:00-to-11:00]]
 - [[October 31st 2019, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of--the-October-16th-2019-meeting-10h00-to-12h00]]
 - [[October 16th 2019, Kick-off'19 Visioconference| https://github.com/math-comp/math-comp/wiki/Agenda-of--the-October-16th-2019-meeting-10h00-to-12h00]]
 - [[July 1st 2019, Documentation Visioconference|Agenda-of-the-July-1st-2019-documentation-meeting-9h30-to-12h30]].
