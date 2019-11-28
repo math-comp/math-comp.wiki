@@ -1,7 +1,7 @@
 
  - Discussion: [PR #441](https://github.com/math-comp/math-comp/pull/441), that is required to help future inclusion of finmap.  It would be great that it is included in the release.
 
-     + PR #441 has too many merges.  It would be nice to advertise and forbid the use of "merging-by-default" that is forced by the github interface.
+     + PR #441 has too many merges.  It would be nice to forbid the use of "merging-by-default" that is forced by the github interface and advertise a better practice.
 
      + There are four lemmas in the family of `big_image` that have been moved to the section on abelian structures.  The change is lightweight for math-comp, because `big_image` is actually not used there.  Apart from this, porting
 most idioms to a new `big_enumP` lemma is described in the PR.  Porting is kept easy, because `index_enum_key` is kept transparent.
