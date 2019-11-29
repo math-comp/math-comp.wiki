@@ -36,11 +36,6 @@ Current model:
 - doc was successfully rebuilt
   + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'`
-- `CHANGELOG.md` complete:
-  + check supported Coq versions are listed
-  + top entry is the one about to be released (no "unreleased" section)
-  + all relevant changes are listed: double check git history (commits)
-
 
 ## Release
 - Go to https://github.com/math-comp/math-comp/releases/new in order to draft a new release
