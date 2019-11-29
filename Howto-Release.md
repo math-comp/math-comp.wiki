@@ -13,7 +13,14 @@ Current model:
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - close milestone (button `Close` in the list of milestones).
-- start rebuilding the doc by typing `cd docs/htmldoc && make` (it rebuilds the entire mathcomp)
+- start working on the documentation:
+  + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
+  + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
+  + `cd math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory mathcomp/_build_doc
+  + clone the math-comp web site  (math-comp.github.io)
+  + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
+  + `cd math-comp.github.io && rm -rf htmldoc`
+  + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
   + building the doc, in particular the browsable graph, requires the lua scripting language
     see https://github.com/math-comp/math-comp/blob/master/docs/htmldoc/buildlibgraph
   + building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
