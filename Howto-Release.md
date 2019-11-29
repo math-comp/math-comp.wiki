@@ -80,11 +80,13 @@ The Mathematical Components team
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
 - run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
 - make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
-- `git checkout master && git pull origin master`
+- `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
+- `git remote add USERNAME git@github.com:USERNAME/opam-coq-archive.git`
+- `git checkout master && git pull origin master` (if you use an old existing copy of the repository instead of the previous line)
 - `git checkout -b mathcomp-1.8.0` 
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
-- `git push` (the follow the link printed by git in order to open the pull request) 
+- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request) 
 
 ## Docker images
 If the new mathcomp release drops compatibility with a given old release of Coq (say, 8.7), you need first to:
