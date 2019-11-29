@@ -22,7 +22,7 @@ Current model:
   + `cd math-comp.github.io && rm -rf htmldoc`
   + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
   + building the doc, in particular the browsable graph, requires the lua scripting language
-    see https://github.com/math-comp/math-comp/blob/master/docs/htmldoc/buildlibgraph
+    see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
   + building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
     utility (brew package gnu-sed on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
 
