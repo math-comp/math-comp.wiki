@@ -12,6 +12,9 @@ Current model:
 - milestone faithful: look for [issues and PR with no milestone](https://github.com/math-comp/math-comp/pulls?utf8=%E2%9C%93&q=no%3Amilestone) that should belong to the current release, and give it the right milestone.
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
+- edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
+  + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases.
+  + empty CHANGELOG_UNRELEASED.md
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation:
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
