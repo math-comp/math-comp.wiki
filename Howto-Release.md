@@ -6,6 +6,9 @@ Current model:
 - changing the model requires "mergers" to be informed (eventually to be discussed to the next meeting)
 - the current process should take about 2h if everything goes well.
 
+## Prerequisites
+- The person in charge of the release should have accounts all services involved in the automatic verification of versions and pull requests: github.com, gitlab.com, and docker.com.  In addition, this person should be registered as a member of the math-comp organization on all these sites.
+
 ## Before you start the actual process (let's say in the morning before lunch)
 - (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice
