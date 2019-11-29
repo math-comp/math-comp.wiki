@@ -13,7 +13,8 @@ Current model:
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
-  + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases.
+  + check that supported Coq versions are listed
+  + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
   + empty CHANGELOG_UNRELEASED.md
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation:
