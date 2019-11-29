@@ -20,7 +20,6 @@ Current model:
   + clone the math-comp web site  (math-comp.github.io)
   + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
   + `cd math-comp.github.io && rm -rf htmldoc`
-  + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
   + building the doc, in particular the browsable graph, requires the lua scripting language
     see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
   + building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
@@ -31,7 +30,8 @@ Current model:
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
 - doc was successfully rebuilt
-  + commit changes in docs/ with `git add docs/ && git commit -m 'htmldoc regenerated'`
+  + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
+  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'`
 - `CHANGELOG.md` complete:
   + check supported Coq versions are listed
   + top entry is the one about to be released (no "unreleased" section)
