@@ -16,10 +16,10 @@ Current model:
 - start working on the documentation:
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
   + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
-  + `cd math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory mathcomp/_build_doc
+  + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory mathcomp/_build_doc
   + clone the math-comp web site  (math-comp.github.io)
   + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
-  + `cd math-comp.github.io && rm -rf htmldoc`
+  + `cd $FRESH_DIRECTORY/math-comp.github.io && rm -rf htmldoc`
   + building the doc, in particular the browsable graph, requires the lua scripting language
     see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
   + building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
