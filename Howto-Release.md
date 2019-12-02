@@ -89,6 +89,7 @@ The Mathematical Components team
 - `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request) 
 
 ## Docker images
+### Work on this section should be done only after the pull-request for opam packages has been duly merged.  The construction of docker images provoked by `dhh push` (see below) cannot happen before.
 If the new mathcomp release drops compatibility with a given old release of Coq (say, 8.7), you need first to:
 - Browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/tags
 - Click on `latest-coq-8.7` → `Delete`.
