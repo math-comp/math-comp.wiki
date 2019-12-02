@@ -96,7 +96,7 @@ If the new mathcomp release drops compatibility with a given old release of Coq 
 To release new Docker images for MathComp, relevant links include:
 - https://hub.docker.com/r/mathcomp/mathcomp/ (the Docker Hub repo that will gather the Docker images)
 - https://github.com/math-comp/docker-mathcomp (the GitHub repo hosting the corresponding Dockerfiles)
-- https://github.com/erikmd/docker-hub-helper (a CLI tool to help maintaining the `docker-mathcomp` Git repo)
+- https://github.com/erikmd/docker-hub-helper (a command line tool to help maintaining the `docker-mathcomp` Git repo), you should clone this repository and add it to your path.
 
 To prepare the configuration and automatically build the images:
 - *if you had already cloned `docker-mathcomp`,* follow [these instructions](https://github.com/erikmd/docker-hub-helper#update-if-the-remote-repo-was-forced-pushed-by-another-maintainer-or-so) to ensure you have retrieved the latest version of all branches. This step involves the command `dhh branches` (and if applicable, `dhh reset --all`) .
