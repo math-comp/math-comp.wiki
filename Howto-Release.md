@@ -91,7 +91,7 @@ The Mathematical Components team
 ## Docker images
 ### Work on this section should be done only after the pull-request for opam packages has been duly merged.  The construction of docker images provoked by `dhh push` (see below) cannot happen before.
 If the new mathcomp release drops compatibility with a given old release of Coq (say, 8.7), you need first to:
-- Browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/tags
+- Browse https://hub.docker.com/repository/docker/mathcomp/mathcomp/tags
 - Click on `latest-coq-8.7` → `Delete`.
 
 To release new Docker images for MathComp, relevant links include:
@@ -104,14 +104,14 @@ To prepare the configuration and automatically build the images:
 - *otherwise,* run `git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`
 - now follow [the instructions of the paragraph *Dockerize a new stable release of math-comp*](https://github.com/erikmd/docker-hub-helper#dockerize-a-new-stable-release-of-math-comp):
   - create the appropriate local branches with `… dhh create …`
-  - browse https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/builds/edit
+  - browse https://hub.docker.com/repository/docker/mathcomp/mathcomp/builds/edit
   - in the Docker Hub interface, add automated build rules for each created branch (e.g. `1.9.0-coq-8.10`) and click on `Save`
   - simulate a push with `dhh push -n`
   - run `dhh push` (this pushes all needed branches, waiting 2s between each branch, and triggers Docker Hub's automated builds) 
 - monitor the builds with one of the URLs below (anyway, an e-mail notification will be sent in case of failure):
-  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/builds
-  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/timeline
-  - https://cloud.docker.com/u/mathcomp/repository/docker/mathcomp/mathcomp/tags
+  - https://hub.docker.com/repository/docker/mathcomp/mathcomp/builds
+  - https://hub.docker.com/repository/docker/mathcomp/mathcomp/timeline (a manual refresh may be necessary)
+  - https://hub.docker.com/repository/docker/mathcomp/mathcomp/tags
 - announce the immediate availability of Docker images for the new release (useful for the CI of mathcomp-based projects)
 
 As of July 2019, one *opam issue* has to be taken into account for the `mathcomp/mathcomp:*-coq-dev` image:
