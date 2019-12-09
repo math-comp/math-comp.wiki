@@ -1,0 +1,1 @@
+* Big Operators over Setoids (issue [#407](https://github.com/math-comp/math-comp/issues/407))
