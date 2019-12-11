@@ -13,4 +13,5 @@
     However it is not clear there is a problem. We should make sure whether there is one or not.
   * it could be integrated by code duplication, and we could use the module to disambiguate between the leibniz and setoid versions.
   * we should make tests
-* 
+* PR [#270](https://github.com/math-comp/math-comp/pull/270)
+  * 
