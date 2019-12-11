@@ -11,4 +11,5 @@
   * replacing bigop lemmas with it could cause either compatibility issues (if there is a problem with setoid rewrite) or performance issues (if setoid rewrite does not notice that it could use substitution of Leibniz equality instead).
     However it is not clear there is a problem. We should make sure whether there is one or not.
   * it could be integrated by code duplication, and we could use the module to disambiguate between the leibniz and setoid versions.
+  * we should make tests
 * 
