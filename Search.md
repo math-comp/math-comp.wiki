@@ -44,4 +44,4 @@ or use the following combination of patterns:
 `Search _ subn 0 -1.`. Here, `-1` is to exclude irrelevant entries with `1` (`S O`), `2` (`S (S O)`), etc. as those contain zeros.
 In both cases one needs to know the name of the operation behind the `-` notation (`subn`).
 
-- An [example](https://stackoverflow.com/a/59300373/2747511) showing how to use the `Search` command to prove an arithmetic statement.
+- An [case study](https://stackoverflow.com/a/59300373/2747511) showing how to use the `Search` command to prove an arithmetic statement.
