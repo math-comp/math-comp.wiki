@@ -20,6 +20,9 @@ The different steps are summarized below on a hypothetical example:
         COQ_VERSION: "dev"
       # lines below have been added
       except:
+        - tags
+        - merge_requests
+        - schedules
         - /^pr-1234$/
         - /^github-branch$/
 
