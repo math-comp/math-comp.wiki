@@ -41,3 +41,11 @@ The different steps are summarized below on a hypothetical example:
 1. so the upcoming CI builds in `pr-1234` (as well as in the `github-branch`, if specified) will use the relevant fourcolor branch, while after the merge in `master`, the regular branch of fourcolor will be used for all subsequent builds in `master`.
 1. after math-comp `master` has been built and pushed to https://hub.docker.com/r/mathcomp/mathcomp-dev, the downstream PR containing the non-backward-compatible patch can be merged.
 1. finally (for cleaning purposes), the commit that had changed the `.gitlab-ci.yml` file to configure the overlay can be reverted in `master` using [`git revert $COMMIT_HASH`](https://git-scm.com/docs/git-revert), as it is now a "no-op".
+
+**Note:** as noticed in PR [#451](https://github.com/math-comp/math-comp/pull/451), we need to repeat [the lines below from the `.ci` job in .gitlab-ci.yml](https://github.com/math-comp/math-comp/blob/172a97da12ef741e8f2819473d3d4a115c744862/.gitlab-ci.yml#L128-L131) in the overlay job that adds other `except` rules, otherwise the scheduled pipeline that deploys math-comp master to `mathcomp/mathcomp-dev:coq-dev` on Docker Hub every night would fail:
+```yml
+except:
+  - tags
+  - merge_requests
+  - schedules
+```
