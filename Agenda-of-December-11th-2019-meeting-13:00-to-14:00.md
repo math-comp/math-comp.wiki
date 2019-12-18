@@ -14,4 +14,4 @@
   * it could be integrated by code duplication, and we could use the module to disambiguate between the leibniz and setoid versions.
   * we should make tests
 * PR [#270](https://github.com/math-comp/math-comp/pull/270)
-  * 
+  * Decision to merge it. And fix potential bugs or improve later.
