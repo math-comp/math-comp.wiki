@@ -38,6 +38,10 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 Please write any topic of interest at the bottom of the
 [[Topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
 
+To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
+
+Next meeting is 9/1/2020 10AM
+
 ### Previous Meetings (minutes)
 - [[December 11th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-December-11th-2019-meeting-13:00-to-14:00]]
 - [[November 28th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-27th-2019-meeting-10:00-to-11:30]]
