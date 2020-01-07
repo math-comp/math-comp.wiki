@@ -7,3 +7,7 @@ To join :
 - from a visioconference endpoint : call visio.inria.fr then enter the call ID : 293751732#
 - phone: +33 4 92 38 77 88 (77788), then enter 293751732#
 
+## Note the MC dev meeting organizer
+
+Please update this page if you change the name of the meeting. You can use the `invite -> copy information` menu to get this data.
+
