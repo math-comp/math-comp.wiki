@@ -1,3 +1,9 @@
+## User manual
+The user manual for the web application is [[hosted at cisco|https://www.cisco.com/c/en/us/support/conferencing/cisco-meeting-app/products-user-guide-list.html#anchor201]].
+
+----
+## French
+
 Vous êtes invité à la réunion en ligne "MC dev".
 
 Pour rejoindre :
@@ -7,6 +13,7 @@ Pour rejoindre :
 - par téléphone : +33 4 92 38 77 88 (77788), puis entrez 293751732#
 
 ----
+## English
 
 You're invited to "MC dev" online meeting.
 
