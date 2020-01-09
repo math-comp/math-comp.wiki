@@ -40,7 +40,7 @@ Please write any topic of interest at the bottom of the
 
 To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 
-Next meeting is 9/1/2020 10AM
+Next meeting is 30/1/2020 10AM
 
 ### Previous Meetings (minutes)
 - [[December 11th, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-December-11th-2019-meeting-13:00-to-14:00]]
