@@ -43,7 +43,7 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 Next meeting is 30/1/2020 10AM
 
 ### Previous Meetings (minutes)
-- [[January 9th 2020, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-the-January-9th-2020-meeting-10:00-to-10:30]]
+- [[January 9th 2020, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-the-January-9th-2020-meeting-10h00-to-10h30]]
 - [[December 11th 2019, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-December-11th-2019-meeting-13:00-to-14:00]]
 - [[November 28th 2019, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-27th-2019-meeting-10:00-to-11:30]]
 - [[November 14th 2019, Visioconference|https://github.com/math-comp/math-comp/wiki/Agenda-of-November-14th-2019-meeting-10:00-to-11:00]]
