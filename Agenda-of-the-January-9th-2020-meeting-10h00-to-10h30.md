@@ -14,7 +14,7 @@ next meeting. Anton asks if something could be done about the Notation warning t
 
 - 8.11 is about to be released. Laurent asks if we should also do a new release. Enrico says that the current release of ```mathcomp``` is ok with 8.11. Reynald said that we are not ready for a new release as some developments (like comp-analysis) are not in sync with master. The need for a new release will be discussed in the next meeting
 
-- As in 2-week time there is Popl, the next meeting will de on January, 30th.
+- As in 2-week time there is Popl, the next meeting will be on January, 30th.
 
 
 
