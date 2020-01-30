@@ -5,5 +5,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - release a version that includes #270
 
   * PY: I'll only be available 45min tomorrow, but i'd like to raise the issue of having PR #453 integrated before the release.
+  * Kazuhiko: I'd also like to have PR #429 integrated before the next release. It changes the ordering of arguments in the comparison predicates `leP`, `ltP`, `ltgtP`, etc. in order.v.
 
 - about warnings for duplicate CS declarations (Enrico)
