@@ -24,4 +24,7 @@ About `commutative` in mini mathcomp and the hack of making them `Notations`:
 - Search could see that the query is on a CS instance and rephrase the query on the abstract form
 - mini_bigop cannot find a place in MC, too different
 
+Laurent is curating:
+- https://github.com/math-comp/tutorial_material
+- extra material is welcome 
 
