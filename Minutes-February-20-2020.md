@@ -28,3 +28,4 @@ Laurent is curating:
 - https://github.com/math-comp/tutorial_material
 - extra material is welcome 
 
+Next meeting is on: 12 March at 11AM
