@@ -4,4 +4,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - making a beta (to be discussed with a RM, that is Yves + ...?)
 
-- Erik: as a follow-up https://github.com/math-comp/math-comp/issues/449 , one could debrief the current procedure https://github.com/math-comp/math-comp/wiki/How-to-add-overlays-for-PRs ? (and maybe consider an alternative procedure for overlays, similar to that of Coq where the `.gitlab-ci.yml` need not be modified by hand…)
+- Erik: [CI] as a follow-up https://github.com/math-comp/math-comp/issues/449 , one could debrief the current procedure https://github.com/math-comp/math-comp/wiki/How-to-add-overlays-for-PRs ? (and maybe consider an alternative procedure for overlays, similar to that of Coq where the `.gitlab-ci.yml` need not be modified by hand…)
+
+- Erik: [doc] suggestion regarding the wiki: add a ["custom sidebar"](https://github.com/math-comp/math-comp/wiki/_new?wiki%5Bname%5D=_Sidebar) to the [math-comp wiki](https://github.com/math-comp/math-comp/wiki) so that the main pages are more easily accessible? → easy to setup, but the pages to put forth could be discussed(?)
