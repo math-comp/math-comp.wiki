@@ -30,5 +30,5 @@ Doc:
 The history of MC disappeared from the forge:
 - Enrico: I think it is still there but not linked, I'll look into it
 
-
+Next meeting: 27 March at 11AM
 
