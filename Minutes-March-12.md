@@ -15,10 +15,10 @@ About the beta:
 Erik on CI:
 - a few PR are stuck and should be merged: PR #455 and PR #465
   - Cyril looks at them
-- cleanup the repository:
-  - moved to dockerhub
-  - script to be run regularly
-  - github BOT running the script
+- cleanup the GitLab temporary images:
+  - repository to be moved in https://gitlab.com/math-comp
+  - containing a script that can be run by GitLab CI
+  - GitLab (bot) user will run the script on a regular basis
 - CI is currently broken (coq.dev + MC.dev + finmap.dev)
   - Kazuhiko is working on a fix
   - lemma overloading was removed from CI since it is broken by Coq, not MC
