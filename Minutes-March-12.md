@@ -12,18 +12,23 @@ About the beta:
     - we may need to remove imaged for MC 1.7
 - Georges has a huge change about predicates on a finite support, but it is not for this release
 
-CI (Erik):
+Erik on CI:
 - a few PR are stuck and should be merged: PR #455 and PR #465
+  - Cyril looks at them
 - cleanup the repository:
   - moved to dockerhub
   - script to be run regularly
   - github BOT running the script
-- CI is currently broken
+- CI is currently broken (coq.dev + MC.dev + finmap.dev)
+  - Kazuhiko is working on a fix
+  - lemma overloading was removed from CI since it is broken by Coq, not MC
 
 Doc:
 - GH let's you add a page named sidebar that is always rendered as a sidebar
 - Cyril looking into it
 
+The history of MC disappeared from the forge:
+- Enrico: I think it is still there but not linked, I'll look into it
 
 
 
