@@ -8,8 +8,8 @@ About the beta:
 - we need to make a docker image for the beta, and an opam package as well
   - docker is now part of the release process
     - it went smooth last time
-  - we are reaching the limit number of images that we can store on docker hub
-    - we may need to remove imaged for MC 1.7
+  - we are reaching the limit number of images that we can automatically build on docker hub (25 according to [this page](https://forums.docker.com/t/limitation-of-count-of-build-rules/33502))
+    - we may need to remove images for MC 1.7
 - Georges has a huge change about predicates on a finite support, but it is not for this release
 
 Erik on CI:
