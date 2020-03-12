@@ -1,0 +1,29 @@
+About the beta:
+- Cyril: if you use numDomain or up, you get breakage
+- Yves is OK with it
+- Dates:
+  - beta: work starts around 20 march, released end march
+  - final: may?
+    - no major changes in master in between
+- we need to make a docker image for the beta, and an opam package as well
+  - docker is now part of the release process
+    - it went smooth last time
+  - we are reaching the limit number of images that we can store on docker hub
+    - we may need to remove imaged for MC 1.7
+- Georges has a huge change about predicates on a finite support, but it is not for this release
+
+CI (Erik):
+- a few PR are stuck and should be merged: PR #455 and PR #465
+- cleanup the repository:
+  - moved to dockerhub
+  - script to be run regularly
+  - github BOT running the script
+- CI is currently broken
+
+Doc:
+- GH let's you add a page named sidebar that is always rendered as a sidebar
+- Cyril looking into it
+
+
+
+
