@@ -10,10 +10,7 @@ About docker:
 
 Release:
   - Yves passed some knowledge to Reynald
-  - some PRs are stale:
-    - [[357|https://github.com/math-comp/math-comp/pull/357]]
-    - [[346|https://github.com/math-comp/math-comp/pull/346]]
-    - [[211|https://github.com/math-comp/math-comp/pull/211]]
+  - some PRs are stale: [[357|https://github.com/math-comp/math-comp/pull/357]] [[346|https://github.com/math-comp/math-comp/pull/346]] [[211|https://github.com/math-comp/math-comp/pull/211]]
     - release is an opportunity to help some progress to happen, eg [[221|https://github.com/math-comp/math-comp/pull/221]] the RM can salvage what is ready
   - some info fetched live for [[418|https://github.com/math-comp/math-comp/pull/418]]
 
