@@ -12,7 +12,7 @@ Release:
   - Yves passed some knowledge to Reynald
   - some PRs are stale: #357 #346 #211
     - release is an opportunity to help some progress to happen, eg #221 the RM can salvage what is ready
-  - some info fetched live the fly for #418
+  - some info fetched live for #418
 
 Next meeting:
   - April 8th 11AM
