@@ -1,4 +1,4 @@
-About PR #429:
+About PR https://github.com/math-comp/math-comp/pull/429:
   - looks ready, will be merged
 
 About https://github.com/math-comp/mathcomp-history-before-github
@@ -10,8 +10,8 @@ About docker:
 
 Release:
   - Yves passed some knowledge to Reynald
-  - some PRs are stale: #357 #346 #211
-    - release is an opportunity to help some progress to happen, eg #221 the RM can salvage what is ready
+  - some PRs are stale: https://github.com/math-comp/math-comp/pull/357 https://github.com/math-comp/math-comp/pull/346 https://github.com/math-comp/math-comp/pull/211
+    - release is an opportunity to help some progress to happen, eg https://github.com/math-comp/math-comp/pull/221 the RM can salvage what is ready
   - some info fetched live for #418
 
 Next meeting:
