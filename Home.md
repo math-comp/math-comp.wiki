@@ -7,6 +7,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Getting Started
 
+- [[Homepage|https://math-comp.github.io/]]
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
 - [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]]
@@ -17,6 +18,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
 - [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
+- Naming conventions: see the [[contribution guide|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] 
 
 # Contributing
 - writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
