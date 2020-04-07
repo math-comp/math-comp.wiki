@@ -1,4 +1,4 @@
-(contents moved [here](https://math-comp.github.io/installation.html) on 2019-07-02)
+(contents moved and expanded on [MathComp homepage](https://math-comp.github.io/installation.html) on 2019-07-02)
 
 - Resources available online:
   + math-comp/math-comp contains an [INSTALL.md](https://github.com/math-comp/math-comp/blob/master/INSTALL.md) file with detailed installation instructions using OPAM
