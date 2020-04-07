@@ -1,4 +1,4 @@
-(contents moved [here](https://math-comp.github.io/papers.html) on 2019-07-02)
+(contents moved and expanded on the [Mathcomp homepage](https://math-comp.github.io/papers.html) on 2019-07-02)
 
 # 2018 #
 
