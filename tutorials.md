@@ -1,4 +1,4 @@
-(contents has been duplicated [here](https://math-comp.github.io/documentation.html) on 2019-07-02)
+(contents have been duplicated and updated on the [homepage](https://math-comp.github.io/documentation.html) on 2019-07-02)
 
 ## Books
 - [Programs and Proofs: Mechanizing Mathematics with Dependent Types](http://ilyasergey.net/pnp/) by Ilya Sergey
