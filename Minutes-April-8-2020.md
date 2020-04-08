@@ -52,7 +52,7 @@
         for the second part: Hasn't this be essentially addressed by https://github.com/math-comp/math-comp/pull/393 ?
       + Close https://github.com/math-comp/math-comp/issues/136 ?
         it points to non-existing page
-        Postpone https://github.com/math-comp/math-comp/issues/212 ?
+      + Postpone https://github.com/math-comp/math-comp/issues/212 ?
 
 - Next meeting:
   - Constraints by Assia: possibly Monday or Friday at 11AM
