@@ -42,7 +42,7 @@ Please write any topic of interest at the bottom of the
 
 To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 
-Next meeting is ...
+Next meeting is decided by this poll https://framadate.org/MQg22Og7h2HrRIvu to be answered by Friday 10 April 2020
 
 ### Previous Meetings (minutes)
 - [[April 8, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-April-8-2020/]]
