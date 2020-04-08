@@ -55,4 +55,4 @@
       + Postpone https://github.com/math-comp/math-comp/issues/212 ?
 
 - Next meeting:
-  - Constraints by Assia: possibly Monday or Friday at 11AM
+  https://framadate.org/MQg22Og7h2HrRIvu
