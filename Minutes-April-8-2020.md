@@ -32,7 +32,7 @@
         needs a meeting (YB sent a message April 1st)
     - To postpone?
       + https://github.com/math-comp/math-comp/pull/433
-        gares doesn't care
+        gares doesn't mind
     - Postpone
       + https://github.com/math-comp/math-comp/pull/316
         agreed by ejgallego
