@@ -1,3 +1,10 @@
+- meta: about the release process
+  * release is occasion to look around, identify and push stale stuff
+  * but turns out to be a lot of work
+  * it could be done at another point in time (eg during MC meeting)
+  * probably the two actions (releasing and pushing stale stuff) should be de-correlate or releases are
+    going to be too much of an effort for people to volunteer
+  
 - about beta 1.11
   * Here is the memo that Reynald and Yves have been working on:
     - Merged
