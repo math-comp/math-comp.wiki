@@ -42,7 +42,7 @@ Current model:
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'` and push
 
 ## Release
-- Go to [[github.com/math-comp/math-comp/releases/new|https://github.com/math-comp/math-comp/releases/new?tag=mathcomp-&title=The%20Mathematical%20Components%20Library%20X.Y.Z&body=This%20release%20is%20compatible%20with%20Coq%20versions%208.7%2C%208.8%2C%208.9%2C%208.10%2C%20and%208.11.%0A%0AThe%20main%20improvements%20%5B...%5D%0A%0ASee%20the%20%5BCHANGELOG.md%5D(https%3A%2F%2Fgithub.com%2Fmath-comp%2Fmath-comp%2Fblob%2Fmaster%2FCHANGELOG.md)%20file%20for%20more%20details."]] in order to draft a new release
+- Go to [[github.com/math-comp/math-comp/releases/new|https://github.com/math-comp/math-comp/releases/new?tag=mathcomp-&title=The%20Mathematical%20Components%20Library%20X.Y.Z&body=This%20release%20is%20compatible%20with%20Coq%20versions%20%5B...%5D.%0A%0AThe%20main%20improvements%20%5B...%5D%0A%0ASee%20the%20%5BCHANGELOG.md%5D(https%3A%2F%2Fgithub.com%2Fmath-comp%2Fmath-comp%2Fblob%2Fmaster%2FCHANGELOG.md)%20file%20for%20more%20details."]] in order to draft a new release
 - write in the `Tag version` text entry the version to be released prefixed with "mathcomp-",
   eg "mathcomp-1.8.0" and leave @ target "master"
 - title is "The Mathematical Components Library X.Y.Z"
