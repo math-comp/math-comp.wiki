@@ -18,7 +18,7 @@ Current model:
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
   + check that supported Coq versions are listed
   + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
-  + empty CHANGELOG_UNRELEASED.md
+  + empty CHANGELOG_UNRELEASED.md (either empty the sub-sections, or restore the state from the commit at the previous release)
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation:
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
