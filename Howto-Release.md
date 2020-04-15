@@ -31,7 +31,6 @@ Current model:
       see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
     * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
       utility (brew package gnu-sed on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-  + `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
 
 ## Check status of master (back from lunch)
 - CI green
