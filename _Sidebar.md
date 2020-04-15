@@ -3,3 +3,4 @@
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
+- Howto [[release|Howto-Release]] or [[add an overlay|How-to-add-overlays-for-PRs]] or [[follow/review/play with a PR|Checklist-for-following,-reviewing-and-playing-with-a-PR]]
