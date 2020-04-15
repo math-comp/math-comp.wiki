@@ -9,7 +9,7 @@
   lemma
 
   ```
-  apply (iffP idP).
+  apply: (iffP idP).
   ```
 
 - This works with more complicated reflexion lemmas than ``idP`` , for example:
