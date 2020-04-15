@@ -19,6 +19,7 @@ Current model:
   + check that supported Coq versions are listed
   + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
   + empty CHANGELOG_UNRELEASED.md (either empty the sub-sections, or restore the state from the commit at the previous release)
+  + update the links at the top of CHANGELOG.md to point-jump to the last releases
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation:
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
@@ -38,7 +39,7 @@ Current model:
   + check if all supported Coq versions are checked by CI
 - doc was successfully rebuilt
   + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
-  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'`
+  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'` and push
 
 ## Release
 - Go to https://github.com/math-comp/math-comp/releases/new in order to draft a new release
