@@ -38,7 +38,7 @@ Current model:
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
 - doc was successfully rebuilt
-  + `mv $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
+  + `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'` and push
 
 ## Release
