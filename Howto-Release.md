@@ -27,7 +27,7 @@ Current model:
   + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory mathcomp/_build_doc
   + clone the math-comp web site  (math-comp.github.io)
   + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
-  + `cd $FRESH_DIRECTORY/math-comp.github.io` and remove all files except `libgraph.html` and the directory `js`
+  + `cd $FRESH_DIRECTORY/math-comp.github.io/htmldoc` and remove all files except `libgraph.html` and the directory `js`
     * building the doc, in particular the browsable graph, requires the lua scripting language
       see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
     * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
