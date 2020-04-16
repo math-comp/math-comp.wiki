@@ -115,5 +115,3 @@ To prepare the configuration and automatically build the images:
   - https://hub.docker.com/repository/docker/mathcomp/mathcomp/timeline (a manual refresh may be necessary)
   - https://hub.docker.com/repository/docker/mathcomp/mathcomp/tags
 - announce the immediate availability of Docker images for the new release (useful for the CI of mathcomp-based projects)
-
-~As of January 2020, the *opam issue* [ocaml/opam#3828](https://github.com/ocaml/opam/issues/3828) is resolved by opam 2.0.6 which incorporates [PR ocaml/opam#3831](https://github.com/ocaml/opam/pull/3831), so for the `mathcomp/mathcomp:*-coq-dev` images, we can just as well use the `-c` flag of `opam clean`, like other `mathcomp` images.~
