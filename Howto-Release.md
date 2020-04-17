@@ -7,9 +7,12 @@ Current model:
 - the current process should take about 2h if everything goes well.
 
 ## Prerequisites
-- The person in charge of the release should have accounts on all services involved in the automatic verification of versions and pull requests: github.com : math-comp/math-comp and math-comp/docker-mathcomp, gitlab.com : math-comp/math-comp, and docker.com : mathcomp.  In addition, this person should be registered as a member of the math-comp core team on all these sites.
-  + The person in charge of the docker images needs to be a member of the organization `mathcomp` on dockerhub.
+- The person in charge of the release should have accounts on all services involved in the automatic verification of versions and pull requests:
+  + `github.com` : `math-comp/math-comp` and `math-comp/docker-mathcomp`,
+  + `gitlab.com` : `math-comp/math-comp`, and
+  + `docker.com` : `mathcomp`.
     * This user should connect his/her dockerhub account with his/her github account.
+- In addition, this person should be registered as a member of the `math-comp` core team on all these sites.
 
 ## Before you start the actual process (let's say in the morning before lunch)
 - (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
