@@ -4,4 +4,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Out of curiosity, what is the status of mc_1_9 and mc_1_10 in ssrnat.v?
 - During the release process for 1.11.0+beta, we have identified a number of issues and PRs that could be addressed (we think) easily and we propose to provide this short list for discussion.
 - Communication channels
-- Apery repo in mathcomp's organization : is it possible to install some CI and how? which PRs would be relevant and how would they be handeled?
+- Apery repo in mathcomp's organization : is it possible to install some CI and how? which PRs would be relevant and how would they be handled?
