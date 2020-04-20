@@ -9,4 +9,8 @@ Enrico has the lock
 
 - we get the list of postponed to 1.12 in the topics for the next meeting
 
-- Cyril announces a Zulip instance for MC and Coq will be available in the future. https://coq.zulipchat.com
+- Cyril announces a Zulip instance for MC and Coq (and you name it) will be available in the future: https://coq.zulipchat.com
+  - ETA: end of April
+  - data from gitter will be imported
+
+- 
