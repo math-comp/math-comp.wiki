@@ -22,3 +22,9 @@ Enrico has the lock
   - Christian put his graph library in CoqCommunity using their default CI, and he thinks it would me
     more important to test against multiple MC versions, disregarding which Coq version (pick the latest)
 
+- Christian on beta testing the latest release
+  - there is an opam option to disable dependency checking and let you install what you want
+  - should we upper bound deps on MC
+
+- Cyril has some doc for MC with nix, planning to release it soon. Nix should solve some of the
+  problems we have with opam
