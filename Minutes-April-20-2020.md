@@ -7,4 +7,6 @@ Enrico has the lock
   - open an issue for 1.12, leave them there for 1.11
   - they also seem to be unused on github
 
+- we get the list of postponed to 1.12 in the topics for the next meeting
 
+- Cyril announces a Zulip instance for MC and Coq will be available in the future. https://coq.zulipchat.com
