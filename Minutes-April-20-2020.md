@@ -13,4 +13,12 @@ Enrico has the lock
   - ETA: end of April
   - data from gitter will be imported
 
-- 
+- Setting up CI for Apery (it has some deps), how to?
+  - it includes some extra for MC, orthogonal to CI
+  - Erik: you should also add Apery to MC ci
+  - the difficult thing is that Apery depends on some deps, and adding it to MC
+    ci would require to have them in the loop as well
+  - Erik has a much more complicated setup, will chat with Assia offline
+  - Christian put his graph library in CoqCommunity using their default CI, and he thinks it would me
+    more important to test against multiple MC versions, disregarding which Coq version (pick the latest)
+
