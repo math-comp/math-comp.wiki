@@ -10,8 +10,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
       to be replaced by another PR?
     * https://github.com/math-comp/math-comp/pull/433
       gares doesn't mind
-    *  https://github.com/math-comp/math-comp/pull/207
-      needs a meeting (YB sent a message April 1st)
+    * https://github.com/math-comp/math-comp/pull/207
+      needs a meeting
     * https://github.com/math-comp/math-comp/pull/357
   + Issues postponed to 1.12:
     * https://github.com/math-comp/math-comp/issues/92
