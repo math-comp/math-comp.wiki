@@ -1,1 +1,10 @@
 Enrico has the lock
+
+- what about mc_1_9 mc_1_10: a bit more than aliases, they can contain lemmas with different types.
+  - it does not print a warning
+  - but requires explicit opt-in by the user
+  - Enrico thinks their lifetime should be the same of deprecation aliases
+  - open an issue for 1.12, leave them there for 1.11
+  - they also seem to be unused on github
+
+
