@@ -12,7 +12,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
       gares doesn't mind
     *  https://github.com/math-comp/math-comp/pull/207
       needs a meeting (YB sent a message April 1st)
-    https://github.com/math-comp/math-comp/pull/357
+    * https://github.com/math-comp/math-comp/pull/357
   + Issues postponed to 1.12:
     * https://github.com/math-comp/math-comp/issues/92
     * https://github.com/math-comp/math-comp/issues/138
