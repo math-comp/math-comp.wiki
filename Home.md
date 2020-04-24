@@ -42,7 +42,7 @@ Please write any topic of interest at the bottom of the
 
 To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 
-Next meeting is 20th April 2020, 3PM (Paris time)
+Next meeting is 4th May 2020, 11AM (Paris time)
 
 ### Previous Meetings (minutes)
 - [[April 20, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-April-20-2020/]]
