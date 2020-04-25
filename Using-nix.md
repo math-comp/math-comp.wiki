@@ -1,4 +1,4 @@
-# Nix installation (pre-requisite to anything else on this page)
+# Nix installation (pre-requisite for the rest)
 
   - To install it on a single-user unix system where you have admin
     rights, just type:
@@ -27,12 +27,13 @@
 
   - This step only need to be done once on a same machine.
 
-# Use mathcomp with nix
+# Use mathcomp or extras with nix
 
 ## In a directory where there is a `default.nix` or `shell.nix`.
 ```bash
 nix-shell
 ```
+If it has been configured correctly, you should be a in context where you can develop on the current library.
 
 ## In any context.
 This provides a context with mathcomp and all extra packages.
@@ -45,8 +46,6 @@ This command takes additional arguments:
 --arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
 ```
 If `your-package-name` is in the `<nixpkgs>` repository, it will use the derivation from there.
-
-# Use mathcomp extra packages with nix
 
 # Troubleshooting
 
