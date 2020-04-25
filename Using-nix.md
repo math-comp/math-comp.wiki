@@ -1,3 +1,75 @@
-## How to use nix to build or get a shell with a custom version of mathcomp.
+# Nix installation (pre-requisite to anything else on this page)
 
-## How to use nix to build or get a shell for your project.
+  - To install it on a single-user unix system where you have admin
+    rights, just type:
+
+    ```sh
+    sh <(curl https://nixos.org/nix/install)
+    ```
+
+    You should run this under your usual user account, not as
+    root. The script will invoke `sudo` as needed. See [Troubleshooting](#error-when-installing-nix) in case of error.
+
+    For other configurations (in particular if multiple users share
+    the machine) or for nix uninstallation, go to the
+    [appropriate section of the nix manual](https://nixos.org/nix/manual/#ch-installing-binary).
+
+  - You need to set several environment variables before you proceed to step 2.
+    The simplest way to do so is to **log out from your session and log in again**.
+    See [Troubleshooting](#source-without-logging-out) if you prefer
+    not to terminate your session.
+
+  - To get some packages faster, do
+    ```sh
+    nix-env -iA nixpkgs.cachix
+    cachix use math-comp
+    ```
+
+  - This step only need to be done once on a same machine.
+
+# Use mathcomp with nix
+
+## The fastest possible way.
+```bash
+nix-shell https://tinyurl.com/math-comp-nix
+```
+
+# Use mathcomp extra packages with nix
+
+# Troubleshooting
+
+## Error when installing nix
+
+You may experience errors when installing nix.  If the installation
+stops with an error message similar to the following one
+
+> ...
+> installing 'nix-2.2.2'
+> error: cloning builder process: Operation not permitted
+> error: unable to start build process
+> ...
+
+it may be fixed by the following command (tested with Debian 9.9):
+
+```
+sudo sysctl kernel.unprivileged_userns_clone=1
+```
+## Error when executing make
+
+If the environment variable COQBIN is set, it is likely to point
+to the wrong binaries. If set, do:
+
+```
+export COQBIN=$(which coqtop | xargs dirname)/
+```
+
+## Source without Logging out
+
+Nix needs the user to set several environment variables and
+the nix installer appends a command for this purpose to the user's `.profile`.
+The Nix environment variables can actually be set from within any
+shell by sourcing the appropriate file:
+
+```
+. ${HOME}/.nix-profile/etc/profile.d/nix.sh
+```
