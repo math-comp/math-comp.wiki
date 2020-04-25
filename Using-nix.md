@@ -34,6 +34,7 @@
 nix-shell
 ```
 If it has been configured correctly, you should be a in context where you can develop on the current library.
+One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`
 
 ## In any context.
 This provides a context with mathcomp and all extra packages.
