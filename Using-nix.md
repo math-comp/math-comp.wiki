@@ -29,10 +29,22 @@
 
 # Use mathcomp with nix
 
-## The fastest possible way.
+## In a directory where there is a `default.nix` or `shell.nix`.
+```bash
+nix-shell
+```
+
+## In any context.
+This provides a context with mathcomp and all extra packages.
 ```bash
 nix-shell https://tinyurl.com/math-comp-nix
 ```
+This command takes additional arguments:
+```bash
+--argstr package your-package-name                       # to specify your own package
+--arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
+```
+If `your-package-name` is in the `<nixpkgs>` repository, it will use the derivation from there.
 
 # Use mathcomp extra packages with nix
 
