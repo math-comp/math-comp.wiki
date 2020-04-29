@@ -29,14 +29,7 @@
 
 # Use mathcomp or extras with nix
 
-## In a directory where there is a `default.nix` or `shell.nix`.
-```bash
-nix-shell
-```
-If it has been configured correctly, you should be a in context where you can develop on the current library.
-One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`
-
-## In any context.
+## In any context, anywhere, now.
 This provides a context with mathcomp and all extra packages.
 ```bash
 nix-shell https://tinyurl.com/math-comp-nix
@@ -47,6 +40,13 @@ This command takes additional arguments:
 --arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
 ```
 If `your-package-name` is in the `<nixpkgs>` repository, it will use the derivation from there.
+
+## In a directory where there is a `default.nix` or `shell.nix`.
+```bash
+nix-shell
+```
+If it has been configured correctly, you should be a in context where you can develop on the current library.
+One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`
 
 # Troubleshooting
 
