@@ -34,7 +34,7 @@ This provides a context with mathcomp and extra packages bigenough, finmap, mult
 ```bash
 nix-shell https://tinyurl.com/math-comp-nix
 ```
-This command takes additional arguments:
+This command could optionally take additional arguments:
 ```bash
 --argstr package your-package-name                       # to specify your own package
 --arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
