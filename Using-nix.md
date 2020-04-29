@@ -30,7 +30,7 @@
 # Use mathcomp or extras with nix
 
 ## In any context, anywhere, now.
-This provides a context with mathcomp and extra packages bigenough, finmap, multinomials, analysis and coqeal.
+This provides a context with mathcomp and extra packages bigenough, finmap, multinomials, analysis and coqeal (if possible).
 ```bash
 nix-shell https://tinyurl.com/math-comp-nix
 ```
