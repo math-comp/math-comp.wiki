@@ -39,7 +39,7 @@ This command could optionally take additional arguments:
 --argstr package your-package-name                       # to specify your own package
 --arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
 ```
-- if your arguments are not "too exotic", the cached binaries and vo should be downloaded and you should be set within a minute!
+- if you provided no arguments or if your arguments are not "too exotic" (TBD), the cached binaries and vo should be downloaded and you should be set within a minute!
 - if `your-package-name` is in `pkgs.coqPackages` in the currently used repository (cf https://github.com/math-comp/math-comp-nix/blob/master/default.nix#L2), it will use the derivation from there.
 - For `mathcomp`, instead of `"x.y.z"`, you may use any branch name (e.g. `"master"`) or a local path (e.g. `./.` or `~/git/math-comp/your-local-branch`)
 - You can also add to `config` the version, revision or path of other mathcomp packages you would like to use. e.g. `coqeal = "master";` or `finmap = ~/git/finmap/your-local-branch;` etc
