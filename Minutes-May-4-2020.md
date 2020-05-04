@@ -7,3 +7,10 @@
 
 - 493: seems safe to merge
 
+- 496: there is time to code this
+
+- 92: after #270, there is a plan for it. Cyril updating the issue.
+
+- 138: it is just a doc, Christian takes it
+
+
