@@ -21,3 +21,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * https://github.com/math-comp/math-comp/issues/327
     * https://github.com/math-comp/math-comp/issues/349
 - I have some PRs that should target version 1.11.0 ([#490](https://github.com/math-comp/math-comp/pull/490), [#495](https://github.com/math-comp/math-comp/pull/495), and maybe [#493](https://github.com/math-comp/math-comp/pull/493)) and have relevant questions. (Kazuhiko)
+- This issue should be fixed for version 1.11.0: #495 I encountered some while porting multinomials, and other by developing math-comp/analysis.
