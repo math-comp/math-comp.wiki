@@ -45,6 +45,7 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 Next meeting is 4th May 2020, 11AM (Paris time)
 
 ### Previous Meetings (minutes)
+- [[May 4, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-May-4-2020]]
 - [[April 20, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-April-20-2020/]]
 - [[April 8, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-April-8-2020/]]
 - [[March 27, 2020, Visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-March-27-2020]]
