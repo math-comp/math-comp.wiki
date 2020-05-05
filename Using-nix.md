@@ -34,22 +34,17 @@ This provides a context with mathcomp and extra packages bigenough, finmap, mult
 ```bash
 nix-shell https://tinyurl.com/math-comp-nix
 ```
-This command could optionally take additional arguments:
-```bash
---argstr package your-package-name                       # to specify your own package
---arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
-```
-- if you provided no arguments or if your arguments are not "too exotic" (TBD), the cached binaries and vo should be downloaded and you should be set within a minute!
-- if `your-package-name` is in `pkgs.coqPackages` in the currently used repository (cf https://github.com/math-comp/math-comp-nix/blob/master/default.nix#L2), it will use the derivation from there.
-- For `mathcomp`, instead of `"x.y.z"`, you may use any branch name (e.g. `"master"`) or a local path (e.g. `./.` or `~/git/math-comp/your-local-branch`)
-- You can also add to `config` the version, revision or path of other mathcomp packages you would like to use. e.g. `coqeal = "master";` or `finmap = ~/git/finmap/your-local-branch;` etc
+If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set within a minute!**
+
+See [more on this nix-shell](#more-on-nix-shell)
 
 ## In a directory where there is a `default.nix` or `shell.nix`.
 ```bash
 nix-shell
 ```
 If it has been configured correctly, you should be a in context where you can develop on the current library.
-One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`
+
+_(One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`)_
 
 # Troubleshooting
 
@@ -97,3 +92,15 @@ shell by sourcing the appropriate file:
 nix-shell https://tinyurl.com/math-comp-nix --arg config  '{coq = "8.10";  mathcomp = "1.11.0+beta"; finmap="master"}' --argstr my-package
 ```
 
+# More on nix-shell
+
+This `nix-shell https://tinyurl.com/math-comp-nix` command could **optionally** take additional arguments:
+```bash
+--argstr package your-package-name                       # to specify your own package
+--arg    config  '{coq = "x.y";  mathcomp = "x.y.z";}' # to change the versions of coq and mathcomp
+```
+- if your arguments are not "too exotic" (TBD), the cached binaries and vo should be downloaded and you should be set within a minute!
+- if `your-package-name` is in `pkgs.coqPackages` in the currently used repository (cf https://github.com/math-comp/math-comp-nix/blob/master/default.nix#L2), it will use the derivation from there.
+- For `mathcomp`, instead of `"x.y.z"`, you may use any branch name (e.g. `"master"`) or a local path (e.g. `./.` or `~/git/math-comp/your-local-branch`)
+- You can also add to `config` the version, revision or path of other mathcomp packages you would like to use. e.g. `coqeal = "master";` or `finmap = ~/git/finmap/your-local-branch;` etc
+- You can also call `nix-build` instead of `nix-shell` to build a package instead of getting a context for it.
