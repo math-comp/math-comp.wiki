@@ -84,15 +84,9 @@ shell by sourcing the appropriate file:
 . ${HOME}/.nix-profile/etc/profile.d/nix.sh
 ```
 
-
-# More examples
-
-- Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0+beta1.
-```
-nix-shell https://tinyurl.com/math-comp-nix --arg config  '{coq = "8.10";  mathcomp = "1.11.0+beta"; finmap="master"}' --argstr my-package
-```
-
 # More on this nix-shell
+
+## Options
 
 This `nix-shell https://tinyurl.com/math-comp-nix` command could **optionally** take additional arguments:
 ```bash
@@ -104,3 +98,10 @@ This `nix-shell https://tinyurl.com/math-comp-nix` command could **optionally** 
 - For `mathcomp`, instead of `"x.y.z"`, you may use any branch name (e.g. `"master"`) or a local path (e.g. `./.` or `~/git/math-comp/your-local-branch`)
 - You can also add to `config` the version, revision or path of other mathcomp packages you would like to use. e.g. `coqeal = "master";` or `finmap = ~/git/finmap/your-local-branch;` etc
 - You can also call `nix-build` instead of `nix-shell` to build a package instead of getting a context for it.
+
+## More examples
+
+- Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0+beta1.
+```
+nix-shell https://tinyurl.com/math-comp-nix --arg config  '{coq = "8.10";  mathcomp = "1.11.0+beta"; finmap="master"}' --argstr my-package
+```
