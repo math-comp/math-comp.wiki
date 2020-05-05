@@ -36,7 +36,7 @@ nix-shell https://tinyurl.com/math-comp-nix
 ```
 If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set within a minute!**
 
-See [more on this nix-shell](#more-on-this-nix-shell)
+See [more on this nix-shell](#more-on-this-nix-shell).
 
 ## In a directory where there is a `default.nix` or `shell.nix`.
 ```bash
