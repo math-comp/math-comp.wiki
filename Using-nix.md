@@ -99,6 +99,11 @@ This `nix-shell https://tinyurl.com/math-comp-nix` command could **optionally** 
 - You can also add to `config` the version, revision or path of other mathcomp packages you would like to use. e.g. `coqeal = "master";` or `finmap = ~/git/finmap/your-local-branch;` etc
 - You can also call `nix-build` instead of `nix-shell` to build a package instead of getting a context for it.
 
+## In shell commands
+
+Once inside a shell,
+- you can access the available packages with the command `nixEnv`
+
 ## Examples
 
 - Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0+beta1.
