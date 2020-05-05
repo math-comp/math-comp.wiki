@@ -102,6 +102,8 @@ This `nix-shell https://tinyurl.com/math-comp-nix` command could **optionally** 
 ## Examples
 
 - Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0+beta1.
-```
-nix-shell https://tinyurl.com/math-comp-nix --arg config  '{coq = "8.10";  mathcomp = "1.11.0+beta"; finmap="master"}' --argstr my-package
-```
+  ```
+  nix-shell https://tinyurl.com/math-comp-nix \
+    --arg config  '{coq = "8.10";  mathcomp = "1.11.0+beta"; finmap="master"}' \
+    --argstr package my-package
+  ```
