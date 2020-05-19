@@ -21,6 +21,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * [#480](https://github.com/math-comp/math-comp/issues/480)
     * [#500](https://github.com/math-comp/math-comp/issues/500)
     * [#508](https://github.com/math-comp/math-comp/issues/508)
+    * [#491](https://github.com/math-comp/math-comp/issues/491) (PR [#499](https://github.com/math-comp/math-comp/pull/499))
   + (some were discussed in previous meetings, see https://github.com/math-comp/math-comp/wiki/Minutes-May-4-2020)
 - Discuss Cyril's syntax proposal adding ssreflect default ltac in view notations for rewriting (essentially for lemmas such as `inE`, `mxE`) and other old requests (cf [#501](https://github.com/math-comp/math-comp/pull/501) and [#502](https://github.com/math-comp/math-comp/pull/502)) for 1.12 (hence dropping support for Coq < 8.10)
 - [#504](https://github.com/math-comp/math-comp/pull/504) for 1.11 or 1.12?
