@@ -1,0 +1,3 @@
+- Assia will send a poll to find a new slot for the calls.
+- Yves provides some feedback about PR #346, after his discussion with Karl. They propose to ultimately merge the code proposed by Georges, after having improved documentation. This is a milestone for release 1.12.
+- There is discussion about nix+opam, but not about the documentation by Cyril, because he is not connected. Feedback mostly from Reynald, Enrico, Erik. Nix is documented on coq-community but mostly from a CI perspective. Information is hard to find for setting up one's own package. But nix is nice (> opam) for working with experimental branches and/or with libs depending on other coq libs (e.g. mathcomp-analysis, hierarchy-builder, apery).
