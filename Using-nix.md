@@ -31,7 +31,7 @@
     cachix use math-comp
     ```
 
-  - This step only need to be done once on a same machine.
+  - **These steps only need to be done once on a same machine.**
 
 # Use mathcomp or extras with nix
 
