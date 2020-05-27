@@ -11,6 +11,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - [[Tutorials, teaching material|tutorials]]
 - [[Installation using OPAM|install-opam]]
 - [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]]
+- [[Mathcomp on nix|https://github.com/math-comp/math-comp/wiki/Using-nix]]
 
 # Tips
 
