@@ -1,3 +1,9 @@
+- [Nix installation (pre-requisite for the rest)](#nix-installation--pre-requisite-for-the-rest-)
+- [Use mathcomp or extras with nix](#use-mathcomp-or-extras-with-nix)
+- [Make your own package](#make-your-own-package)
+- [Troubleshooting](#troubleshooting)
+- [More on this nix-shell](#more-on-this-nix-shell)
+
 # Nix installation (pre-requisite for the rest)
 
   - To install it on a single-user unix system where you have admin
@@ -45,6 +51,37 @@ nix-shell
 If it has been configured correctly, you should be a in context where you can develop on the current library.
 
 _(One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`)_
+
+# Make your own package
+
+## Locally
+
+1. Download the latest `default.nix`
+```bash
+$ nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix
+```
+
+2. Declare your package name
+```bash
+$ echo '"mathcomp-mypackage"' > package.nix
+```
+
+3. Write the specific `config.nix`, e.g.
+```
+pkgs: {
+  coq = "8.10"; # optional, if you want to override the default coq version
+  mathcomp = "1.10.0"; # optional, if want to override the default mathcomp version
+  mathcomp-real-closed = "1.0.3"; # optional, if you want to override other packages, e.g. real-closed
+  mathcomp-mypackage = {
+    # the name above must match the one in package.nix, required only if nix does not know about it
+    src = ./.; # required
+    # and optionally list of dependencies, which will be transitively closed e.g. real-closed
+    propagatedBuildInputs = with pkgs.coqPackages [ mathcomp-real-closed ];
+  };
+}
+  
+## Sharing a package on nixpkgs
+
 
 # Troubleshooting
 
