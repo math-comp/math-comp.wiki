@@ -83,6 +83,7 @@ pkgs: {
   
 ## Sharing a package on nixpkgs
 
+Clone https://github.com/NixOS/nixpkgs and edit `pkgs/development/coq-modules/mathcomp/extra.nix` following the instructions in the header (https://github.com/NixOS/nixpkgs/blob/f42b3aca77766545e6bf136580c55183373ac4a2/pkgs/development/coq-modules/mathcomp/extra.nix#L46-L66).
 
 # Troubleshooting
 
