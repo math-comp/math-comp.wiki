@@ -79,6 +79,7 @@ pkgs: {
     propagatedBuildInputs = with pkgs.coqPackages [ mathcomp-real-closed ];
   };
 }
+```
   
 ## Sharing a package on nixpkgs
 
