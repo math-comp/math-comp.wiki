@@ -50,8 +50,6 @@ nix-shell
 ```
 If it has been configured correctly, you should be a in context where you can develop on the current library.
 
-_(One can create a default `default.nix` using `nix-shell https://tinyurl.com/math-comp-nix --run nixDefault > default.nix`)_
-
 # Make your own package
 
 ## Locally
