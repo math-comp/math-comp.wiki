@@ -5,7 +5,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Automated generation of description files for CI / packaging: are specific (undocumented) tools like [packager](https://github.com/math-comp/math-comp/blob/master/etc/utils/packager) still relevant or could we use/contribute to coq-community's ones?
 - We should consider submitting something to [this](https://think.taylorandfrancis.com/special_issues/interactive-theorem/).
 - Nix shell for math-comp and some math-comp add-ons (https://github.com/math-comp/math-comp/wiki/Using-nix)
-- Feedback on packaging for Coq call?
+- Feedback on nix+opam packaging for Coq call?
 - During the release process for 1.11.0+beta, we have identified a number of issues and PRs that could be addressed (we think) easily and we propose to provide this short list for discussion
   + PRs postponed to 1.12
     * [#316](https://github.com/math-comp/math-comp/pull/316)
@@ -25,5 +25,3 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * [#491](https://github.com/math-comp/math-comp/issues/491) (PR [#499](https://github.com/math-comp/math-comp/pull/499))
   + (some were discussed in previous meetings, see https://github.com/math-comp/math-comp/wiki/Minutes-May-4-2020)
 - Discuss Cyril's syntax proposal adding ssreflect default ltac in view notations for rewriting (essentially for lemmas such as `inE`, `mxE`) and other old requests (cf [#501](https://github.com/math-comp/math-comp/pull/501) and [#502](https://github.com/math-comp/math-comp/pull/502)) for 1.12 (hence dropping support for Coq < 8.10)
-- Discuss CI policy for `math-comp/*` repos regarding the Coq versions to test? the same as in `math-comp/math-comp` CI?  
-    in particular, [`odd-order` is only tested with Coq 8.7.2 using Travis](https://github.com/math-comp/odd-order/blob/2b62785ca74ce7c6720df7539939b83d1006e487/.travis.yml); there is PR [math-comp/odd-order#16](https://github.com/math-comp/odd-order/pull/16) but maybe a switch to GitHub Actions would be convenient?
