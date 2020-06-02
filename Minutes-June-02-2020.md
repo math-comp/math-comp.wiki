@@ -22,4 +22,6 @@
   - template is taken from coq-community, very easy
 
 - About #501/#502
+  - need feedback form Ltac experts on https://github.com/math-comp/math-comp/pull/501/files#diff-a6f6aa5ebb042f5ccd8936b292342547
+  - maybe `=> /[/def]` is not really needed
   
