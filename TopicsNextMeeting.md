@@ -25,3 +25,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * [#491](https://github.com/math-comp/math-comp/issues/491) (PR [#499](https://github.com/math-comp/math-comp/pull/499))
   + (some were discussed in previous meetings, see https://github.com/math-comp/math-comp/wiki/Minutes-May-4-2020)
 - Discuss Cyril's syntax proposal adding ssreflect default ltac in view notations for rewriting (essentially for lemmas such as `inE`, `mxE`) and other old requests (cf [#501](https://github.com/math-comp/math-comp/pull/501) and [#502](https://github.com/math-comp/math-comp/pull/502)) for 1.12 (hence dropping support for Coq < 8.10)
+- Discuss CI policy for `math-comp/*` repos regarding the Coq versions to test? the same as in `math-comp/math-comp` CI?  
+    in particular, [`odd-order` is only tested with Coq 8.7.2 using Travis](https://github.com/math-comp/odd-order/blob/2b62785ca74ce7c6720df7539939b83d1006e487/.travis.yml); there is PR [math-comp/odd-order#16](https://github.com/math-comp/odd-order/pull/16) but maybe a switch to GitHub Actions would be convenient?
