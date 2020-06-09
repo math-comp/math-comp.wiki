@@ -100,6 +100,8 @@ We are proud to announce the immediate availability of the Mathematical Componen
 This release is compatible with Coq 8.Y1, 8.Y2 and X.Y
 The main changes are  [... (if any) ...]
 The contributors to this version are: ...
+We also wish to thank all the reviewers of the various contributions.
+
 See https://github.com/math-comp/math-comp/releases/tag/mathcomp-X.Y.Z to download or see the `CHANGELOG.md`.
 
 Best regards,
