@@ -20,7 +20,8 @@ Current model:
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
-```We are now starting the release process for mathcomp v1.11.  All pull requests targeted to this release have been merged. 
+```
+We are now starting the release process for mathcomp v1.11.  All pull requests targeted to this release have been merged. 
 
 This message grabs the lock on the master branch.
 
