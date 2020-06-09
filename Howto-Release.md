@@ -21,11 +21,13 @@ Current model:
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
 ```
-We are now starting the release process for mathcomp v1.11.  All pull requests targeted to this release have been merged. 
-
+We are now starting the release process for mathcomp v${version}
+All pull requests targeted to this release have been merged. 
 This message grabs the lock on the master branch.
 
-Please refrain from adding anything to the master branch until the lock is released.
+**Please refrain from adding anything to the master branch until the lock is released.**
+-- 
+${names of the release managers}
 ```
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
   + check that supported Coq versions are listed
