@@ -39,7 +39,7 @@ Current model:
   + empty `CHANGELOG_UNRELEASED.md` (either empty the sub-sections, or restore the state from the commit at the previous release)
   + update the links at the top of `CHANGELOG.md` to point-jump to the last releases
 - close milestone (button `Close` in the list of milestones).
-- start working on the documentation:
+- start working on the documentation (last stages will appear in the next section):
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
   + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
   + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory mathcomp/_build_doc
