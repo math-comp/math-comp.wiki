@@ -73,7 +73,17 @@ Current model:
 - save the **draft release**
 - check it looks OK in https://github.com/math-comp/math-comp/releases
 - edit it one more and this time click "Publish the release"
-- release the lock by sending an email on mathcomp-dev
+- Release the lock on math-comp/master by sending a mail to mathcomp-dev@inria.fr
+  ```
+  Dear all,
+  
+  The release has been tagged.
+  We are releasing the lock on math-comp master.
+  
+  Best wishes,
+  -- 
+  ${names of the release managers}
+  ```
 
 ## Advertise the release
 - compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.7.0 to 1.8.0):
