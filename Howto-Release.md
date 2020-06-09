@@ -24,7 +24,8 @@ Current model:
 
 This message grabs the lock on the master branch.
 
-Please refrain from adding anything to the master branch until the lock is released.```
+Please refrain from adding anything to the master branch until the lock is released.
+```
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
   + check that supported Coq versions are listed
   + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
