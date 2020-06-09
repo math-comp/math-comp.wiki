@@ -21,7 +21,9 @@ Current model:
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
 ```
-We are now starting the release process for mathcomp v${version}
+Dear all,
+
+We are now starting the release process for mathcomp v${version}.
 All pull requests targeted to this release have been merged. 
 This message grabs the lock on the master branch.
 
