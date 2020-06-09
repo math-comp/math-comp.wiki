@@ -16,10 +16,15 @@ Current model:
 
 ## Before you start the actual process (let's say in the morning before lunch)
 - (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
-- send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice
 - milestone faithful: look for [issues and PR with no milestone](https://github.com/math-comp/math-comp/pulls?utf8=%E2%9C%93&q=no%3Amilestone) that should belong to the current release, and give it the right milestone.
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
+- send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
+```We are now starting the release process for mathcomp v1.11.  All pull requests targeted to this release have been merged. 
+
+This message grabs the lock on the master branch.
+
+Please refrain from adding anything to the master branch until the lock is released.```
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
   + check that supported Coq versions are listed
   + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
