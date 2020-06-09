@@ -117,6 +117,9 @@ as well as in the Zulip Coq and mathcomp channels and Coq's discourse.
 ## Opam packages
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
 - run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
+  + note that this tools takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
+  + if the opam files were changed after the release, you can run `bash etc/utils/packager` with an extra argument (or use option `--help`).
+    E.g. you can run `bash etc/utils/packager 1.8.0 master` if the updated opam files are in your master branch.
 - make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
 - `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
 - `git remote add USERNAME git@github.com:USERNAME/opam-coq-archive.git`
