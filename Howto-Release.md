@@ -69,7 +69,8 @@ Current model:
   + compatible Coq versions
   + main changes if any
   + convenience link to the `CHANGELOG.md` file, eg `[CHANGELOG.md](https://github.com/math-comp/math-comp/blob/master/CHANGELOG.md)`
-- save the draft release
+- if we release a beta, mark as a pre-release, otherwise as a release.
+- save the **draft release**
 - check it looks OK in https://github.com/math-comp/math-comp/releases
 - edit it one more and this time click "Publish the release"
 - release the lock by sending an email on mathcomp-dev
