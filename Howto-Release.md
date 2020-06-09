@@ -20,17 +20,19 @@ Current model:
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
-```
-Dear all,
+  ```
+  Dear all,
+  
+  We are now starting the release process for mathcomp v${version}.
+  All pull requests targeted to this release have been merged. 
+  This message grabs the lock on the master branch.
 
-We are now starting the release process for mathcomp v${version}.
-All pull requests targeted to this release have been merged. 
-This message grabs the lock on the master branch.
-
-**Please refrain from adding anything to the master branch until the lock is released.**
--- 
-${names of the release managers}
-```
+  **Please refrain from adding anything to the master branch until the lock is released.**
+  
+  Best wishes,
+  -- 
+  ${names of the release managers}
+  ```
 - edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
   + check that supported Coq versions are listed
   + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
