@@ -33,11 +33,11 @@ Current model:
   -- 
   ${names of the release managers}
   ```
-- edit files CHANGELOG.md and CHANGELOG_UNRELEASED.md
+- edit files `CHANGELOG.md` and `CHANGELOG_UNRELEASED.md`
   + check that supported Coq versions are listed
-  + move the contents of CHANGELOG_UNRELEASED at the head of CHANGELOG.md and update dates and releases
-  + empty CHANGELOG_UNRELEASED.md (either empty the sub-sections, or restore the state from the commit at the previous release)
-  + update the links at the top of CHANGELOG.md to point-jump to the last releases
+  + move the contents of `CHANGELOG_UNRELEASED.md` at the head of `CHANGELOG.md` and update dates and releases
+  + empty `CHANGELOG_UNRELEASED.md` (either empty the sub-sections, or restore the state from the commit at the previous release)
+  + update the links at the top of `CHANGELOG.md` to point-jump to the last releases
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation:
   + you may want in a fresh directory, named `$FRESH_DIRECTORY` in these notes
