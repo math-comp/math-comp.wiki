@@ -86,6 +86,7 @@ Current model:
   ```
 
 ## Advertise the release
+- in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
 - compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.7.0 to 1.8.0):
 ```sh
 git log mathcomp-1.7.0..mathcomp-1.8.0 --use-mailmap | grep Author: | sort -u | cut -d : -f 2 | cut -d '<' -f 1 | sed -e 's/ *$//' | tr -s '\n' ','
@@ -104,7 +105,7 @@ We also wish to thank all the reviewers of the various contributions.
 
 See https://github.com/math-comp/math-comp/releases/tag/mathcomp-X.Y.Z to download or see the `CHANGELOG.md`.
 
-Packages for opam, nix, and docker.
+Packages for opam, nix, and docker are in preparation.
 
 Best regards,
 -- 
