@@ -104,10 +104,14 @@ We also wish to thank all the reviewers of the various contributions.
 
 See https://github.com/math-comp/math-comp/releases/tag/mathcomp-X.Y.Z to download or see the `CHANGELOG.md`.
 
+Packages for opam, nix, and docker.
+
 Best regards,
 -- 
 The Mathematical Components team 
 ```
+
+as well as in the Zulip Coq and mathcomp channels and Coq's discourse.
 
 ## Opam packages
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
