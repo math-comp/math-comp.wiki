@@ -147,6 +147,7 @@ To prepare the configuration and automatically build the images:
   - create the appropriate local branches with `… dhh create …`
   - browse https://hub.docker.com/repository/docker/mathcomp/mathcomp/builds/edit
   - in the Docker Hub interface, add automated build rules for each created branch (e.g. `1.9.0-coq-8.10`) and click on `Save`
+    - CAUTION: the button you need to press is a  "+" that appears after the text "BUILD RULES".  Its effect is to add a new rule **at the end of the long list of existing rules**.  Unprepared users don't see this new rule appear and have the impression that the button just does not work.
   - simulate a push with `dhh push -n`
   - run `dhh push` (this pushes all needed branches, waiting 2s between each branch, and triggers Docker Hub's automated builds) 
 - monitor the builds with one of the URLs below (anyway, an e-mail notification will be sent in case of failure):
