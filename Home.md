@@ -48,6 +48,7 @@ Meetings take place every 2 weeks, on Tuesday 11AM.
 Next meeting is 16/06/2020 11AM (Paris time)
 
 ### Previous Meetings (minutes)
+- [[June 16, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-June-16-2020]]
 - [[June 2, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-June-02-2020]]
 - [[May 20, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-May-20-2020]]
 - [[May 4, 2020, visioconference|https://github.com/math-comp/math-comp/wiki/Minutes-May-4-2020]]
