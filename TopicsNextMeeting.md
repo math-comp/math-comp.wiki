@@ -1,10 +1,6 @@
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#meetings]]
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topics.
-- Several [issues](https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/hierarchy.2Eml) reported by PY on both the order CS hierarchy and the hierarchy testing script (troubles extending the order hierarchy, bugs in the scripts, packaging of the script).
-- Display types vs predicates for types with multiple instances of ordered structures.
-- Discuss and document opam packages name policy (coq- versus coq-mathcomp-). Examples of apparent inconsistencies: odd-order and four-colour, coqeal and finmap.
-- Automated generation of description files for CI / packaging: are specific (undocumented) tools like [packager](https://github.com/math-comp/math-comp/blob/master/etc/utils/packager) still relevant or could we use/contribute to coq-community's ones?
 - We should consider submitting something to [this](https://think.taylorandfrancis.com/special_issues/interactive-theorem/).
 - Nix shell for math-comp and some math-comp add-ons (https://github.com/math-comp/math-comp/wiki/Using-nix)
 - Feedback on nix+opam packaging for Coq call?
