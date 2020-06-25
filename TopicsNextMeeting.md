@@ -4,6 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - We should consider submitting something to [this](https://think.taylorandfrancis.com/special_issues/interactive-theorem/).
 - Nix shell for math-comp and some math-comp add-ons (https://github.com/math-comp/math-comp/wiki/Using-nix)
 - Feedback on nix+opam packaging for Coq call?
+- Policy for integrating breaking changes that cannot be handled with a `deprecated` notation, e.g. swapping or re-attributing names such as in issue/pr [#508](https://github.com/math-comp/math-comp/issues/508) and [#492](https://github.com/math-comp/math-comp/pull/492).
 - During the release process for 1.11.0+beta, we have identified a number of issues and PRs that could be addressed (we think) easily and we propose to provide this short list for discussion
   + PRs postponed to 1.12
     * [#316](https://github.com/math-comp/math-comp/pull/316)
