@@ -134,7 +134,8 @@ as well as in the Zulip Coq and mathcomp channels and Coq's discourse.
 To prepare the configuration and automatically build the images:
 - Clone <https://github.com/math-comp/docker-mathcomp.git> (`git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`) or update your existing copy of this repository (`git pull`).
 - Create a branch, e.g. `git checkout -b mathcomp-1.8.0`
-- Modify the [`images.yml`](https://github.com/math-comp/docker-mathcomp/blob/master/images.yml) specification file by adding one item (or two items, if the new release supports `coq-dev`, implying that item also has the `nightly: true` option) at the beginning of the `images` YAML list, and removing the `- tag: 'latest-coq-{matrix[coq]}'` lines from the previous release.
+- Modify the [`images.yml`](https://github.com/math-comp/docker-mathcomp/blob/master/images.yml) specification file by adding one item (or two items, if the new release supports `coq-dev`, implying that item also has the `nightly: true` option) at the beginning of the `images` YAML list.
+- And remove the `- tag: 'latest-coq-{matrix[coq]}'` lines from the previous release in this YAML file, **provided the new release is a stable release, not a beta** (as by convention with Docker tags, the `latest` keyword always denotes a stable release).
 - Commit your changes by doing `git commit -a -m 'New release'`
 - Run `git push -u origin mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request).
 - Wait for the https://gitlab.com/math-comp/math-comp/-/pipelines to terminate (several linting/consistency-tests are performed by GitLab CI).
