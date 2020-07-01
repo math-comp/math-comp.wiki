@@ -13,7 +13,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + Issues postponed to 1.12:
     * [#310](https://github.com/math-comp/math-comp/issues/310)
     * [#311](https://github.com/math-comp/math-comp/issues/311)
-    * [#327](https://github.com/math-comp/math-comp/issues/327)
+    * ~[#327](https://github.com/math-comp/math-comp/issues/327)~
     * [#349](https://github.com/math-comp/math-comp/issues/349)
   + Other (easy?) issues:
     * [#480](https://github.com/math-comp/math-comp/issues/480)
