@@ -1,1 +1,11 @@
-Enrico is taking notes
+- About the PR that were postponed for 1.11: Cyril will ping the authors, and they can put them back in the topics
+- About #357:
+  - not ready for merge
+  - author did not reply last ping
+  - inserting a new structure may lead to performance problem
+  - we close it saying that:
+    + it can't be integrated as it is
+    + we are working on the hierarchy, so maybe it will, but not soon
+    + we believe it is interesting and should be published as a separate package
+-
+    
