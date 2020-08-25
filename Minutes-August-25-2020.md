@@ -7,5 +7,7 @@
     + it can't be integrated as it is
     + we are working on the hierarchy, so maybe it will, but not soon
     + we believe it is interesting and should be published as a separate package
--
+- About #501, postponed to next meeting
+- About coqbot: Cyril did set a git attribute on CHANGELOG_UNRELEASED to use the merge=union strategy. When you rebase a PR atop master, and master contains new items in the changelog, you should not see any conflict (your changelog item is added). *warning* if you don't just add an item to the changelog, but rather touch other lines (eg fix a typo), the merge=union strategy does not work well.
+
     
