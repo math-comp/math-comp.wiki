@@ -28,7 +28,7 @@
 5. If you need help, tag a friend or ask a review from them.
 
 ## Bureaucratic checks
-- Is the PR rebased or at least mergable with master? If not, ask the author of the PR to do it.
+- Is the PR rebased or at least mergable with master? If not, ask the author of the PR to do it. **Do not use github interface to solve conflicts**
 - Is the history tidy? (no merge, only meaningful commits) If not, ask the author to tidy up.
 - ChangeLog and doc are present and complete? If not, ask for it.
 - Check that there is a milestone.
