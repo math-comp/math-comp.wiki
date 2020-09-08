@@ -6,3 +6,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Kazuhiko detected a coercion ambiguous path in mathcomp-analysis that he traced back to mathcomp choices of base classes for some structures. There is an ad-hoc fix [#546](https://github.com/math-comp/math-comp/pull/546) but Kazuhiko and Cyril recommend switching all classes in mathcomp to primitive records all class coercion paths convertible thanks to eta for (primitive) records.
   + Incidentally, since the `fieldExtType` structure have no extra mixin, the `[fieldExtType F of L for K]` notation does not seem to be needed. PR [#546](https://github.com/math-comp/math-comp/pull/546) also manages to remove it. (Kazuhiko)
 - About a systematic use of high-order predicate in mathcomp [#548](https://github.com/math-comp/math-comp/pull/548): I (Cyril) think it should go hand in hand with an improvement of Coq `Search` command to index some delta expansions.
+- Discuss spacing convention about `thm //` (space or no space), cf [#580](https://github.com/math-comp/math-comp/pull/580)
+- Discuss naming convention of `matrix` lemmas, cf [#581](https://github.com/math-comp/math-comp/pull/581)
