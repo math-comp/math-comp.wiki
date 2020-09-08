@@ -43,9 +43,9 @@ Please write any topic of interest at the bottom of the
 
 To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 
-Meetings take place every 2 weeks, on Tuesday 11AM.
+Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next meeting is 30/06/2020 11AM (Paris time)
+Next meetings are **2020-09-09**, 2020-09-23, 2020-10-07, 2020-10-21, 2020-11-04, etc
 
 ### Previous Meetings (minutes)
 - [[August 25, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-August-25-2020]]
