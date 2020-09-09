@@ -11,7 +11,7 @@
 
 - About MCZIFY:
   - CI: one can use the the .travis from analysis, or use the coq-community template that now supports the docker image with MC in it
-  - looks like the coq-community stuff is great
+  - looks like the [coq-community stuff](https://github.com/coq-community/templates) is great
 
 - About ambiguous path in Analysis:
   - 3 paths to follow in order of priority/feasibility/risk:
