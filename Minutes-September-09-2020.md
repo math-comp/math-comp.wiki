@@ -21,3 +21,7 @@
          It can be re-added but requires more work.
     2. making classes primitive records (with eta conversion) would fix it as well (also helps in order)
     3. "flat packed classes" don't exhibit the problem (this requires Hierarchy Builder, since writing flat classes by hand is daunting)
+
+- The golden rule about spaces in `rewrite foo//` over `rewrite foo //`:
+  - syntactically optional spaces can be removed only if they prevent a line break and if breaking the line would result in a less readable script.
+  - rule of thumb: Put the spaces, if you get to 80 chars think about this possibility. 
