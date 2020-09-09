@@ -14,10 +14,10 @@
   - looks like the coq-community stuff is great
 
 - About ambiguous path in Analysis:
-  - 3 option to follow in order of priority/feasibility/risk:
+  - 3 paths to follow in order of priority/feasibility/risk:
     1. #546 fixes it via surgery
        - Kazuhiko: not good idea to merge it as is, since the PR also removes Pack notation for fieldExt.
-         class_of of fieldExt is reimplemented but the structure has 2 Pack notations (one to change the base field on the fly).
+         class_of of fieldExt is reimplemented but the structure had 2 Pack notations (one to change the base field on the fly).
          It can be re-added but requires more work.
     2. making classes primitive records (with eta conversion) would fix it as well (also helps in order)
-    3. FLAT packed classes don't exhibit the problem (this requires HB)
+    3. "flat packed classes" don't exhibit the problem (this requires Hierarchy Builder, since writing flat classes by hand is daunting)
