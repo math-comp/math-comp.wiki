@@ -9,4 +9,12 @@
     - Reynald: we can then also fix
   - final decision postponed or we make a poll on the mailing list/zulip
 
-- About 
+- About MCZIFY:
+  - CI: one can use the the .travis from analysis, or use the coq-community template that now supports the docker image with MC in it
+  - looks like the coq-community stuff is great
+
+- About ambiguous path in Analysis:
+  - 3 solutions to follow in order of priority/feasibility/risk:
+    1. #546 fixes it via surgery
+    2. making classes primitive records (with eta conversion) would fix it as well (also helps in order)
+    3. FLAT packed classes don't exhibit the problem (this requires HB)
