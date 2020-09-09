@@ -8,3 +8,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - About a systematic use of high-order predicate in mathcomp [#548](https://github.com/math-comp/math-comp/pull/548): I (Cyril) think it should go hand in hand with an improvement of Coq `Search` command to index some delta expansions.
 - Discuss spacing convention about `thm //` (space or no space), cf [#580](https://github.com/math-comp/math-comp/pull/580)
 - Discuss naming convention of `matrix` lemmas, cf [#581](https://github.com/math-comp/math-comp/pull/581)
+- Should we give permission to edit PR/issue metadata (label, milestone, etc.) to regular contributors as in the Coq organization?
