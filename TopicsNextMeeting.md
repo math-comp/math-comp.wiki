@@ -6,4 +6,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Discuss spacing convention about `thm //` (space or no space), cf [#580](https://github.com/math-comp/math-comp/pull/580)
 - Discuss naming convention of `matrix` lemmas, cf [#581](https://github.com/math-comp/math-comp/pull/581)
 - Should we give permission to edit PR/issue metadata (label, milestone, etc.) to regular contributors as in the Coq organization?
-- Updating CeCILL (#595)
+- Updating CeCILL [#595]()https://github.com/math-comp/math-comp/pull/595)
