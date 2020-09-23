@@ -13,4 +13,4 @@
     `left_id 0 (+)   #[aka(forall x, 0 + x = x)]` and Coq could check that the two are equivalent
   - CD: it Coq silently ignores the attribute today, then we can support old versions of Coq easily (works also for Search)
 - About naming in matrix:
-  - we may keep "matrix" in matrixP and row_matrixP and \matrix_ and put mx everywhere else
+  - we may keep "matrix" in matrixP and row_matrixP and \matrix_ and put mx everywhere else.
