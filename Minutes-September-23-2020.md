@@ -1,1 +1,2 @@
-Enrico taking notes
+- licensing: there is no such as as CeCILL-B v2, so Enrico needs to talk with the "coq wannabe legal team" more
+- 
