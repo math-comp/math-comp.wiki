@@ -8,3 +8,6 @@
 - about using predicators PR 548
   - CC: we need to fix Search w.r.t. unfolding
   - KS: we also need to declare scope information for predicators, otherwise type inference misbehaves (see the failure in CI on odd-order, https://github.com/math-comp/odd-order/blob/master/theories/PFsection2.v#L168 , x is not in group_scope, but it should since conjg1 is about groups, but the predicator does not set it, while the old code was in some way).
+  - CC: some statements don't fit a predicator without flipping arguments, and this is signalling a bad ordering.
+  - Idea: Coq could understand an attribute `term #[also(equivalent term)]` so that one could write
+    `left_id 0 (+)   #[aka(forall x, 0 + x = x)]` and Coq could check that the two are equivalent
