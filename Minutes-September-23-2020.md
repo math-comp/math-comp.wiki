@@ -1,2 +1,5 @@
-- licensing: there is no such as as CeCILL-B v2, so Enrico needs to talk with the "coq wannabe legal team" more
-- 
+- licensing: there is no such as as CeCILL-B v2, so Enrico needs to talk with the "Coq wannabe legal team" (no pun intended) a bit more
+- about PR 501:
+  - not present in easycript, no advise there
+  - ET: I'm ok with this PR, but we must say that it kills support for Coq < 8.10
+  - CC: if the goal is "forall x, G x" /[dup] works and does "forall y x, G x" so that you can play freely with y
