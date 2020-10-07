@@ -9,7 +9,8 @@ Reynald will remove the link back to the wiki.
 
   - Summary of the problem (unconvertible coercion paths).
   - is there an attribute, rather than `Set Primitive Records` and `Unset Primitive Records`?
-  - we have to check from which version of Coq this exists
+  - we have to check from which version of Coq this exists, then answer is no: we have to stay with `Set`, `Unset`. (Open an issue on Coq/issues)
   - another point was the efficiency, how is it?
   - It's supposed to subsume the `xclass` idiom.
   - Not completely obvious.
+  - It would be nice to have a benchmark infrastructure.
