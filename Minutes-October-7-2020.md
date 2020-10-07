@@ -1,9 +1,9 @@
 Participants: Christian, Maxime, Kazuhiko, Enrico, Reynald, Cyril.
 
-  - Ok to remove https://github.com/math-comp/math-comp/wiki/Publications from the wiki? Contents supereded by https://math-comp.github.io/papers.html which is the only page that points to it afaik.
+- Ok to remove https://github.com/math-comp/math-comp/wiki/Publications from the wiki? Contents supereded by https://math-comp.github.io/papers.html which is the only page that points to it afaik.
 
-Cyril already emptied the wiki page from its contents and kept only the link to the website.
-Reynald will remove the link back to the wiki.
+  - Cyril already emptied the wiki page from its contents and kept only the link to the website.
+  - Reynald will remove the link back to the wiki.
 
 - This PR redefines the class_of records as primitive records except for morphisms and finGroupType, and also removes the xclass idiom by following #462 (comment) by @ggonthier.
 
@@ -16,3 +16,4 @@ Reynald will remove the link back to the wiki.
     + Kazuhiko's experiment shows a 6% improvement (but the bench was run on a laptop).
   - It would be nice to have a benchmark infrastructure.
   - let's merge, after annotating the test with a comment explaining which tests used to work, and which test work thanks to the PR.
+  - We will be dropping support for 8.7 and 8.8. The `INSTALL.md` is mentioning `8.8.0` we should update or abstract (`x.y.z`)
