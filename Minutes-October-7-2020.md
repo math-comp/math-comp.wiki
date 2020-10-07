@@ -15,4 +15,4 @@ Reynald will remove the link back to the wiki.
     + Not completely obvious.
     + Kazuhiko's experiment shows a 6% improvement (but the bench was run on a laptop).
   - It would be nice to have a benchmark infrastructure.
-  - let's merge!
+  - let's merge, after annotating the test with a comment explaining which tests used to work, and which test work thanks to the PR.
