@@ -10,7 +10,7 @@
     rights, just type:
 
     ```sh
-    sh <(curl https://nixos.org/nix/install)
+    $ curl -L https://nixos.org/nix/install | sh
     ```
 
     You should run this under your usual user account, not as
@@ -20,12 +20,12 @@
     the machine) or for nix uninstallation, go to the
     [appropriate section of the nix manual](https://nixos.org/nix/manual/#ch-installing-binary).
 
-  - You need to set several environment variables before you proceed to step 2.
-    The simplest way to do so is to **log out from your session and log in again**.
+  - At the end of the installation, a message explains that several environment variables have to be set before you get a working environment.
+    The simplest way to do so is to **log out from your X session and log in again**.
     See [Troubleshooting](#source-without-logging-out) if you prefer
     not to terminate your session.
 
-  - To get some packages faster, do
+  - (Optional) To get some packages faster, do
     ```sh
     nix-env -iA nixpkgs.cachix
     cachix use math-comp
@@ -44,11 +44,11 @@ If you provided no more arguments the cached binaries and vo should be downloade
 
 See [more on this nix-shell](#more-on-this-nix-shell).
 
-## In a directory where there is a `default.nix` or `shell.nix`.
+## In a directory containing a `default.nix` or `shell.nix` file.
 ```bash
 nix-shell
 ```
-If it has been configured correctly, you should be a in context where you can develop on the current library.
+If a appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
 
 # Make your own package
 
