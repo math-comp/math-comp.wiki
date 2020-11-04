@@ -4,3 +4,4 @@ Reynald points out that during the last release process, the RM had to set assig
 - how to set assignees as soon as possible?
 - how to make sure milestones are set for PRs?
 - it should not be the role of the release managers.
+- Issues with milestones must have an assignee.
