@@ -1,2 +1,6 @@
 Finding a release manager alongside Reynald for November 30th release.
 
+Reynald points out during the last release process, the RM had to set assignees and set milestones for PRs and issues.
+- how to set assignees as soon as possible?
+- how to make sure milestones are set for PRs?
+- it should not be the role of the release managers.
