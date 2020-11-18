@@ -19,3 +19,5 @@
 - discussing various PRs
   + size_merge_sort_push
   + finmap cannot be merged one month from the deadline -> next milestone
+    * pro: visibility, using it inside mc, 
+    * cons: two versions of finset, major breaking change, when they merge
