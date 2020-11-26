@@ -52,18 +52,21 @@ Current model:
       see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
     * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
       utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-    * with nix, you can use `nix-shell --run "make -j 10 -C mathcomp doc"` from the root of your local git clone.
-  + clone the math-comp web site  (math-comp.github.io)
-  + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
-  + `cd $FRESH_DIRECTORY/math-comp.github.io/htmldoc && rm index*html mathcomp*html` (remove all files except `libgraph.html` and the directory `js`)
+    * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
 
 ## Check status of master (back from lunch)
 - CI green
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
-- doc was successfully rebuilt
-  + `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/`
-  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add htmldoc && git commit -m 'htmldoc regenerated for release ...'` and push
+- doc was successfully rebuilt (replace `x_yy_z` by the current release number in all the following)
+  + clone the math-comp web site  (math-comp.github.io):
+    `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
+  + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_x_yy_z`
+  + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_x_yy_z`
+  + copy the common material `cp -r $FRESH_DIRECTORY/math-comp.github.io/htmldoc/* htmldoc_x_yy_z/`
+  + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` and within emacs type `C-c C-e h h` to generate the `index.html` file
+  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc_x_yy_z && git commit -m 'htmldoc regenerated for release x.yy.z'`
+  + and push the branch `git push upstream doc_x_yy_z`
 
 ## Release
 - Go to [[github.com/math-comp/math-comp/releases/new|https://github.com/math-comp/math-comp/releases/new?tag=mathcomp-&title=The%20Mathematical%20Components%20Library%20X.Y.Z&body=This%20release%20is%20compatible%20with%20Coq%208.Y1%2C%208.Y2%20and%20X.Y.%0A%0AThe%20main%20changes%20are%20%20%5B...%20(if%20any)%20...%5D.%0A%0ASee%20the%20%5BCHANGELOG.md%5D(https%3A%2F%2Fgithub.com%2Fmath-comp%2Fmath-comp%2Fblob%2Fmaster%2FCHANGELOG.md)%20file%20for%20more%20details."]] in order to draft a new release
