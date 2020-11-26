@@ -58,15 +58,16 @@ Current model:
 - CI green
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
-- doc was successfully rebuilt (replace `x_yy_z` by the current release number in all the following)
+- doc was successfully rebuilt
+  + Start with setting the version name `V="x_yy_z"` (replace `x_yy_z` by the current release number in all the following)
   + clone the math-comp web site  (math-comp.github.io):
     `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
-  + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_x_yy_z`
-  + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_x_yy_z`
-  + copy the common material `cp -r $FRESH_DIRECTORY/math-comp.github.io/htmldoc/* htmldoc_x_yy_z/`
+  + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_$V`
+  + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
+  + copy the common material `cp -r $FRESH_DIRECTORY/math-comp.github.io/htmldoc/* htmldoc_$V/`
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` and within emacs type `C-c C-e h h` to generate the `index.html` file
-  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc_x_yy_z && git commit -m 'htmldoc regenerated for release x.yy.z'`
-  + and push the branch `git push upstream doc_x_yy_z`
+  + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc_$V && git commit -m 'htmldoc regenerated for release $V'`
+  + and push the branch `git push upstream doc_$V`
 
 ## Release
 - Go to [[github.com/math-comp/math-comp/releases/new|https://github.com/math-comp/math-comp/releases/new?tag=mathcomp-&title=The%20Mathematical%20Components%20Library%20X.Y.Z&body=This%20release%20is%20compatible%20with%20Coq%208.Y1%2C%208.Y2%20and%20X.Y.%0A%0AThe%20main%20changes%20are%20%20%5B...%20(if%20any)%20...%5D.%0A%0ASee%20the%20%5BCHANGELOG.md%5D(https%3A%2F%2Fgithub.com%2Fmath-comp%2Fmath-comp%2Fblob%2Fmaster%2FCHANGELOG.md)%20file%20for%20more%20details."]] in order to draft a new release
