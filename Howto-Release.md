@@ -84,6 +84,8 @@ Current model:
 - edit it one more and this time click "Publish the release"
 - Release the lock on math-comp/master by sending a mail to mathcomp-dev@inria.fr
   ```
+  Subject: [IMPORTANT] Release of MathComp v${version} completed
+
   Dear all,
   
   The release has been tagged.
