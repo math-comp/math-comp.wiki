@@ -41,7 +41,7 @@ Current model:
   + move the contents of `CHANGELOG_UNRELEASED.md` at the head of `CHANGELOG.md` and update dates and releases
   + empty `CHANGELOG_UNRELEASED.md` (either empty the sub-sections, or restore the state from the commit at the previous release)
   + update the links at the top of `CHANGELOG.md` to point-jump to the last releases
-- make sure the `opam` files at the root of the repository are accurate, in particular check the dependency in the versions of Coq.
+- make sure the `*.opam` files at the root of the repository are accurate, in particular check the dependency in the versions of Coq.
 - close milestone (button `Close` in the list of milestones).
 - start working on the documentation (last stages will appear in the next section):
   + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
