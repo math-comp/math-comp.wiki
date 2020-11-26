@@ -109,6 +109,7 @@ git log mathcomp-1.7.0..mathcomp-1.8.0 --use-mailmap | grep Author: | sort -u | 
 Subject: MathComp X.Y.Z released
 
 We are proud to announce the immediate availability of the Mathematical Components library version X.Y.Z.
+The webpage, and documentation, are available at https://math-comp.github.io/.
 
 This release is compatible with Coq 8.Y1, 8.Y2 and X.Y
 The main changes are  [... (if any) ...]
