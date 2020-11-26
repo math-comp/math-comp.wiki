@@ -34,7 +34,7 @@ Current model:
   -- 
   ${names of the release managers}
   ```
-- send me same contents to a new topic `v${version} release` in the stream `#math-comp-devs`
+- send the same contents to a new topic `v${version} release` in the stream `#math-comp-devs`
 - edit files `CHANGELOG.md` and `CHANGELOG_UNRELEASED.md`
   + check that supported Coq versions are listed
   + update `CHANGELOG_UNRELEASED.md` to regroup entries about the same file together.
