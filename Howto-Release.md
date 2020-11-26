@@ -95,6 +95,7 @@ Current model:
   -- 
   ${names of the release managers}
   ```
+- send the same contents to the topic `v${version} release` in the stream #math-comp-devs
 
 ## Advertise the release
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
