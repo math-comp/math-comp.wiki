@@ -20,6 +20,8 @@ Current model:
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
   ```
+  Subject: [IMPORTANT] Release of MathComp v${version} in progress
+
   Dear all,
   
   We are now starting the release process for mathcomp v${version}.
