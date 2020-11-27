@@ -175,3 +175,9 @@ To prepare the configuration and automatically build the images:
   + upload the generated README.md to <https://hub.docker.com/repository/docker/mathcomp/mathcomp/general>
     * By manual edition using the webpage interface of docker.com.
 - Announce the immediate availability of Docker images for the new release (useful for the CI of mathcomp-based projects)
+  ```
+  We are pleased to announce the availability of Docker images for MathComp ${version}.
+
+  See the last tags at https://hub.docker.com/r/mathcomp/mathcomp.
+  ```
+  + to Zulip
