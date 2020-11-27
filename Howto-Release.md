@@ -142,7 +142,16 @@ as well as in the Zulip Coq and mathcomp channels and Coq's discourse.
 - `git checkout -b mathcomp-1.8.0` 
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
-- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request) 
+- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
+- Once the PR for the opam packages has been merged, announce the availability
+  ```
+  We are pleased to announce the availability of the opam packages
+  coq-mathcomp-{ssreflect,algebra,field,characted,fingroup,solvable}
+  for MathComp ${version}.
+
+  See https://coq.inria.fr/opam/www/.
+  ```
+  + On Zulip
 
 ## Docker images
 ### Work on this section should be done only after the pull-request for opam packages has been duly merged.  The construction of docker images (see below) cannot happen before.
@@ -161,7 +170,7 @@ To prepare the configuration and automatically build the images:
   [![docker-keeper artifacts](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-keeper_artifacts.png)](https://gitlab.com/math-comp/docker-mathcomp/-/pipelines)
   + NB: Rendering in your web browser might slightly differ
 - Merge the PR in master, which will generate a new pipeline with an additional (deploy) step to <https://hub.docker.com/r/mathcomp/mathcomp>
-  + Access to docker.com might be slow in general and access to <https://hub.docker.com/r/mathcomp/mathcomp> may error
+  + Access to docker.com might be slow in general
 - *Note: there may be some time − up to 30' − between the push to GitHub and the update of the GitLab mirror itself*.
   + To speedup the update, you might want to browse <https://gitlab.com/math-comp/docker-mathcomp/-/branches> and click on `Update Now`:  
     ![pull-mirroring](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-mathcomp_pull_mirroring.png)
