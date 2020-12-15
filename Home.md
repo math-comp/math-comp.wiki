@@ -45,7 +45,7 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 
 Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next meetings are **2020-11-18**, 2020-12-02, 2020-12-16, (christmas break), 2020-01-... etc
+Next meetings are *2020-12-16*, (christmas break), 2021-01-13, 2021-01-27, 2021-02-10, 2021-02-24, 2021-03-10, 2021-03-10, 2021-03-24, ... etc
 
 ### Previous Meetings (minutes)
 - [[November 18, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-November-18-2020]]
