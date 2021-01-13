@@ -10,6 +10,3 @@
   - don't actually need to drop 8.10, it just won't display the deprecation warnings.
 * Releases of fourcolor and odd-order
   - Yves will release fourcolor this week (and odd-order later)
-  - Last release was smoother than before, because
-    + the release process went without incident, we could even update the docker ourselves
-    + the  PR were triaged
