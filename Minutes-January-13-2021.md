@@ -1,5 +1,5 @@
 - Participants Assia, Christian, Cyril, Enrico, Reynald, Kazuhiko
-- We switched to Rendez-vous Renater
+- We switched to Rendez-vous Renater because visio.inria.fr was not working properly
 - The topic list was not refreshed but "Dropping support for coq-8.10 [...]" point from the last time popped up again since Coq is not silent about attributes that do not exist and Coq 8.13 came out though, so we could drop it.
   + we should send the problem to Coq developers
   + Enrico will talk about it during the Coq call this afternoon.
