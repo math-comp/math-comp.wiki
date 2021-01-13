@@ -5,7 +5,8 @@
   + Enrico will talk about it during the Coq call this afternoon.
   + Unknown attributes should at least have a configurable error message (which could be turned to warning)
   + Next release should happen in between 8.14+beta1 and 8.14 (rather than before)
-  + Since by the time we release mathcomp 1.13, we would still be compatible with four versions of Coq (8.11 -> 8.14) we agreed to drop.
+  + Since we are now compatible with Coq [8.11, 8.12, 8.13] and by the time we release mathcomp 1.13, we would be compatible with four versions of Coq [8.11, ..., 8.14] we agreed to drop support for 8.10 in master and for the next release.
+  + The only advantage -- but nonetheless critical -- is to make use of Coq's deprecation mechanism
 - Next release will be postponed by 1 month and will happen on June 2021.
   + Last release was smoother than before, because
     * the release process went without incident, we could even update the docker ourselves
