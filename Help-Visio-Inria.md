@@ -1,7 +1,7 @@
 ## User manual
 The user manual for the web application is [[hosted at cisco|https://www.cisco.com/c/en/us/support/conferencing/cisco-meeting-app/products-user-guide-list.html#anchor201]].
 
-To join: https://rendez-vous.renater.fr/mathcomp
+To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created yet, please wait a few minutes)
 
 ## Notes for the MC dev meeting organizer
 
