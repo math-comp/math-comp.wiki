@@ -9,7 +9,7 @@ Strub, Reynald Affeldt, Yves Bertot.
 
 Switching to https://rendez-vous.renater.fr/mathcomp at least for the two next weeks to try it out.
 
-## Quick update on fixing `simpl never`
+## Update on fixing `simpl never`
 
 Yves has been working on it. https://github.com/coq/coq/pull/13448
 
