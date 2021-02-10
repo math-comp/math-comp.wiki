@@ -41,7 +41,7 @@ linked to adding ceiling to the interface as Pierre Roux asked.
 Kazuhiko needs it for factoring code in quantifier elimination
 in linear arithmetic and real arithmetic.
 
-Reynald: Why does it not use HB? HB not ready?
+Reynald: Why does it not use HB? HB not ready? HB port to mathcomp is not finished.
 
 One should summarize the uses of this PR in the original post.
 
