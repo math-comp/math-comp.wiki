@@ -45,11 +45,10 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 
 Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next fortnightly meetings are **2021-02-24**, 2021-03-10, 2021-03-10, 2021-03-24, ... etc
-
-An additional, special meeting will take place on **2021-02-17 10:00-11:00 CET** to prepare a feature request on Coq (cf [last meeting](https://github.com/math-comp/math-comp/wiki/Minutes-February-10-2021)).
+Next fortnightly meetings are *2021-03-10*, 2021-03-10, 2021-03-24, ... etc
 
 ### Previous Meetings (minutes)
+- [[February 24, 2021, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-February-24-2021]]
 - [[February 10, 2021, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-February-10-2021]]
 - [[January 13, 2021, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-January-13-2021]]
 - [[December 16, 2020, videoconference| https://github.com/math-comp/math-comp/wiki/Minutes-December-16-2020]]
