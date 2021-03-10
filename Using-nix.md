@@ -145,11 +145,11 @@ Once inside a shell,
 
 - Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0+beta1.
   ```
-  nix-shell https://tinyurl.com/math-comp-nix \
-    --arg config  '{
+  nix-shell https://math-comp.github.io/nix \
+    --arg override  '{
         coq = "8.10";
         mathcomp = "1.11.0+beta1";
         mathcomp-finmap="master";
       }' \
-    --argstr package my-package
+    --arg '{config.package = "my-package";}'
   ```
