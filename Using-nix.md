@@ -38,7 +38,7 @@
 ## In any context, anywhere, now.
 This provides a context with mathcomp and extra packages bigenough, finmap, multinomials, analysis and coqeal (if possible).
 ```bash
-nix-shell https://tinyurl.com/math-comp-nix
+nix-shell https://math-comp.github.io/nix
 ```
 If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set within a minute!**
 
