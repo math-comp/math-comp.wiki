@@ -150,5 +150,6 @@ Once inside a shell,
       coq = "8.10"; 
       mathcomp = "1.11.0";
       mathcomp-finmap="master";
-    }'
+    }'\
+  --arg config '{coq-attribute = "my-package"; src = "./.";}'
   ```
