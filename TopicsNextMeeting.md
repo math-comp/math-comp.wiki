@@ -4,3 +4,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - Having a [codeowner file](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-code-owners) cf [PR #709](https://github.com/math-comp/math-comp/pull/709)
 - Making an index of all the mathematical results contained in the mathcomp library.
+- Volunteer for taking over the light logistics of dev meetings within ~ one month.
