@@ -16,7 +16,7 @@
   
 - Cyril: the proposal for code owners was made to change the situation where he would be both the main author of many (most?) PRs and the main author or reviews. But is it the main problem at all?
 
-- Cyril's proposal: make a census of the problems (solutions) people think MathComp is facing wrt to its evolution as a software.
+- Cyril's proposal: make a census of the problems (solutions) people think MathComp is facing wrt to its evolution as a software. Enrico created a [pad](https://pad.inria.fr/p/np_7pORXv6A5frMNkUr) for collecting ideas.
 
 - We did not discuss the point about the list of results. Reynald says that there might be an existing zulip chan dedicated to the topic. Will check.
 [NB(rei): [I was thinking about this.](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Important.20theorems.20about.20linear.20algebra.3F)]
