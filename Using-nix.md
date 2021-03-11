@@ -115,7 +115,7 @@ shell by sourcing the appropriate file:
 This `nix-shell https://math-comp.github.io/nix` command could **optionally** take additional arguments:
 ```bash
 --arg config   '{ coq-attribute = your-package-name; }' # to specify your own package
---arg override '{coq = "x.y";  mathcomp = "x.y.z";}'    # to change the versions of coq and mathcomp
+--arg override '{ coq = "x.y";   mathcomp = "x.y.z"; }' # to change the versions of coq and mathcomp
 ```
 - if your arguments fall into the [pre-cached configurations](https://github.com/math-comp/math-comp-nix/blob/v2/README.md), the cached binaries and vo should be downloaded and you should be set within a minute!
 - if `your-package-name` is in `pkgs.coqPackages` in the currently used repository (cf https://github.com/math-comp/math-comp-nix/blob/master/default.nix#L2), it will use the derivation from there (including the currently known dependencies).
