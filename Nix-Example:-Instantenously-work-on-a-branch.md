@@ -9,6 +9,7 @@ curl -L https://nixos.org/nix/install | sh
 ## Setup cachix once and for all  (if not already done)
 ```bash
 nix-env -iA nixpkgs.cachix
+cachix use coq
 cachix use math-comp
 ```
 
