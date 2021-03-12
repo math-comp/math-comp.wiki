@@ -16,8 +16,8 @@ cachix use math-comp
 
 ```bash
 TMP=$(mktemp -d) # or wherever you like
-git clone -o upstream -b master git@github.com:math-comp/math-comp $TMP && cd $TMP
-nix-shell --run cachedMake
+git clone -o upstream -b master https://github.com/math-comp/math-comp $TMP && cd $TMP
+nix-shell --run cachedMake # Wait about one minute
 nix-shell --run "emacs mathcomp/field/galois.v" # add "--arg withEmacs true" if you do not have emacs & PG installed
 ```
 That's it!
