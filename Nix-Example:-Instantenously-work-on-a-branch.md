@@ -4,7 +4,7 @@
 ```bash
 curl -L https://nixos.org/nix/install | sh
 ```
-- **log out from your X session** and log in again (restarting a terminal won't suffice)
+- **log out from your X session** and log in again (restarting a terminal or typing the suggested line won't suffice)
 - [Troubleshooting here](https://github.com/math-comp/math-comp/wiki/Using-nix#troubleshooting)
 ## Setup cachix once and for all  (if not already done)
 ```bash
