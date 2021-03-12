@@ -50,6 +50,8 @@ nix-shell
 ```
 If a appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
 
+[Here is an example](https://github.com/math-comp/math-comp/wiki/Nix-Example:-Instantenously-work-on-a-branch)
+
 # Make your own package
 
 ## Locally
