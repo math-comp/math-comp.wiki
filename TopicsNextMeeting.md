@@ -6,3 +6,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + Yves Bertot volunteers for `bigop.v`
 - Making an index of all the mathematical results contained in the mathcomp library.
 - Volunteer for taking over the light logistics of dev meetings within ~ one month.
+- Should we create a private Zulip stream for mathcomp-dev?
