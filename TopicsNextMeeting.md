@@ -7,3 +7,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Making an index of all the mathematical results contained in the mathcomp library.
 - Volunteer for taking over the light logistics of dev meetings within ~ one month.
 - Should we create a private Zulip stream for mathcomp-dev?
+- Conclusion of the remarks gathered on the [pad](https://pad.inria.fr/p/np_7pORXv6A5frMNkUr)
