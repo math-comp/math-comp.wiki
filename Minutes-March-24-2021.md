@@ -1,0 +1,48 @@
+Participants: Assia, Christian, Cyril, Enrico, Kazuhiko, Reynald
+
+### Nix setup
+
+- Plans to record a "Ready to review a PR under 3min" video by Cyril.
+ Assia volunteers to serve as guinea pig.
+
+- Cyril gives [a quick glimpse in the future of mathcomp nix-based CI which will make
+  dependencies available to everyone](https://github.com/math-comp/math-comp/actions/runs/671841505)
+
+  More after recording the demo
+
+### Random topic:
+
+Talking about making "a come and merge your mathcomp extension week."
+  
+### Dev meeting organization
+
+- Reynald will do the light logistics for dev meetings, unless someone
+  else volunteers
+
+- Should we create a private Zulip stream for mathcomp-dev?
+
+- Why is such a mailing list private in the first place:
+  + to make strategic discussions
+  + Kazuhiko: useful when talking about a new paper
+
+Conclusion: let's create a private channel, Cyril will create it.
+
+### External communication
+
+Adding papers to https://math-comp.github.io/papers.html
+make a regular public call for people to check and add their work?
+  
+### Followup on the plans about fostering activity on mathcomp
+
+Cf this [pad](https://pad.inria.fr/p/np_7pORXv6A5frMNkUr)
+
+Quick discussion:
+- Lack of contributors comes back often
+- Christian insists on not sacrificing the quality
+  (which makes experts of the essence)
+- A linter helps to guarantee some quality standards:
+  having some engineer support.
+  + We agree it would be nice to **have an engineer working on that**
+  + Cyril believes it's essential to get a linter before deploying a
+    communication strategy to contributers 
+- Nix setup is designed to save expert time.
