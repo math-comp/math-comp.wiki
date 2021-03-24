@@ -6,4 +6,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - Demo/Tutorial: how to setup a working environment for creating or reviewing a PR, under 3min, using nix.
 
-- Make a precise list of support tasks to give to an engineer...
+- Make a precise list of support tasks to give to an engineer... (e.g. linting with detailed rules)
