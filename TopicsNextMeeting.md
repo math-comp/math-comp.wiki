@@ -11,3 +11,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + Making an index of all the mathematical results contained in the mathcomp library.)
 
 - Demo/Tutorial: how to setup a working environment for creating or reviewing a PR, under 3min, using nix.
+
+- Quick question: do you a know an ssreflect/mathcomp paper that ought to be [here](https://math-comp.github.io/papers.html)?
