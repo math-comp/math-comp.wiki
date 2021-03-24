@@ -8,7 +8,7 @@ Participants: Assia, Christian, Cyril, Enrico, Kazuhiko, Reynald
 - Cyril gives [a quick glimpse in the future of mathcomp nix-based CI which will make
   dependencies available to everyone](https://github.com/math-comp/math-comp/actions/runs/671841505)
 
-  More after recording the demo
+  What about overlays? More Q&A after recording the demo.
 
 ### Random topic:
 
