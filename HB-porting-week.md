@@ -119,7 +119,7 @@ assistance as soon as possible.
         i.e. if the code would be ready to release,
         then follow the above instructions (check compilation, 
         commit, pull -r and push **without force**, untick 
-        "taken", tick "compiles but needs more work") and
+        "taken", untick "compiles but needs more work") and
         **additionally tick the box "finished" at [#733](https://github.com/math-comp/math-comp/pull/733).**
      
 
