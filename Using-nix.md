@@ -25,9 +25,10 @@
     See [Troubleshooting](#source-without-logging-out) if you prefer
     not to terminate your session.
 
-  - (Optional) To get some packages faster, do
+  - **To get most coq and mathcomp some packages faster**, do
     ```sh
     nix-env -iA nixpkgs.cachix
+    cachix use coq
     cachix use math-comp
     ```
 
