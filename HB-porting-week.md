@@ -7,7 +7,7 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 ## Participants
 
 - Cyril Cohen (available Tue - Fri, 9:00 - 19:00 CEST, minus lunches and tea breaks)
-- Enrico Tassi
+- Enrico Tassi (available Tue - Fri, 9:00 - 18:00 CEST, then more like 10:00 - 17:00 :-)
 - Kazuhiko Sakaguchi
 - Pierre Roux
 
