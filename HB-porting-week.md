@@ -4,6 +4,12 @@
 
 Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril/a61449fe2db67a574c8e5fdeff996532)
 
+## Participants
+
+- Cyril Cohen
+- Enrico Tassi
+- Kazuhiko Sakaguchi
+
 ## Starting Session
 
 Everyone joins https://jitsi.riot.im/HB-mathcomp on Tuesday April 6th at 9:00 CEST
