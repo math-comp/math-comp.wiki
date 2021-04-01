@@ -68,8 +68,8 @@ assistance as soon as possible.
     Strictly respecting the naming conventions will make
     sure everyone finds their way to you.
     
-    Indeed in case of problem, tag Cyril or Enrico or Kazuhiko
-    on Zulip to get one of them to join your https://jitsi.riot.im.
+    Indeed in case of problem, tag Cyril or Enrico or Kazuhiko (or anyone else really)
+    on Zulip to get one of them to join your visio room on jitsi.riot.im.
   
 4. Share your screen and start porting the file alone or in a group.
     - Set up your dev environnement
