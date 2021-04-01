@@ -2,7 +2,7 @@
 
 ## Before the week
 
-Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril/a61449fe2db67a574c8e5fdeff996532)
+Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril/a61449fe2db67a574c8e5fdeff996532), especially the [Homework section](https://gist.github.com/CohenCyril/a61449fe2db67a574c8e5fdeff996532#homework-before-the-week).
 
 ## Participants
 
