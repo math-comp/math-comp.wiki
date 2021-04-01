@@ -30,7 +30,7 @@ Zulip [#mathcomp private](https://coq.zulipchat.com/#narrow/stream/283123-math-c
   Each member of each group ports one structure to try his setup and the process and finally
   gives the lead to another member of the group. 
 
-We now all have a working setup and everyone can take their own file(s)
+We will by then all have a working setup and everyone can take their own file(s)
 either alone or in groups, following the process below. If you need
 help, tag Cyril or Enrico or Kazuhiko on Zulip (or anyone else really)
 to get them to join your jitsi.riot.im.
