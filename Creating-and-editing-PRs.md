@@ -90,7 +90,9 @@ To perform several github operations from the command line, I will assume that y
   - :warning: **Never ever push directly to upstream master**
   - :warning: **Never use `git push` without a repo and a branch**
 
-## Fetching a PR from someone else (read-only mode)
+## Fetching a PR from someone else
+
+### Read-only mode (suitable for most cases)
 
 0. Check https://github.com/math-comp/math-comp/pulls for a PR you want to try out.
 
@@ -106,10 +108,9 @@ To perform several github operations from the command line, I will assume that y
 
 3. Work as if you were in your own PR, except you cannot push. Instead you may use the [suggestion feature of github (item 6)](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request) to suggest your findings to the author.
 
-## Fetching a PR from someone else (write mode if you have the rights)
+### Write mode, for collaboration purposes
 
 :warning: **The polite thing to do is to never force push on a branch you did not open without the explicit approval of the author.**
-
 
 0. Go to your repo, update remotes and install/import the `hub` command
    ```bash
