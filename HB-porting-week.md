@@ -12,10 +12,10 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 
 ## Starting Session
 
-Everyone joins https://jitsi.riot.im/HB-mathcomp on Tuesday April 6th at 9:00 CEST
+Everyone joins https://jitsi.riot.im/HB-mathcomp **on Tuesday April 6th at 9:00 CEST**
 
 **If we get unwanted visitors, we will put a password and post it on
-Zulip [#mathcomp private](https://coq.zulipchat.com/#narrow/stream/283123-math-comp-private) stream**
+Zulip [#mathcomp private](https://coq.zulipchat.com/#narrow/stream/283123-math-comp-private) stream**.
 
 - 9:00 - 9:15 - chit chat
 
