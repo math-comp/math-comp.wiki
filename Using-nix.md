@@ -38,7 +38,7 @@
 ## In any context, anywhere, now.
 This provides a context with mathcomp and extra packages bigenough, finmap, multinomials, analysis and coqeal (if possible).
 ```bash
-nix-shell https://math-comp.github.io/nix
+nix-shell https://coq.inria.fr/nix/math-comp
 ```
 If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set within a minute!**
 
@@ -58,12 +58,12 @@ If a appropriate configuration files are present at the root of the directory, y
 
 1. Download the latest `default.nix`
 ```bash
-$ nix-shell https://math-comp.github.io/nix --run generateNixDefault
+$ nix-shell https://coq.inria.fr/nix/math-comp --run generateNixDefault
 ```
 
 2. Initialize a `.nix/config.nix`
 ```bash
-$ nix-shell https://math-comp.github.io/nix --run "initNixConfig YOURPACKAGENAME"
+$ nix-shell https://coq.inria.fr/nix/math-comp --run "initNixConfig YOURPACKAGENAME"
 ```
 
 3. Edit `.nix/config.nix` following the recommendations inside
@@ -114,7 +114,7 @@ shell by sourcing the appropriate file:
 
 ## Options
 
-This `nix-shell https://math-comp.github.io/nix` command could **optionally** take additional arguments:
+This `nix-shell https://coq.inria.fr/nix/math-comp` command could **optionally** take additional arguments:
 ```bash
 --arg config   '{ coq-attribute = your-package-name; }' # to specify your own package
 --arg override '{ coq = "x.y";   mathcomp = "x.y.z"; }' # to change the versions of coq and mathcomp
@@ -134,7 +134,7 @@ Once inside a shell,
 
 - Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0.
   ```
-  nix-shell https://math-comp.github.io/nix \
+  nix-shell https://coq.inria.fr/nix/math-comp \
   --arg override  '{
       coq = "8.10"; 
       mathcomp = "1.11.0";
