@@ -10,7 +10,7 @@
     rights, just type:
 
     ```sh
-    $ curl -L https://nixos.org/nix/install | sh
+    curl -L https://nixos.org/nix/install | sh
     ```
 
     You should run this under your usual user account, not as
