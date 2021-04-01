@@ -24,7 +24,8 @@ To perform several github operations from the command line, I will assume that y
 
 2. Prepare for the install:
    ```bash
-   mkdir -p ~/git/math-comp && cd ~/git/math-comp && gh repo clone math-comp master
+   mkdir -p ~/git/math-comp && cd ~/git/math-comp
+   gh repo clone math-comp master && cd master
    ```
    This will clone mathcomp and set the right `origin` and `upstream`
 3. Setup local mirroring of PRs:
