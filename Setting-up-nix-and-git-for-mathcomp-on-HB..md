@@ -65,3 +65,40 @@ https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repo
    - then go to [#733](https://github.com/math-comp/math-comp/pull/733) and tick/untick the appropriate boxes.
 
 
+## ONLY If you need to fix/extend HB
+
+### Github hierarchy-builder repository setup (do only once)
+
+This is one method among many. You can also work with your own setup, just make sure `origin` points to your fork `GithubUsername/hierarchy-builder` and `upstream` to `math-comp/hierarchy-builder`.
+
+However, I will often rely on the `git worktree` command to avoid duplication of git metadata and objects, and thus save bandwidth and disk space, so I will initialize my repositories with the path `~/git/repo/master` and store branches other than master under `git/repo/branch`.
+
+To perform several github operations from the command line, I will assume that you have either installed the `gh` utilities via your system package manager, or that you can started `nix-shell -p gh` to get a shell with `gh` accessible.
+
+0. Install `gh` or run `nix-shell -p gh`
+1. Run
+   ```bash
+   gh auth login -w
+   ```
+    copy the one-time code then press enter, and paste the code in the browser that just opened, identify if required and authorize the app.
+    This will install an ssh-key and remember your username.
+
+2. Fork `hierarchy-builder` on github:
+   ```bash
+   gh repo fork math-comp/hierarchy-builder --clone=false
+   ```
+   (if you already have a fork this is a noop)
+
+2. Prepare for the install:
+   ```bash
+   mkdir -p ~/git/hierarchy-builder && cd ~/git/hierarchy-builder
+   gh repo clone hierarchy-builder master && cd master
+   ```
+   This will clone mathcomp and set the right `origin` and `upstream`
+3. Setup local mirroring of PRs:
+   ```bash
+   git config --add remote.upstream.fetch \
+     "+refs/pull/*/head:refs/remotes/upstream/pr/*"
+   git remote update
+   ```
+
