@@ -1,6 +1,6 @@
 # Handling PRs
 
-## Using git to create & submit OR fetch & edit a PR
+## Using git to create, submit, fetch and edit pull requests
 
 See [this tutorial](https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs)
 
