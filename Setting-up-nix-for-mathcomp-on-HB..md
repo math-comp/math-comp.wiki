@@ -22,7 +22,8 @@ https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repo
 
 2. Create a worktree for the `hierarchy-builder` branch and go there
    ```bash
-   HB=hierarchy-builder git worktree add -b $HB ../$HB upstream/$HB && cd ../$HB
+   HB=hierarchy-builder
+   git worktree add -b $HB ../$HB upstream/$HB && cd ../$HB
    ```
 
 3. Start working.
