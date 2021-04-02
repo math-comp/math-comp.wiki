@@ -5,7 +5,7 @@
 Follow the installation procedure documented here:
 https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requisite-for-the-rest 
 
-## Github repository setup (do only once)
+## Github mathcomp repository setup (do only once)
 
 **This is one method among many. You can also work with your own setup, just make sure `upstream` points to `math-comp/math-comp`.** (e.g. `git clone git@github.com:math-comp/math-comp -o upstream` should suffice if you already registered your ssh-key on github).
 
@@ -62,3 +62,5 @@ https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repo
    git pull -r upstream hierarchy-builder
    ```
    - then go to [#733](https://github.com/math-comp/math-comp/pull/733) and tick/untick the appropriate boxes.
+
+
