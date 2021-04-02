@@ -9,6 +9,7 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 - Reynald Affeldt
 - Yves Bertot (not available Tuesday afternoon)
 - Cyril Cohen (available Tue - Fri, 9:00 - 19:00 CEST, minus lunches and tea breaks)
+- Marie Kerjean (available on mornings)
 - Pierre Roux
 - Kazuhiko Sakaguchi
 - Enrico Tassi (available Tue, 9:00 - 18:00 CEST, Wed - Fri more like 10:00 - 17:00 :-)
