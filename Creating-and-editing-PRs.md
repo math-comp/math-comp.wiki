@@ -1,6 +1,6 @@
 # Creating and editing PRs
 
-I strongly advise you [install `nix`](https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requisite-for-the-rest) to facilitate and speedup setup.
+I strongly advise you [install nix and mathcomp cachix](https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requisite-for-the-rest) to facilitate and speedup setup.
 
 ## Github repository setup (do only once)
 
