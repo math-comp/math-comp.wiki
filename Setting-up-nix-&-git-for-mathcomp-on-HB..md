@@ -1,4 +1,4 @@
-# Setting up nix for mathcomp on HB.
+# Setting up nix & git for mathcomp on HB.
 
 ## Nix setup
 
