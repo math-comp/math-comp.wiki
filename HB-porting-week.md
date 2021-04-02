@@ -74,7 +74,7 @@ assistance as soon as possible.
     on Zulip to get one of them to join your visio room on jitsi.riot.im.
   
 4. Share your screen and start porting the file alone or in a group.
-    - Set up your dev environnement
+    - Set up your dev environnement, you can also follow this [more complete tutorial](https://github.com/math-comp/math-comp/wiki/Setting-up-nix-and-git-for-mathcomp-on-HB)
       1. Setup the repo
          - clone the mathcomp repo and checkout the branch `hierarchy-builder`
            ```bash
