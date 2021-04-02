@@ -6,7 +6,7 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 
 ## Participants
 
-- Reynald Affeldt (not available Fri 8:00-09:00)
+- Reynald Affeldt (not available Fri 8:00-09:00, NB: +7h jetlag with France)
 - Yves Bertot (not available Tuesday afternoon)
 - Cyril Cohen (available Tue - Fri, 9:00 - 19:00 CEST, minus lunches and tea breaks)
 - Marie Kerjean (available on mornings)
