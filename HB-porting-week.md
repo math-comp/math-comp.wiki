@@ -15,7 +15,7 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 - Enrico Tassi (available Tue, 9:00 - 18:00 CEST, Wed - Fri more like 10:00 - 17:00 :-)
 - Laurent Théry
 
-## Starting Session
+## Kickoff Session
 
 Everyone joins https://jitsi.riot.im/HB-mathcomp **on Tuesday April 6th at 9:00 CEST**
 
