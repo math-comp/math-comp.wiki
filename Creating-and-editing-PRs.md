@@ -1,5 +1,7 @@
 # Creating and editing PRs
 
+I strongly advise you [install `nix`](https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requisite-for-the-rest) to facilitate and speedup setup.
+
 ## Github repository setup (do only once)
 
 This is one method among many. You can also work with your own setup, just make sure `origin` points to your fork `GithubUsername/math-comp` and `upstream` to `math-comp/math-comp`.
