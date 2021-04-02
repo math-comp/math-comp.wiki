@@ -54,13 +54,14 @@ https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repo
 
 6. When you are ready to submit your work, 
    - push it 
-   ```bash
-   git push upstream hierarchy-builder # DO NOT FORCE
-   ```
+     ```bash
+     git push upstream hierarchy-builder # DO NOT FORCE
+     ```
    - if this failed, rebase on top of the current state of the branch
-   ```bash
-   git pull -r upstream hierarchy-builder
-   ```
+     ```bash
+     git pull -r upstream hierarchy-builder
+     ```
+     resolve potential conflicts (they should only occur `mathcomp/Make`) and try to push again.
    - then go to [#733](https://github.com/math-comp/math-comp/pull/733) and tick/untick the appropriate boxes.
 
 
