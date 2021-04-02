@@ -102,3 +102,79 @@ To perform several github operations from the command line, I will assume that y
    git remote update
    ```
 
+### Creating a new PR on HB
+
+1. Go to your repo, update the remotes
+   ```bash
+   cd ~/git/hierarchy-builder/master && git remote update
+   ```
+
+2. Update you master branch to the latest revision
+   ```bash
+   git merge --ff-only upstream/master
+   ```
+     If this fails, it means your master branch has diverged from the upstream (`math-comp`) one, it also means that you might have used your master branch to develop or test something, which is a bad practice.
+     - If you want to abandon modifications, do `git reset --hard upstream/master` **:warning: this will erase whatever you did on your master branch**.
+     - Otherwise, you may want to continue this tutorial, keeping in mind that you will then start from your own master rather than `hierarchy-builder` master.
+
+2. Create a new branch (e.g. `test-PR`), in a new directory of the same name and go there
+   ```bash
+   git worktree add ../test-PR && cd ../test-PR
+   ```
+
+3. Start working.
+
+     I strongly advise you work inside mathcomp's dedicated nix-shell by running
+   ```bash
+   nix-shell
+   ```
+      from the root of the repository.
+
+     Before touching any file, and before compiling, inside the nix-shell, try to run
+   ```bash
+   cachedMake
+   ```
+      - if it starts with `these paths will be fetched`, you just skipped ~10min of compilation of mathcomp.
+      - otherwise, interrupt and go back to manual compilation: `make -j8 -k -C mathcomp`
+
+4. Working on a file will only work with VS code (or codium) you need
+   to install `vscode` with the three following extensions:
+   - `vscoq` extension
+   - `elpi` extension
+   - `coq-elpi` extension
+   if you ran it from inside the `nix-shell` it should be ready to use.
+
+5. If you make changes to some files, commit before you stop working. Make sure rebase on top of upstream master now and then.
+   ```bash
+   git pull -r upstream master
+   ```
+
+6. Compile and run tests with `make` inside a nix-shell
+
+7. You can try it on `math-comp/math-comp`
+   - on the branch `hierarchy-builder`
+     by running
+     ```bash
+     nix-build --argstr bundle "coq-8.13" --argstr job "mathcomp-single"`
+     ```
+     (you can remove `--argstr bundle "coq-8.13"` to try the three
+     versions of coq at the same time)
+   - on another branch by editing `.nix/config` and replacing
+     ```nix
+     mathcomp.override.version = "hierarchy-builder";
+     ```
+     by
+     ```nix
+     mathcomp.override.version = "your-branch";
+     ``` 
+
+7. When you are ready to submit a PR, push it to your own fork:
+   ```bash
+   git push origin test-PR
+   ```
+   and follow the given link to create a new PR.
+   It has the shape `https://github.com/<your-github-username>/hierarchy-builder/pull/new/<your-PR>`
+
+  - :warning: **Never ever push directly to upstream master**
+  - :warning: **Never use `git push` without a repo and a branch**
+
