@@ -7,7 +7,7 @@ https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requi
 
 ## Github repository setup (do only once)
 
-**This is one method among many. You can also work with your own setup, just make sure `upstream` points to `math-comp/math-comp`.**
+**This is one method among many. You can also work with your own setup, just make sure `upstream` points to `math-comp/math-comp`.** (e.g. `git clone git@github.com:math-comp/math-comp -o upstream` should suffice if you already registered your ssh-key on github).
 
 https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repository-setup-do-only-once
 
