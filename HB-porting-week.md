@@ -78,10 +78,14 @@ assistance as soon as possible.
   
 4. Share your screen and start porting the file alone or in a group.
     - Set up your dev environnement, you can also follow this [more complete tutorial](https://github.com/math-comp/math-comp/wiki/Setting-up-nix-and-git-for-mathcomp-on-HB)
-      1. Setup the repo
-         - clone the mathcomp repo and checkout the branch `hierarchy-builder`
+      1. If:
+         - it is the first time: clone the mathcomp repo and checkout the branch `hierarchy-builder`
            ```bash
            git clone git@github.com:math-comp/math-comp && cd math-comp && git checkout hierarchy-builder
+           ```
+         - otherwise to a pull **rebase** (assuming the math-comp repo is under `origin`)
+           ```bash
+           git pull -r origin hierarchy-builder
            ```
       2. Make sure you have Coq+HB
          - Either install Coq 8.13 + HB 1.1.0 through opam
