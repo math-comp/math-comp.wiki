@@ -17,6 +17,7 @@ Read carefully the previous [announcing mail](https://gist.github.com/CohenCyril
 - Anton Trunov
 - Pierre-Yves Strub (not available Tuesday morning)
 - Quentin Canu (not available Wednesday from 16:00 CEST and Thursday morning)
+- Xavier Allamigeon (Tue morning, Wed morning)
 
 ## Kickoff Session
 
