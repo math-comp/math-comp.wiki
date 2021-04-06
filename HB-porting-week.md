@@ -32,7 +32,7 @@ Zulip [#mathcomp private](https://coq.zulipchat.com/#narrow/stream/283123-math-c
 
   He will follow the porting process described below (as everyone else is expected to do).
 
-  **[Here is a recording](https://filesender.renater.fr/?s=download&token=d82ea60c-d4b1-46af-bd65-5b33e24b7670)**
+  **[Here is a recording](https://filesender.renater.fr/?s=download&token=0c5d3497-4eee-4115-92d3-382ec4df80d0)**
 
 - 9:45 - 10:00 - break
 
