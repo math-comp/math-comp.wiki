@@ -115,6 +115,11 @@ assistance as soon as possible.
         Then commit, pull -r and push **without force**
         `git add order.v && git commit && git pull -r && git push`
         then untick your "taken" box at [#733](https://github.com/math-comp/math-comp/pull/733).
+        
+        As a courtesy for the next people working on the file,
+        you may add "STOP" as the first line of the commented out code,
+        so that it is easier to find.
+
       + **if your file fully compiles**, without commenting code,
         but did not update the doc,
         re-enable some disable parts, or tidied the content,
