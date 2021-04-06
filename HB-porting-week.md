@@ -142,12 +142,16 @@ assistance as soon as possible.
         **additionally tick the box "finished" at [#733](https://github.com/math-comp/math-comp/pull/733).**
      
 
-## First Files to port and dependencies
+## Current status of the port on 2021-04-06 at 19:00 CEST
 
-There are currently five files that one could start porting without waiting.
-- **`perm`**, this will unlock the rest of `fingroup` including `action`
-  which is necessary to port `finalg`.
-- **`countalg`** and then `finalg` (when `action` is ready),
-  this will soon unlock `vector`, then `falgebra`, then `fieldext`
-- **`generic_quotient`**, this will unlock `ring_quotient`.
-- **`ssrAC`** and **`order`**, this will unlock `ssrnum`.
+Here are the files that are under investigation or in the middle of a port, you may watch, contribute or take the lead:
+- **`perm`**, under investigation by Cyril, Enrico and Pierre for a massive slowdown,
+  we narrowed down the slowdown to a problem in unification linked to instance comparison
+  and more particularly the canonicity of the symbols used for the mixins inside these structures.
+  We are working on HB side to solve the performance issue.
+  (this will unlock the rest of `fingroup` including `action`
+  which is necessary to port `finalg` and the rest of the algebraic hierarchy).
+- **`order`**, all but substructures and structures induced by cancelling and isomorphism have been ported,
+  the very few first instances have been ported.
+- **`ring_quotient`** is 82% complete
+- **`poly`**
