@@ -32,6 +32,8 @@ Zulip [#mathcomp private](https://coq.zulipchat.com/#narrow/stream/283123-math-c
 
   He will follow the porting process described below (as everyone else is expected to do).
 
+  **[Here is a recording](https://filesender.renater.fr/?s=download&token=d82ea60c-d4b1-46af-bd65-5b33e24b7670)**
+
 - 9:45 - 10:00 - break
 
 - 10:00 - 12:00 - We form three groups, dispatching Cyril / Enrico / Kazuhiko, each on a different file.
