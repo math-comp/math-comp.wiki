@@ -34,12 +34,15 @@ https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs#github-repo
    ```
       from the root of the repository (otherwise you will need to install HB by hand and update it by hand if we need to change it).
 
-     Before touching any file, and before compiling, inside the nix-shell, try to run
+     Before touching any file, and before compiling, inside the nix-shell, you can try to run
    ```bash
+   cachedMake # you may want to check the cache is there before cleaning your previous .vo
+   make -C mathcomp clean
    cachedMake
+   make -C mathcomp -t # to touch all .vo in order so that the next call to make does not recompile everything
    ```
-      - if it starts with `these paths will be fetched`, you just skipped ~10min of compilation of mathcomp.
-      - otherwise, interrupt and go back to manual compilation: `make -j8 -k -C mathcomp`
+      - if it starts with `these paths will be fetched`, you just skipped ~20min of compilation of the current mathcomp port.
+      - otherwise, go back to manual compilation: `make -j8 -k -C mathcomp`, or clean/stash your local modifications and wait for the CI to finish and retry again `cachedMake`.
 
 4. Working on a file using one of the three following editors:
    - `coqide`: if you ran `nix-shell` it is available, you can start working with it
