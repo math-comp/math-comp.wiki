@@ -9,7 +9,7 @@ Also, ask about blocking issues **right away**.
 
 # Status
 
-You can check the [current graph](https://math-comp.github.io/htmldoc_for_hb/libgraph_colored.html?pr=733)
+You can check the [current graph](https://math-comp.github.io/htmldoc_for_hb/libgraph_colored.html?pr=733).
 - A **black name** means nothing it's either untouched or incomplete, but no one is currently working on it.
 - A **blue name** means it is currently taken by someone, please coordinate on zulip/jitsi,
   + if it is on a **blue disk** it means it is incomplete and unreliable for further porting operations,
@@ -21,6 +21,8 @@ You can check the [current graph](https://math-comp.github.io/htmldoc_for_hb/lib
       * try to solve the "TODO", "FIXME" (this may require further modification in HB)
       * and adapt the documentation.
   + if it is on a **green disk**, it means there is nothing more to do (or no one is aware of mistakes so far).
+
+As of 2021-04-13 several files should be fixed and documented, and only `fieldext` is accessible to porting (note that from now on, the maximal file parallelization is two).
 
 # Q&A / FAQ
 
