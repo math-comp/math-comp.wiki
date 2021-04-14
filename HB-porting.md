@@ -26,6 +26,7 @@ As of 2021-04-13 several files should be fixed and documented, and only `fieldex
 
 # FIXME codification
 
+Please use the exact strings below as a comment to facilitate grep (copy paste to be sure)
 - `FIXME: rewrite pattern` means that there was a discrepancy in rewrite pattern matching between the new and the old version,
 - `FIXME: extra unfold` means an extra step of unfolding was needed,
 - `FIXME: notation printing` the printing does not look nice anymore,
