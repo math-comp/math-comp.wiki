@@ -24,6 +24,14 @@ You can check the [current graph](https://math-comp.github.io/htmldoc_for_hb/lib
 
 As of 2021-04-13 several files should be fixed and documented, and only `fieldext` is accessible to porting (note that from now on, the maximal file parallelization is two).
 
+# FIXME codification
+
+- `FIXME: rewrite pattern` means that there was a discrepancy in rewrite pattern matching between the new and the old version,
+- `FIXME: extra unfold` means an extra step of unfolding was needed,
+- `FIXME: notation printing` the printing does not look nice anymore,
+- `FIXME: explicit Pack` means you had to write `Pack` explicitly,
+- `FIXME: doc` means that this is not documented.
+
 # Q&A / FAQ
 
 See also https://github.com/math-comp/hierarchy-builder/wiki/FAQ (for issues that are general to HB, not specific to the mathcomp port)
