@@ -40,5 +40,5 @@ You may enter issues that have no solution yet.
 
 - Issue: How do I print or check the contents of a structure/factory/mixin.
 
-  Solution: `Print Mixin.axioms_`, `Print Mixin.axioms_`, `Print Structure.type` or `Print Structure.type_`.
+  Solution: `Print Mixin.axioms_`, `Print Factory.axioms_`, `Print Structure.type` or `Print Structure.type_`.
   (Ultimately there should be a command)
