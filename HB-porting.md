@@ -51,3 +51,8 @@ You may enter issues that have no solution yet.
 
   Solution: `Print Mixin.axioms_`, `Print Factory.axioms_`, `Print Structure.type` or `Print Structure.type_`.
   (Ultimately there should be a command)
+
+- Issue: when using notation `[the Structure.type of t]` when `t : Set` (e.g. `nat`), error
+  The term "s" has type "eqType" while it is expected to have type "Set".
+
+  Solution: add a `: Type` like `[the Structure.type of t : Type]`
