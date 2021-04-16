@@ -32,6 +32,7 @@ Please use the exact strings below as a comment to facilitate grep (copy paste t
 - `FIXME: notation printing` the printing does not look nice anymore,
 - `FIXME: explicit Pack` means you had to write `Pack` explicitly,
 - `FIXME: doc` means that this is not documented.
+- `FIXME: generic_norm` generic norm (of type `M -> R` instead of `M -> M`), will be required by MathComp Analysis
 
 # Q&A / FAQ
 
