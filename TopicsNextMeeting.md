@@ -9,3 +9,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Make a precise list of support tasks to give to an engineer... (e.g. linting with detailed rules)
 
 - List the main theorems in MathComp
+
+- Status report of the porting of MathComp to HB?
