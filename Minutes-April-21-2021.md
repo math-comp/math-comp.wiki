@@ -1,4 +1,4 @@
-Participants: Assia, Christian, Cyril, Enrico, Kazuhiko, Pierre, Reynald, Takafumi, Yves
+Participants: Assia Mahboubi, Christian Doczkal, Cyril Cohen, Enrico Tassi, Kazuhiko Sakaguchi, Pierre Roux, Reynald Affeldt, Takafumi Saikawa, Yves Bertot.
 
 1. Extract concrete actions from pad
    - starting point of the conversion: having a CODEOWNER file, a solution for which problem?
