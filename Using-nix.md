@@ -41,7 +41,7 @@ This provides a context with mathcomp and extra packages bigenough, finmap, mult
 ```bash
 nix-shell https://coq.inria.fr/nix/math-comp
 ```
-If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set within a minute!**
+If you provided no more arguments the cached binaries and vo should be downloaded and **you should be set quickly!**
 
 See [more on this nix-shell](#more-on-this-nix-shell).
 
