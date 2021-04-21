@@ -11,3 +11,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - List the main theorems in MathComp
 
 - Status report of the porting of MathComp to HB?
+
+- Porting finmap to HB
