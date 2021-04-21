@@ -136,10 +136,10 @@ Once inside a shell,
 - Get a shell for your local package my-package against the master version of finmap, with coq 8.10 and mathcomp 1.11.0.
   ```
   nix-shell https://coq.inria.fr/nix/math-comp \
-  --arg override  '{
-      coq = "8.10"; 
-      mathcomp = "1.11.0";
-      mathcomp-finmap="master";
-    }' \
-  --arg config '{coq-attribute = "my-package"; }'
+    --arg override  '{
+        coq = "8.10"; 
+        mathcomp = "1.11.0";
+        mathcomp-finmap = "master";
+      }' \
+    --arg config '{coq-attribute = "my-package"; }'
   ```
