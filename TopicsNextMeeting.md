@@ -2,4 +2,6 @@
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topics.
 
-- Go through the TODOs of the last meeting? 
+- Go through the TODOs of the [[last meeting|https://github.com/math-comp/math-comp/wiki/Minutes-April-21-2021]]
+
+- Triaging of [[PRs|https://github.com/math-comp/math-comp/pulls]] 
