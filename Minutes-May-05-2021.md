@@ -1,7 +1,7 @@
 Cyril, Enrico, Quentin, Kazuhiko, Christian, Pierre, Enzo,
 Pierre-Yves, Laurent, Assia, Reynald
 
-# About the TODOs from the last meeting
+## About the TODOs from the last meeting
 - document the MathComp practice (github workflow + API doc)
   + *not* to go in CONTRIBUTING.md
   + how to document the way MathComp is documented
@@ -35,8 +35,8 @@ Pierre-Yves, Laurent, Assia, Reynald
 - Enrico: I think that for bigop we need text search. I mean I want to
   "exchange sum and prod", or "pull an item out of bigcup".
 
-# About triaging PRs
+## About triaging PRs
 - Triaging of PR to be done a need-to basis unless we have time
 
-# About ring tactics
+## About ring tactics
 - Recorded demo of Kazuhiko Sakaguchi's ring tactic for MathComp
