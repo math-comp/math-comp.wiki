@@ -10,6 +10,7 @@ curl -L https://nixos.org/nix/install | sh
 ```bash
 nix-env -iA nixpkgs.cachix
 cachix use coq
+cachix use coq-community
 cachix use math-comp
 ```
 
