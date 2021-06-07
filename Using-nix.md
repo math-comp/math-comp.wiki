@@ -29,6 +29,7 @@
     ```sh
     nix-env -iA nixpkgs.cachix
     cachix use coq
+    cachix use coq-community
     cachix use math-comp
     ```
 
