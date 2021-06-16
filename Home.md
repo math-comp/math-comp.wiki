@@ -45,10 +45,11 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 
 Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next fortnightly meetings are *2021-06-16*, 2021-06-30, 2021-07-28, ... etc
+Next fortnightly meetings are *2021-06-30*, 2021-07-28, 2021-08-11(?), etc.
 
 ### Previous Meetings (minutes)
 
+- [[June 16th, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-June-16-2021]]
 - [[June 2nd, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-June-2-2021]]
 - [[May 19th, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-May-19-2021]]
 - [[May 5th, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-May-05-2021]]
