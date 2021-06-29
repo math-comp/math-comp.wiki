@@ -45,7 +45,7 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 
 Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next fortnightly meetings are *2021-06-30*, 2021-07-28, 2021-08-11(?), etc.
+Next fortnightly meetings are *2021-07-07*, 2021-07-21, 2021-08-04(?), etc.
 
 ### Previous Meetings (minutes)
 
