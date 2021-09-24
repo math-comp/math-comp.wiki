@@ -48,6 +48,7 @@ Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 Next fortnightly meetings are *2021-10-06*, 2021-10-20, 2021-11-03, etc.
 
 ### Previous Meetings (minutes)
+- [[September 22nd, 2021, visioconferene | https://github.com/math-comp/math-comp/wiki/Minutes-September-22-2021]]
 - [[August 25th, 2021, visioconferene | https://github.com/math-comp/math-comp/wiki/Minutes-August-25-2021]]
 - [[July 7th, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-July-7-2021]]
 - [[June 16th, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-June-16-2021]]
