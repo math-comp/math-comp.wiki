@@ -9,3 +9,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * https://github.com/math-comp/math-comp/pull/782
   + we'd like to have the following PR merged for a third-party library depending on MathComp
     * https://github.com/math-comp/math-comp/pull/771
+- Go through the [1.13.0 milestone](https://github.com/math-comp/math-comp/milestone/7) and decide who does what and when (CD)
