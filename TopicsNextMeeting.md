@@ -5,3 +5,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - revive https://github.com/math-comp/math-comp/pull/709
 - the status of the CI failures for multinomials and coqeal (eg. [#781](https://github.com/math-comp/math-comp/pull/781)) (CD)
 - fixing a release date? (CD)
+- I (Kazuhiko) am porting apery to MathComp dev and observed several performance issues with `rat`. For example, `rewrite addr0` and `congr (_ * _)%R` can be significantly slower than before. I guess that interlocking `rat` operators made computation slower. Is there anything we can do on the MathComp side?
