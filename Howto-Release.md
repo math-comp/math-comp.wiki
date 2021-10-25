@@ -101,9 +101,9 @@ Current model:
 
 ## Advertise the release
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
-- compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.12.0 to now):
+- compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.12.0 to now, fixme: apply mailmap also to coauthors):
 ```sh
-git log mathcomp-1.12.0.. --use-mailmap | egrep -i "(co-authored-by|author):.*" | cut -d : -f 2 | sort -u | cut -d '<' -f 1 | sed -e 's/ *$//' | tr -s '\n' ',' 
+git log mathcomp-1.12.0.. --use-mailmap | egrep -i "(co-authored-by|author):.*" | cut -d : -f 2  | cut -d '<' -f 1 | sort -u | sed -e 's/ *$//' | tr -s '\n' ','
 ```
 - write to the coq club and ssreflect mailing lists (currently `coq-club@inria.fr` and `ssreflect@msr-inria.inria.fr` ) a message following this template
 ```email
