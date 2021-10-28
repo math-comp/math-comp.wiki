@@ -161,7 +161,7 @@ To prepare the configuration and automatically build the images:
 - Clone <https://github.com/math-comp/docker-mathcomp.git> (`git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`) or update your existing copy of this repository (`git pull`).
 - Create a branch, e.g., `git checkout -b mathcomp-1.8.0` .
 - Modify the [`images.yml`](https://github.com/math-comp/docker-mathcomp/blob/master/images.yml) specification file by adding one item (or two items, if the new release supports `coq-dev`) at the beginning of the `images` YAML list.
-- Ensure the item you add also contains the following snippet (to enable automatic cross-repo image rebuild using a GitLab CI trigger from Docker-Coq and [docker-keeper](https://gitlab.com/erikmd/docker-keeper/-/wikis/home)):
+- Ensure the item(s) you add also contain the following snippet (to enable automatic cross-repo image rebuild using a GitLab CI trigger from Docker-Coq and [docker-keeper](https://gitlab.com/erikmd/docker-keeper/-/wikis/home)):
 ```
     build:
       keywords:
