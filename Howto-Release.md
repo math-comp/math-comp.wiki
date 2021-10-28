@@ -70,7 +70,7 @@ Current model:
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` by copy-pasting the line from a previous version and `C-c C-l` to edit the link
   + within emacs type `C-c C-e h h` to generate the `index.html` file
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc htmldoc_$V && git commit -m 'htmldoc regenerated for release $V'`
-  + push the branch `git push upstream doc_$V`
+  + push the branch `git push origin doc_$V`
   + open a pull-request for branch `doc_$V`
 
 ## Release
