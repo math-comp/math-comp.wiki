@@ -67,7 +67,8 @@ Current model:
   + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
   + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
   + update the symbolic link `htmldoc` to point to the last version of the documentation: `cd $FRESH_DIRECTORY/math-comp.github.io && rm htmldoc && ln -s htmldoc_$V htmldoc`
-  + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` and within emacs type `C-c C-e h h` to generate the `index.html` file
+  + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` by copy-pasting the line from a previous version and `C-c C-l` to edit the link
+  + within emacs type `C-c C-e h h` to generate the `index.html` file
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc_$V && git commit -m 'htmldoc regenerated for release $V'`
   + push the branch `git push upstream doc_$V`
   + open a pull-request for branch `doc_$V`
