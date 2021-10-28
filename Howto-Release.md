@@ -69,7 +69,8 @@ Current model:
   + update the symbolic link `htmldoc` to point to the last version of the documentation: `cd $FRESH_DIRECTORY/math-comp.github.io && rm htmldoc && ln -s htmldoc_$V htmldoc`
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` and within emacs type `C-c C-e h h` to generate the `index.html` file
   + commit changes in math-comp.github.io/htmldoc with `cd $FRESH_DIRECTORY/math-comp.github.io && git add index.org index.html htmldoc_$V && git commit -m 'htmldoc regenerated for release $V'`
-  + and push the branch `git push upstream doc_$V`
+  + push the branch `git push upstream doc_$V`
+  + open a pull-request for branch `upstream doc_$V`
 
 ## Release
 - Go to [[github.com/math-comp/math-comp/releases/new|https://github.com/math-comp/math-comp/releases/new?tag=mathcomp-&title=The%20Mathematical%20Components%20Library%20X.Y.Z&body=This%20release%20is%20compatible%20with%20Coq%208.Y1%2C%208.Y2%20and%20X.Y.%0A%0AThe%20main%20changes%20are%20%20%5B...%20(if%20any)%20...%5D.%0A%0ASee%20the%20%5BCHANGELOG.md%5D(https%3A%2F%2Fgithub.com%2Fmath-comp%2Fmath-comp%2Fblob%2Fmaster%2FCHANGELOG.md)%20file%20for%20more%20details."]] in order to draft a new release
