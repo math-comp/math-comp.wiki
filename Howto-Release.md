@@ -102,7 +102,7 @@ Current model:
 - send the same contents to the topic `v${version} release` in the stream #math-comp-devs
 
 ## Advertise the release
-- in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
+- in your math-comp git directory, run `git fetch --tags` to synchronize the information about the freshly made release
 - compute the list of contributors with the following command (update the names of the tags, here we list contributors from 1.12.0 to now, fixme: apply mailmap also to coauthors):
 ```sh
 git log mathcomp-1.12.0.. --use-mailmap | egrep -i "(co-authored-by|author):.*" | cut -d : -f 2  | cut -d '<' -f 1 | sort -u | sed -e 's/ *$//' | tr -s '\n' ','
