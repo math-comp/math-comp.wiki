@@ -10,6 +10,7 @@ Participants: Christian, Cyril, Enrico, Kazuhiko, Laurent, Reynald, Yves
   + Cyril:
     * this could alleviate inefficiencies (due to hnf, due to discrimiante) in rat
   + TODO: experiment with a number notation in rat (and also in ring)
+    * Pierre: will do a draft PR (note added after the meeting)
   + Kazuhiko: the good thing with `_%:~R` (for int) is that it is an additive
     function (or a ring morphism if the codomain is a ring). I think
     we should rather include GRing.natmul in the interface of zmodType
