@@ -28,7 +28,7 @@ Participants: Reynald, Assia, Christian, Cyril, Enrico, Karl, Kazuhiko, Pierre, 
   + CC will be one of the release manager for the next release
   + CC: the current changelog is quite short, not sure these things are blocking
   + YB: we should follow a short release policy
-  + ET/CC: minor release for next week?
+  + ET/CC: minor release (in content) major release (in version number) set for wednesday next week
 - Providing contribution perspectives to MathComp users and improving
   the organization maintenance.
   See [Issue 831](https://github.com/math-comp/math-comp/issues/831)
