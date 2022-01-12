@@ -58,4 +58,4 @@ Participants: Reynald, Assia, Christian, Cyril, Enrico, Karl, Kazuhiko, Pierre, 
   15 minutes late))
   + PR: to be able to write 42 instead of 42%:R
   + ET: should be doable in the vernacular
-  + reschedule to the next meeting
+  + rescheduled to the next meeting
