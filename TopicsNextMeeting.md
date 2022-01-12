@@ -7,3 +7,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Providing contribution perspectives to MathComp users and improving the organization maintenance. See [Issue 831](https://github.com/math-comp/math-comp/issues/831)
 
 - number notations for rat, int, ~~ring~~ (Pierre (I'll may be 10 to 15 minutes late))
+
+- appoint a (new) release manager for next release (will team with Cyril).
