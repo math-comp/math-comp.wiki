@@ -228,6 +228,6 @@ Then:
 - Push `git push origin update-mathcomp-$V`
 - Click on the link printed to open the pull request
   + add a comment `FYI @vbgl @Zimmi48 @CohenCyril`
-  + if you have the rights add a comment saying `@GrahamcOfBorg build coqPackages_8_14.mathcomp`
+  + if you have the rights add a comment saying `@GrahamcOfBorg build coqPackages_8_14`
 
 
