@@ -133,7 +133,7 @@ Best regards,
 The Mathematical Components team 
 ```
 
-as well as in the Zulip Coq and mathcomp channels and Coq's discourse.
+as well as in the Zulip Coq and mathcomp channels and Coq's discourse (a mail to `coq+announcements <coq+announcements@discoursemail.com>` would do).
 
 ## Opam packages
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
