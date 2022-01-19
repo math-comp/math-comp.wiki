@@ -212,7 +212,7 @@ To update nix packages do (only the first time):
 - Update remotes `git remote add upstream https://github.com/NixOS/nixpkgs/`
 
 Then:
-- Create a branch for the pull request `git remote update upstream; git checkout -b update-mathcomp-$V upstream/master `
+- Create a branch for the pull request `git fetch --depth=1 update upstream; git checkout -b update-mathcomp-$V upstream/master `
 - Edit `emacs pkgs/development/coq-modules/mathcomp/default.nix`
   + In the `release` record a line like `"1.14.0".sha256 = "";` (yes, the hash is empty)
   + In the `defaultVersion` record set `{ case = isGe "8.14"; out = "1.14.0"; }`
