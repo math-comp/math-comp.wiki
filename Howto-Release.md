@@ -13,7 +13,7 @@ Current model:
   + `docker.com` : `mathcomp`.
 - In addition, this person should be registered as a member of the `math-comp` core team on all these sites.
 
-## Before you start the actual process (let's say in the morning before lunch)
+## Steps
 - (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
 - milestone faithful: look for [issues and PR with no milestone](https://github.com/math-comp/math-comp/pulls?utf8=%E2%9C%93&q=no%3Amilestone) that should belong to the current release, and give it the right milestone.
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
@@ -47,36 +47,34 @@ Current model:
   ```
 - make sure the `*.opam` files at the root of the repository are accurate, in particular check the dependency in the versions of Coq.
 - close milestone (button `Close` in the list of milestones).
-- compile the documentation. There are two ways, a quick one using nix and its cache and a slower one which does rebuild mathcomp on your computer.  If you opt for the slower one, start the build before lunch. The last stages about publishing it will appear in the next section and should be followed in both cases.
-  - if you opt for traditional compilation:
-    + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
-      * `FRESH_DIRECTORY=$(mktemp -d)`
-      * `echo $FRESH_DIRECTORY`
-    + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
-    + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
-      * building the doc, in particular the browsable graph, requires the lua scripting language
-        see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
-      * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
-        utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-      * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
-  - if you opt for nix:
-    + check out the master branch
-    + run `nix-build --argstr job mathcomp-doc`, it will print something like `/nix/store/...-coq8.14-mathcomp-dev`
-    + create a fresh directory `FRESH_DIRECTORY=$(mktemp -d)`
-    + `cp -r /nix/store/...-coq8.14-mathcomp-dev/share/coq/8.14/htmldoc $FRESH_DIRECTORY`
-    + `chown -R $USER.$USER $FRESH_DIRECTORY; chmod u+rw -R $FRESH_DIRECTORY` (files in the nix store are read only)
-
-## Check status of master (back from lunch)
 - CI green
   + look for green badge "pipeline" in https://github.com/math-comp/math-comp/
   + check if all supported Coq versions are checked by CI
-- doc was successfully rebuilt
+
+- Publish the new documentation.
   + Start with setting the version name `V="x_yy_z"` (replace `x_yy_z` by the current release number in all the following)
   + clone the math-comp web site  (math-comp.github.io):
     `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
   + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_$V`
-  + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
-  + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
+  + compile the doc. There are two ways, a quick one using nix and its
+    cache and a slower one which does rebuild mathcomp on your computer. 
+    - if you opt for traditional compilation:
+      + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
+        * `FRESH_DIRECTORY=$(mktemp -d)`
+        * `echo $FRESH_DIRECTORY`
+      + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
+      + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
+        * building the doc, in particular the browsable graph, requires the lua scripting language
+          see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
+        * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
+          utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
+        * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
+      + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
+      + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
+    - if you opt for nix:
+      + check out the master branch
+      + run `rm -f result; nix-build --argstr job mathcomp-doc`, it create a symlink `result` pointing to the build result
+      + copy the generated files `cp --no-preserve=mode,ownership -r result/ $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V/`
   + update the symbolic link `htmldoc` to point to the last version of the documentation: `cd $FRESH_DIRECTORY/math-comp.github.io && rm htmldoc && ln -s htmldoc_$V htmldoc`
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` by copy-pasting the line from a previous version and `C-c C-l` to edit the link
   + Run `"emacs" index.org --batch -f org-html-export-to-html --kill` (or within emacs type `C-c C-e h h`) to generate the `index.html` file
