@@ -70,12 +70,11 @@ Current model:
           see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
         * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
           utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-        * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
       + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
       + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
     - if you opt for nix:
       + run `cd $FRESH_DIRECTORY/math-comp; rm -f result; nix-build --argstr job mathcomp-doc`, it create a symlink `result` pointing to the build result
-      + copy the generated files `cd $FRESH_DIRECTORY/math-comp;cp --no-preserve=mode,ownership -r result/ $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V/`
+      + copy the generated files `cd $FRESH_DIRECTORY/math-comp; cp --no-preserve=mode,ownership -r result/share/coq/*/htmldoc/ $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V/`
   + update the symbolic link `htmldoc` to point to the last version of the documentation: `cd $FRESH_DIRECTORY/math-comp.github.io && rm htmldoc && ln -s htmldoc_$V htmldoc`
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` by copy-pasting the line from a previous version and `C-c C-l` to edit the link
   + Run `"emacs" index.org --batch -f org-html-export-to-html --kill` (or within emacs type `C-c C-e h h`) to generate the `index.html` file
