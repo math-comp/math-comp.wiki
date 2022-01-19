@@ -53,16 +53,18 @@ Current model:
 
 - Publish the new documentation.
   + Start with setting the version name `V="x_yy_z"` (replace `x_yy_z` by the current release number in all the following)
-  + clone the math-comp web site  (math-comp.github.io):
-    `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.github.io.git`
+  + Work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
+    * `FRESH_DIRECTORY=$(mktemp -d)`
+    * `echo $FRESH_DIRECTORY`
+  + clone the math-comp web site (math-comp.github.io):
+    `git clone git@github.com:math-comp/math-comp.github.io.git $FRESH_DIRECTORY/math-comp.github.io`
+  + clone the math-comp repository
+    `git clone git@github.com:math-comp/math-comp.git $FRESH_DIRECTORY/math-comp`
+
   + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_$V`
   + compile the doc. There are two ways, a quick one using nix and its
     cache and a slower one which does rebuild mathcomp on your computer. 
     - if you opt for traditional compilation:
-      + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
-        * `FRESH_DIRECTORY=$(mktemp -d)`
-        * `echo $FRESH_DIRECTORY`
-      + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
       + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
         * building the doc, in particular the browsable graph, requires the lua scripting language
           see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
@@ -72,9 +74,8 @@ Current model:
       + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
       + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
     - if you opt for nix:
-      + check out the master branch
-      + run `rm -f result; nix-build --argstr job mathcomp-doc`, it create a symlink `result` pointing to the build result
-      + copy the generated files `cp --no-preserve=mode,ownership -r result/ $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V/`
+      + run `cd $FRESH_DIRECTORY/math-comp; rm -f result; nix-build --argstr job mathcomp-doc`, it create a symlink `result` pointing to the build result
+      + copy the generated files `cd $FRESH_DIRECTORY/math-comp;cp --no-preserve=mode,ownership -r result/ $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V/`
   + update the symbolic link `htmldoc` to point to the last version of the documentation: `cd $FRESH_DIRECTORY/math-comp.github.io && rm htmldoc && ln -s htmldoc_$V htmldoc`
   + link the resulting doc in the file `emacs $FRESH_DIRECTORY/math-comp.github.io/index.org` by copy-pasting the line from a previous version and `C-c C-l` to edit the link
   + Run `"emacs" index.org --batch -f org-html-export-to-html --kill` (or within emacs type `C-c C-e h h`) to generate the `index.html` file
