@@ -203,3 +203,31 @@ To prepare the configuration and automatically build the images:
   See the last tags at https://hub.docker.com/r/mathcomp/mathcomp.
   ```
   + to Zulip
+
+## Nix packages
+
+To update nix packages do (only the first time):
+- On github, make a fork of `https://github.com/NixOS/nixpkgs/`
+- Clone `git clone --depth=1 git@github.com:your_user_name/nixpkgs.git`
+- Update remotes `git remote add upstream https://github.com/NixOS/nixpkgs/`
+
+Then:
+- Create a branch for the pull request `git remote update upstream; git checkout -b update-mathcomp-$V upstream/master `
+- Edit `emacs pkgs/development/coq-modules/mathcomp/default.nix`
+  + In the `release` record a line like `"1.14.0".sha256 = "";` (yes, the hash is empty)
+  + In the `defaultVersion` record set `{ case = isGe "8.14"; out = "1.14.0"; }`
+- Do a local build `nix-build -A coqPackages_8_14.mathcomp`
+  + The build will fail with a message like
+    ```
+    hash mismatch in fixed-output derivation '/nix/store/3rz47a815jf97k3fdixfjgm3ryz1llap-source':
+    wanted: sha256:0000000000000000000000000000000000000000000000000000
+    got:    sha256:07yamlp1c0g5nahkd2gpfhammcca74ga2s6qr7a3wm6y6j5pivk9
+    ```
+  + Update the sha256 in `default.nix`
+  + Rerun the local build (shall not fail this time)
+- Push `git push origin update-mathcomp-$V`
+- Click on the link printed to open the pull request
+  + add a comment `FYI @vbgl @Zimmi48 @CohenCyril`
+  + if you have the rights add a comment saying `@GrahamcOfBorg build coqPackages_8_14.mathcomp`
+
+
