@@ -47,17 +47,24 @@ Current model:
   ```
 - make sure the `*.opam` files at the root of the repository are accurate, in particular check the dependency in the versions of Coq.
 - close milestone (button `Close` in the list of milestones).
-- start working on the documentation (last stages will appear in the next section):
-  + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
-    * `FRESH_DIRECTORY=$(mktemp -d)`
-    * `echo $FRESH_DIRECTORY`
-  + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
-  + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
-    * building the doc, in particular the browsable graph, requires the lua scripting language
-      see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
-    * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
-      utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-    * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
+- compile the documentation. There are two ways, a quick one using nix and its cache and a slower one which does rebuild mathcomp on your computer.  If you opt for the slower one, start the build before lunch. The last stages about publishing it will appear in the next section and should be followed in both cases.
+  - if you opt for traditional compilation:
+    + you may want to work in a fresh directory, named `$FRESH_DIRECTORY` in these notes, e.g.
+      * `FRESH_DIRECTORY=$(mktemp -d)`
+      * `echo $FRESH_DIRECTORY`
+    + `cd $FRESH_DIRECTORY && git clone git@github.com:math-comp/math-comp.git`
+    + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
+      * building the doc, in particular the browsable graph, requires the lua scripting language
+        see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
+      * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
+        utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
+      * with nix, you can use `cd $FRESH_DIRECTORY/math-comp && nix-shell --run "make -j 10 -C mathcomp doc"`
+  - if you opt for nix:
+    + check out the master branch
+    + run `nix-build --argstr job mathcomp-doc`, it will print something like `/nix/store/...-coq8.14-mathcomp-dev`
+    + create a fresh directory `FRESH_DIRECTORY=$(mktemp -d)`
+    + `cp -r /nix/store/...-coq8.14-mathcomp-dev/share/coq/8.14/htmldoc $FRESH_DIRECTORY`
+    + `chown -R $USER.$USER $FRESH_DIRECTORY; chmod u+rw -R $FRESH_DIRECTORY` (files in the nix store are read only)
 
 ## Check status of master (back from lunch)
 - CI green
