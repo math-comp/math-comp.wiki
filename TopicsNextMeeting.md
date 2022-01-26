@@ -7,3 +7,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Discuss potential migration of MathComp project to coq-community
 
 - Number notations for rat, int, ring (Pierre (I'll may be 10 to 15 minutes late))
+  [#841](https://github.com/math-comp/math-comp/pull/841)
