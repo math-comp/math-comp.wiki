@@ -41,7 +41,7 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Pierre, Assia, Yves, Ch
   + `3.14%Q` is ok, `(-2)%Q` is fine
   + how many `%N` added? how many `%R` removed?
   + `x + -(2%Q)` and `x + (-2)%Q` are not the same,
-    `x + (-2)%Q` and `x - 2%Q` are the same
+    `x + -(2)%Q` and `x - 2%Q` are the same
   + what happens when we will add semi-rings?
   + two files touched in `solvable` and `extrema`, do we really need to open the ring scope?
     * because it uses zmodule-group compatibility layer?
