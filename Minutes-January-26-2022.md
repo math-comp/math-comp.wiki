@@ -6,7 +6,7 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Pierre, Assia, Yves, Ch
   + odd order and four color's CIs fixed
     * there were broken by mathcomp 1.13 but no released were done
     * the lack of tag ni four color prevents the update of Nix
-    * TODO: Cyril to tag and Pierre to do the opam packages
+    * TODO: Cyril to tag and Pierre to do the opam packages (edit: Pierre: I'll update the Nix ones too)
 
 - Discuss potential migration of MathComp project to coq-community
   + Shall try to move some packages?
