@@ -48,6 +48,7 @@ Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 Next fortnightly meetings are *2022-02-23*, 2022-03-09, 2022-03-23, etc.
 
 ### Previous Meetings (minutes)
+- [[February 23th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-February-23-2022]]
 - [[January 26th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-January-26-2022]]
 - [[January 12th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-January-12-2022]]
 - [[December 1st, 2021, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-December-1-2021]]
