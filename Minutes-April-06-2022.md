@@ -15,8 +15,9 @@ Participants: Reynald, Enrico, Laurent, Pierre, Yves, Cyril, Enzo, Kazuhiko
 
 - demo of POC of lra tactic for MathComp (Pierre)
   + https://github.com/math-comp/algebra-tactics/pull/54
-  + still problems with large constants
-  + backtracking in elpi is slow
+  + still problems with large constants (as mathcomp uses nat)
+  + backtracking in elpi may be slow (particularly when lra fails)
+    but is currently needed to handle disjunctions
   + trackt: preprocess Coq goals before calling tactics, based on
     declarations of mapping between source and target symbols
     * https://ecrancemerce.github.io/trakt/#/presentation
