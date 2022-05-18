@@ -20,21 +20,24 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Assia, Pierre, Yves
 	+ is it still a good idea in the context of HB?
 	+ Assia: why not having a mixin for norms and use if to define
           `numDomain` and `normedZmodule`?
-        + [NB(reynald): I lost screen sharing from here]
+        + Cyril: in mathcomp 1.x there was a trick to avoid defining one more
+          intermediate structure in the hierarchy. In HB this common mixin is
+          defined as such and inference during one of the uses of this mixin
+          is the missing feature
 	+ see `ssrnum.v` line 175
 	+ `normedZmodule` should be understood as a first step towards
           an R-module with scalars, the parameter needs to be a
           partially ordered Z-module
 	+ problem summary: a mixin has parameters (genuine parameter or other mixin),
           the problem occurs when a parameter is a mixin
-          that depends on another mixin that is also a parameter
+          that depends on another mixin
 	+ [minimal example](https://github.com/math-comp/hierarchy-builder/blob/interleave_context/tests/interleaved_context.v)
-	+ problem: the current internal structure used by HB is too weak to
-          represent this
-    * solution involves the creation of local canonicals which do not
-      exist yet in Coq
-    * another solution: keep the absolute value and the norm distinct,
-      which means change notations for norms in analysis
+        + problem: local canonical instances cannot be declared in Coq
+    * solutions:
+      + the creation of local canonicals in a future version of Coq
+      + implementing a coq-elpi elaboration based on section variables, section definition, and section canonicals,
+      + changing the design pattern of HB to defer the problem to TC resolution and/or coq-elpi clauses,
+      + separating the absolute value and the norm which means change notations for norms in analysis and adding (propositional) equalities between them when applicable.
 - lra (and nra and psatz): [PR](https://github.com/math-comp/algebra-tactics/pull/54)
   (and questions about large constants in nat)
   + we should soon get `lra` for mathcomp
