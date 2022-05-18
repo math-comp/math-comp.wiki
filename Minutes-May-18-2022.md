@@ -43,4 +43,5 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Assia, Pierre, Yves
     * Yves: can one change the bound specifically for mathcomp?
     * Kazuhiko: support larger constants by pre-processing?
     * performance bottleneck is in reification (the Coq parser)
+    * decision: not really a problem, don't do anything (at least until someone really complains with a use case)
   + see example in [PR](https://github.com/math-comp/algebra-tactics/pull/54)
