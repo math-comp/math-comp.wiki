@@ -37,7 +37,7 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Assia, Pierre, Yves
       + the creation of local canonicals in a future version of Coq
       + implementing a coq-elpi elaboration based on section variables, section definition, and section canonicals,
       + changing the design pattern of HB to defer the problem to TC resolution and/or coq-elpi clauses,
-      + separating the absolute value and the norm which means change notations for norms in analysis and adding (propositional) equalities between them when applicable.
+      + separating the absolute value and the norm which means change notations for norms in analysis and adding (propositional) equalities between them when applicable. (This last solution does not solve the core problem in HB though)
 - lra (and nra and psatz): [PR](https://github.com/math-comp/algebra-tactics/pull/54)
   (and questions about large constants in nat)
   + we should soon get `lra` for mathcomp
