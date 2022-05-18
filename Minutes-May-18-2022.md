@@ -5,7 +5,7 @@ Participants: Reynald, Cyril, Enrico, Kazuhiko, Laurent, Assia, Pierre, Yves
     * includes odd-order, CoqEAL, etc. see
       [this comment](https://github.com/math-comp/math-comp/pull/733#issuecomment-1119527208)
     * no blocking issue
-    * Cyril can make the CI goes through with Nix
+    * Cyril can make the CI goes through with Nix, Pierre will try
   + we cannot port mathcomp-analysis yet
   + Cyril:
     * the blocking issue for mathcomp-analysis is harder to solve than thought
