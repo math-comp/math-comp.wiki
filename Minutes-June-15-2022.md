@@ -2,6 +2,7 @@ Participants: Kazuhiko, Laurent, Pierre, Reynald
 
 * release a 1.15.0? (1.14.0 doesn't compile with Coq 8.16)
   * need a RM
+  * we now have Coq 8.16+rc1 in Nix CI
   * go through [1.15.0 milestone](https://github.com/math-comp/math-comp/milestone/10)
     * create [1.16.0 milestone](https://github.com/math-comp/math-comp/milestone/12)
       (might be renamed 2.0 later on)
