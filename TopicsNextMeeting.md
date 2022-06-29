@@ -10,4 +10,12 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 # Minutes
 
-* Enrico works on the release tomorrow
+* Enrico works on the release tomorrow, we did some triaging
+* HB: ad-hoc support for parameters depending on mixins when the key is an atom (eg `T` and not, say, `T * T`)
+  - maybe detect the case which is not supported and give nice error
+  - document the limitation
+  - we are 110 lines from the end of ssrnum.v, then MC-analysis can be ported to MC 2.0
+* MC workshop:
+  - doodle -> October (maybe a little short, so maybe November)
+  - MC school colocated -> Map School like sounds good
+
