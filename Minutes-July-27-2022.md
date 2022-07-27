@@ -4,7 +4,7 @@
   + we want to know the set of factories that could help instantiate a structure
     but not the ones that are already instantiated
   + it does not look too difficult to implement but a concrete issue would make the work easier
-  + Enrico worrying about HB.lock
+  + Enrico worrying about reported locations
 - doc?
   + insert a pointer to HB's doc or wiki to know how to instantiate a structure
   + maybe better to have the factories in the documentation
