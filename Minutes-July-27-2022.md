@@ -10,5 +10,6 @@
   + maybe better to have the factories in the documentation
   + HB.about was originally here for the doc
     * think of directives from the header that would trigger Coq type-checking to populate the documentation
+- perf? no big issue with mathcomp-analysis so far, haven't touched `measure.v` yet though
 - TODO: release of HB for compatibility with 8.16
 - mathcomp/HB tutorial for this summer?
