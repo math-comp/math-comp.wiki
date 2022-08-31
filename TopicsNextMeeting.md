@@ -6,6 +6,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 * Port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
   * main remaining point : documentation
+  * `non_forgetful_inheritance` in ssralg.v (`Additive` instance out of `Scale`)
   * port of the closedness predicates hierarchy in ssralg, drop the keying predicate stuff, main advantage: easier to use (e.g.
     ```patch
     - Variables (S : {pred M}) (oppS : opprPred S) (kS : keyed_pred oppS).
