@@ -19,6 +19,8 @@ Cyril:
 
 ## port of the closedness predicates hierarchy in ssralg
 
+Pierre:
+
 * drop the keying predicate stuff, main advantage: easier to use (e.g.
     ```patch
     - Variables (S : {pred M}) (oppS : opprPred S) (kS : keyed_pred oppS).
@@ -62,7 +64,9 @@ Cyril:
 
 ## about right-to-left rewrite and linearZ
 
-   while porting morphism hierarchy in ssralg: complicated mechanism
+Pierre:
+
+*   while porting morphism hierarchy in ssralg: complicated mechanism
     I don' fully understand about `linearZ` allowing to not unfold
     canonical instances when rewriting left to right (allowing use of
     `rewrite linearZ` instead of `rewrite linearZ /=` or even rarely
