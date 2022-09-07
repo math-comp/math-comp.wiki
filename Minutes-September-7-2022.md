@@ -16,6 +16,8 @@ Cyril:
 - overapproximation of non-forgetful inheritance?
 - HB does not distinguish proof irrelevance
 - but there is no danger when we deal with propositions
+- however, since HB cannot autocomplete all transitions in the graph,
+  this might lead to missing instances
 
 ## port of the closedness predicates hierarchy in ssralg
 
@@ -46,19 +48,24 @@ Pierre:
 - simplification of an existing mechanism (one argument instead of three)
 
 Yves:
-- there is no tutorial about the key mechanism
+- there is no tutorial about the key mechanism (there is only doc in ssrbool.v, now part of Coq)
 
 Cyril:
 - the key mechanism is justified by the behavior w.r.t. `simpl`
 - for predicates, the roadmap was to extend HB afterwards to handle predicates
+- we'd like to avoid seeing `__canonical__` stuffs / having to include `/=` in middle of rewriting chains
 - a more limited version of `simpl` is desirable (implies to change Coq or `rewrite`, automatic simplification after `rewrite`)
 - we can keep the change, no need to wait for a future version of HB
 
+- the `/=` after `qualifE` are not really worrying, it would be after `rpred` (Pierre: seems Ok, no such occurence encountered in the CI)
+
 Assia:
 - handle the problem with a vernacular command a la `simpl never`?
+Cyril:
+- yes, we'd like "transparent" definitions that behave like notations
 
 Cyril:
-- we may need to test wrt to the libraries graph-theory and Coq-combi
+- we may need to test wrt to the libraries graph-theory (Pierre: Ok, it's already in CI) and Coq-combi
   + need to port Coq-combi to the last version of MathComp
   + propose to Florent to move to coq-community?
 
@@ -83,7 +90,7 @@ Cyril:
 
 ## others
 
-Pierre: A number of FIXMEs are remaining
+Pierre: A number of FIXMEs are remaining, we should check them
 
 Cyril:
 - about the replacement of pred
