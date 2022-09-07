@@ -83,7 +83,7 @@ Cyril:
 
 ## others
 
-A number of FIXMEs are remaining
+Pierre: A number of FIXMEs are remaining
 
 Cyril:
 - about the replacement of pred
