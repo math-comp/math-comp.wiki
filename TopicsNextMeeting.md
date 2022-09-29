@@ -4,6 +4,8 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
+* Licencing issue (cf [zulip](https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Applying.20for.20GitLab.20for.20Open.20Source.20requires.20OSI.20license)). In order to get on gitlab CI free plan we need an  OSI-approved and GPL-compatible license which is not the case of CeCILL-B. We should change licence or forget about free plans, but a nontrivial decision is required.
+
 * port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
   * doc?
   * reviewing the TODO/FIXME introduced during the port: there were 94 of them, I fixed/removed some obvious ones but there are 60 remainings (some are likely duplicated though):
