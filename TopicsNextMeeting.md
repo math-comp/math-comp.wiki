@@ -5,7 +5,7 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
 * port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
-  * (Pierre: I won't be able to attend on 5/10/2022, feel free to postpone that point if you want me) reviewing the TODO/FIXME introduced during the port: there were 94 of them, I fixed/removed some obvious ones but there are 60 remainings (some are likely duplicated though):
+  * (Pierre: I won't be able to attend on 18/10/2022, feel free to postpone that point if you want me (will be there on 2/11/2022)) reviewing the TODO/FIXME introduced during the port: there were 94 of them, I fixed/removed some obvious ones but there are 60 remainings (some are likely duplicated though):
 ```patch
 +++ algebra/finalg.v
 +(* FIXME: add to HB or define directly type instead of type_ *)
