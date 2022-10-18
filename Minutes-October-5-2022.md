@@ -1,5 +1,5 @@
-- discussion about licensing: we are considering moving MathComp to an MIT license
-  and will contact Inria services to that aim
+- Licencing issue (cf [zulip](https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Applying.20for.20GitLab.20for.20Open.20Source.20requires.20OSI.20license)). In order to get on gitlab CI free plan we need an  OSI-approved and GPL-compatible license which is not the case of CeCILL-B. We should change licence or forget about free plans, but a nontrivial decision is required.
+  + we are considering moving MathComp to an MIT license and will contact Inria services to that aim
 
 - Enrico: demonstration about automatically generated documentation for the HB
   port of MathComp
