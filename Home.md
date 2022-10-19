@@ -45,9 +45,10 @@ To join the meeting [[follow these instructions|https://github.com/math-comp/mat
 
 Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time).
 
-Next fortnightly meetings are *2022-10-19*, 2022-11-02, 2022-11-16, etc.
+Next fortnightly meetings are *2022-11-02*, 2022-11-16, 2022-11-30, etc.
 
 ### Previous Meetings (minutes)
+- [[October 19th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-October-19-2022]]
 - [[October 5th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-October-5-2022]]
 - [[September 7th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-September-7-2022]]
 - [[August 10th, 2022, visioconference | https://github.com/math-comp/math-comp/wiki/Minutes-August-10-2022]]
