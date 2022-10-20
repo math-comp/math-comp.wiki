@@ -31,7 +31,7 @@ Participants: Cyril, Julien, Laurent, Enrico, Reynald
 - Laurent:
   + several names for one theorem ok
 - Cyril:
-  + the difficulty of the proof might not be a criterion to chose a name
+  + the difficulty of the proof might not be a criterion to choose a name
   + have a mathcomp-light with longer names? that is more work...
 - Laurent:
   + PR #934 names look cryptic
