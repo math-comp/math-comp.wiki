@@ -423,3 +423,4 @@ Pierre Roux           2022-09-08 11:24 "Fix" test-suite
 ~~> ?
 ```
 
+- RFC: https://github.com/math-comp/math-comp/pull/934
