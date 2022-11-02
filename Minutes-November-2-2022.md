@@ -9,7 +9,7 @@
     added SemiGroup to the Monoid hierarchy (in bigop.v)
   + I (Pierre) also have a branch with semirings (https://github.com/proux01/math-comp/tree/hierarchy-builder-semiring),
     seems to work rather well
-    - does it augment the compiling time of odd-order? that would be the quality criterion
+    - does it augment the compiling time of odd-order? that would be the quality criterion (Pierre: will try)
   + remaining TODO/FIXME (part 1):
 
 
