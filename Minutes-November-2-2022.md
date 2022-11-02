@@ -27,6 +27,29 @@ Pierre Roux              2021-04-16 14:08 Codification of FIXMEs
 Pierre Roux              2021-04-16 14:08 Codification of FIXMEs
 ~~> remove the FIXME?
 ```
+
+```patch
++++ fingroup/action.v
+-apply/setP=> a; rewrite 2!in_setI; apply: andb_id2r => AutGa.
++(* TODO: investigate why rewrite does not match in the same order *)
++apply/setP=> a; rewrite in_setI [in RHS]in_setI; apply: andb_id2r => AutGa.
++(* the middle rewrite was rewrite 2!in_setI *)
+Cyril Cohen               2021-04-08 11:37 all_fingroup compiles
+~~> actual TODO
+-Proof. by move=> sGD charM; split; rewrite (acts_char, char_sub). Qed.
++(* TODO: investigate why rewrite does not match in the same order *)
++Proof. by move=> sGD charM; split; rewrite ?acts_char// char_sub. Qed.
++(* was ending with  rewrite (acts_char, char_sub)// *)
+Cyril Cohen               2021-04-08 11:37 all_fingroup compiles
+~~> actual TODO
++++ fingroup/gproduct.v
+-rewrite -setX_prod -morphim_pair1g -morphim_pairg1 !morphim_gen ?subsetT //.
++(* TODO: investigate why the occurence selection changed *)
++rewrite -[in X in X \subset _]setX_prod.
++rewrite -morphim_pair1g -morphim_pairg1 !morphim_gen ?subsetT //.
+Cyril Cohen         2021-04-08 11:37 all_fingroup compiles
+~~> actual TODO
+```
 - about the `rewrite pattern` comments
   + `rewrite` does not rewrite the first occurrence anymore
   + problem also occurs with the new semirings, associativity rewrites?
@@ -185,29 +208,6 @@ Cyril Cohen      2021-04-14 12:18 Galois compiles
 ```
 
 - just add the factory
-
-```patch
-+++ fingroup/action.v
--apply/setP=> a; rewrite 2!in_setI; apply: andb_id2r => AutGa.
-+(* TODO: investigate why rewrite does not match in the same order *)
-+apply/setP=> a; rewrite in_setI [in RHS]in_setI; apply: andb_id2r => AutGa.
-+(* the middle rewrite was rewrite 2!in_setI *)
-Cyril Cohen               2021-04-08 11:37 all_fingroup compiles
-~~> actual TODO
--Proof. by move=> sGD charM; split; rewrite (acts_char, char_sub). Qed.
-+(* TODO: investigate why rewrite does not match in the same order *)
-+Proof. by move=> sGD charM; split; rewrite ?acts_char// char_sub. Qed.
-+(* was ending with  rewrite (acts_char, char_sub)// *)
-Cyril Cohen               2021-04-08 11:37 all_fingroup compiles
-~~> actual TODO
-+++ fingroup/gproduct.v
--rewrite -setX_prod -morphim_pair1g -morphim_pairg1 !morphim_gen ?subsetT //.
-+(* TODO: investigate why the occurence selection changed *)
-+rewrite -[in X in X \subset _]setX_prod.
-+rewrite -morphim_pair1g -morphim_pairg1 !morphim_gen ?subsetT //.
-Cyril Cohen         2021-04-08 11:37 all_fingroup compiles
-~~> actual TODO
-```
 
 ```patch
 +++ solvable/center.v
