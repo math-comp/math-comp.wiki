@@ -53,10 +53,9 @@ Cyril Cohen         2021-04-08 11:37 all_fingroup compiles
 - about the `rewrite pattern` comments
   + `rewrite` does not rewrite the first occurrence anymore
   + problem also occurs with the new semirings, associativity rewrites?
-  + `rewrite` now seems to sometimes select a visible occurrence whereas
-    before it was selecting invisible occurrences
+  + `rewrite` now seems to sometimes select a (visible) occurrence which is not the first visible occurrence
   + problem maybe related to coercions that appear in implicit arguments
-  + Cyril to open an issue for the `rewrite` of SSReflect
+  + Cyril opened an issue for the `rewrite` of SSReflect: https://github.com/coq/coq/issues/16763
 
 ```patch
 +++ algebra/ssralg.v
