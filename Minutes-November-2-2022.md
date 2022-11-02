@@ -88,7 +88,7 @@ Pierre Roux 2022-09-08 11:30 Port morphism hierarchy to HB
 ~~> should we do anything?
 ```
 - problem with implicit arguments that are ignored by hierarchy-builder
-  we have to put a `@` everywhere the implicit arguments default setting is not the expected one and report the but to HB.
+  we have to put a `@` everywhere the implicit arguments default setting is not the expected one and report the bug to HB. (https://github.com/math-comp/hierarchy-builder/issues/319)
 
 ```patch
 +(* FIXME: bad naming *)
