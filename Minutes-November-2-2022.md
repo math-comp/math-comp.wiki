@@ -292,10 +292,6 @@ Enrico Tassi               2021-04-01 16:21 Partial port to HB
 +(* TODO: Restore when we remove the mathcomp attribute *)
 Enrico Tassi               2021-04-01 16:21 Partial port to HB
 ~~> ? (x2 in that file)
-```
-- TODO: remove the TODO and add the structures
-  + after MathComp 2.0 beta
-```patch
 -Definition top disp {T : tbLatticeType disp} : T :=
 -  TBLattice.top (TBLattice.class T).
 +Module TBLatticeExports.
@@ -315,7 +311,8 @@ Cyril Cohen             2021-04-07 01:03 renamings
 Cyril Cohen           2021-05-10 15:26 Several fixes
 ~~> ?
 ```
-- TODO: port
+- TODO: remove the TODO and add the structures
+  + after MathComp 2.0 beta
 ```patch
 -  _ : forall x, compl x = sub top x
 +  complE : forall x : T, compl x = (top : T) `\` x (* FIXME? *)
