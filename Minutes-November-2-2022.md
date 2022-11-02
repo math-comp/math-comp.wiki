@@ -136,11 +136,6 @@ Xavier Allamigeon        2021-04-09 18:15 First proof of vector.v
 ```
 - TODO:
   + prefix with `Vector_`?
-  + explicit calls to `HB.pack` -> instead we should create an alias for `'End(vT)`
-    with in phantom the proof of `vT_proper : dim vT > 0`
-  + add the structure `vec_Type` of non-zero dimension
-  + related note: backport pointed from MathComp-Analysis
-    (and introduce a new definition for `nth` with a default argument)
 
 ```patch
 +(* FIXME: as explained above, the following structures should not be declared *
@@ -150,9 +145,12 @@ Xavier Allamigeon        2021-04-09 18:15 First proof of vector.v
 Xavier Allamigeon        2021-04-09 18:15 First proof of vector.v
 ~~> ?
 ```
-
-- TODO: need to see the code
-
+- TODO:
+  + explicit calls to `HB.pack` -> instead we should either 
+    * create an alias for `'End(vT)` with in phantom the proof of `vT_proper : dim vT > 0`
+    * or add the structure `vec_Type` of non-zero dimension
+  + related note: backport pointed from MathComp-Analysis
+    (and introduce a new definition for `nth` with a default argument)
 ```patch
 +++ character/mxrepresentation.v
 +(* FIXME : why this MathCompCompatDecidableField *)
