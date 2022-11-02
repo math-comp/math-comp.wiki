@@ -19,7 +19,8 @@
 +Proof. by rewrite {2}(divz_eq m d) [in RHS]mulrDl mulrAC modzMDl. Qed.  (* FIXME: rewrite pattern *)
 Pierre Roux       2021-04-16 14:08 Codification of FIXMEs
 ~~> remove the FIXME?
-...
+
++++ algebra/ssrint.v
 +Proof. by rewrite -[LHS]subr_ge0 opprB add0r subr_ge0. Qed.  (* FIXME: rewrite pattern *)
 Pierre Roux              2021-04-16 14:08 Codification of FIXMEs
 ~~> remove the FIXME?
@@ -74,6 +75,7 @@ Cyril Cohen      2021-05-10 15:26 Partial port to HB
 - rename `decidable_of_QE` to `QE_isDecidable`?
 
 ```patch
++++ algebra/ssralg.v
 +HB.structure Definition RMorphism (R S : ringType) :=
 +  {f of @Additive R S f & isMultiplicative R S f}.
 +(* FIXME: Additive has very strange implicit arguments
