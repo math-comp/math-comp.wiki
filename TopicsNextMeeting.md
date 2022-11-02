@@ -15,63 +15,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 +Lemma card_GL_predK n p : #|'GL_n.-1.+1(p)| = #|'GL_n(p)|. Proof. by []. Qed.
 Enrico Tassi      2021-04-19 19:08 work around inefficiency in mxalgebra
 ~~> keep the FIXME for now?
-+++ algebra/poly.v
--Canonical polynomial_countUnitRingType (R : countIdomainType) :=
--  [countUnitRingType of polynomial R].
--Canonical poly_countUnitRingType (R : countIdomainType) :=
--  [countUnitRingType of {poly R}].
--Canonical polynomial_countComUnitRingType (R : countIdomainType) :=
--  [countComUnitRingType of polynomial R].
--Canonical poly_countComUnitRingType (R : countIdomainType) :=
--  [countComUnitRingType of {poly R}].
--Canonical polynomial_countIdomainType (R : countIdomainType) :=
--  [countIdomainType of polynomial R].
--Canonical poly_countIdomainType (R : countIdomainType) :=
--  [countIdomainType of {poly R}].
-+(* FIXME: these are seamingly artifical ways to close the inheritance graph *)
-+(*    We make parameters more and more precise to trigger completion by HB  *)
-+
-+HB.instance Definition _ (R : countRingType) :=
-+  [Countable of polynomial R by <:].
-+HB.instance Definition _ (R : countRingType) := Countable.on {poly R}.
-+
-+HB.instance Definition _ (R : countComRingType) :=
-+  [Countable of polynomial R by <:].
-+HB.instance Definition _ (R : countComRingType) := Countable.on {poly R}.
-+
-+HB.instance Definition _ (R : countUnitRingType) :=
-+  [Countable of polynomial R by <:].
-+HB.instance Definition _ (R : countUnitRingType) := Countable.on {poly R}.
-+
-+HB.instance Definition _ (R : countComUnitRingType) :=
-+  [Countable of polynomial R by <:].
-+HB.instance Definition _ (R : countComUnitRingType) := Countable.on {poly R}.
-+
-+HB.instance Definition _ (R : countIdomainType) :=
-+  [Countable of polynomial R by <:].
-+HB.instance Definition _ (R : countIdomainType) := Countable.on {poly R}.
-Cyril Cohen     2021-04-22 23:28 small simplification in poly
-~~> remember this in some HB issue and remove the FIXME here?
-```
-
-```patch
--Canonical pair_comUnitRingType (R1 R2 : comUnitRingType) :=
--  Eval hnf in [comUnitRingType of R1 * R2].
--
--Canonical pair_unitAlgType (R : comUnitRingType) (A1 A2 : unitAlgType R) :=
--  Eval hnf in [unitAlgType R of A1 * A2].
-+(* TODO *)
-+(* HB FEATURE: (hard) complete graph using parameters,...*)
-+(* HB FEATURE: (easy) types/defs/anything can be a factory *)
-+(*    HB.saturate (R1 R2 : comUnitRingType) (R1 * R2)%type *)
-Enrico Tassi     2021-04-01 16:21 Partial port to HB
-~~> open issues in HB and remove the TODO here?
-+++ algebra/ssrint.v
-+HB.instance Definition _ := GRing.Zmodule.on M^z.  (* FIXME, the error message below "nomsg" when we forget this line is not very helpful *)
-+HB.instance Definition _ := @GRing.Zmodule_isLmodule.Build _ M^z
-+  (fun n x => x *~ n) mulrzA_C mulr1z mulrzDr mulrzDl.
-Pierre Roux            2021-04-11 11:28 Fix ssrint.v
-~~> open issue on HB and remove FIXME here?
 ```
 
 ```patch
@@ -87,19 +30,7 @@ Pierre Roux      2021-04-08 Start porting finalg.v
 ```
 
 ```patch
--Canonical regular_fieldExtType (F : fieldType) := [fieldExtType F of F^o for F].
-+(* FIXME: strange way to build a FieldExt *)
-+HB.instance Definition _ (F : fieldType) := GRing.Field.on F^o.
-Pierre Roux               2021-04-16 19:44 Missing instance of FieldExt on regular F^o
-~~> ?
-```
-
-```patch
-+(* TODO: HB.recover_all_instances (R^o). *)
-+HB.instance Definition _ : Ring_hasMulInverse (R^c) := xxx1 R.
-+HB.instance Definition _ : Ring_hasMulInverse (R^o) := xxx2 R.
-Enrico Tassi     2021-04-10 16:21 Partial port to HB
-~~> open issue in HB and remove the TODO here?
++++ algebra/ssralg.v
 +(* TODO: HB.instance Definition _ : ComUnitRing_isIntegral R^o := alias R. *)
 +HB.instance Definition regular_integral : ComUnitRing_isIntegral R^o :=
 +  ComUnitRing_isIntegral.Build (R^o) mulf_eq0_subproof.
@@ -108,23 +39,7 @@ thery            2021-04-08 Rename Ring_IsIntegral by ComUnitRing_IsIntegral and
 ```
 
 ```patch
-+++ b/mathcomp/field/finfield.v
-+(* TODO: automatize parameter inference to do all of these *)
-+HB.instance Definition _ (R : unitRingType) charRp :=
-+  GRing.UnitRing.on (type R charRp).
-+HB.instance Definition _ (R : comRingType) charRp :=
-+  GRing.ComRing.on (type R charRp).
-+HB.instance Definition _ (R : comUnitRingType) charRp :=
-+  GRing.ComUnitRing.on (type R charRp).
-+HB.instance Definition _ (R : idomainType) charRp :=
-+  GRing.IntegralDomain.on (type R charRp).
-+HB.instance Definition _ (R : fieldType) charRp :=
-+  GRing.Field.on (type R charRp).
-Cyril Cohen          2021-05-10 15:26 Several fixes
-~~> open issue on HB and remove the TODO (probably duplicate of another one)
-```
-
-```patch
++++ ssreflect/order.v
 +HB.instance Definition _ := hasBottom.Build _ L^d lex1.
 +(* FIXME: BUG? *)
 +(* HB.instance Definition _ := TBLattice.on L^d. *)
