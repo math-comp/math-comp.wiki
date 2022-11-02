@@ -10,7 +10,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     * deriving and extructures requiring universe poly
     * analysis port still in progress (almost done ?)
     * some CI failures I don't understand with analysis and odd-order (likely Nix issues)
-  * CI failures (c.f. https://github.com/math-comp/math-comp/pull/733#issuecomment-1278871377), otherwise working on 8.15 and 8.16 (master would require an update of the coq-master branch of HB)
+  * now that [#910](https://github.com/math-comp/math-comp/pull/910) is merged, rebased and added SemiGroup to the Monoid hierarchy (in bigop.v)
+  * I (Pierre) also have a branch with semirings (https://github.com/proux01/math-comp/tree/hierarchy-builder-semiring), seems to work rather well
   * (Pierre: I won't be able to attend on 18/10/2022, feel free to postpone that point if you want me (will be there on 2/11/2022)) reviewing the TODO/FIXME introduced during the port: there were 94 of them, I fixed/removed some obvious ones but there are 60 remainings (some are likely duplicated though):
 ```patch
 +++ algebra/finalg.v
