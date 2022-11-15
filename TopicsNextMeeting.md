@@ -5,6 +5,11 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
 * port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
+  - about adding semirings: timings to compile OddOrder (make -j1 on my laptop):
+    * without semirings: 2074.59user 18.59system 35:21.32elapsed
+    * with semirings: 2209.54user 13.78system 37:09.35elapsed
+
+    So, that seems about 6% slower.
   - analysis port still in progress (almost done ?)
   - remainings TODO/FIXME
 
