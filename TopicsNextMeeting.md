@@ -5,22 +5,6 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
 * port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
-  - about adding semirings: timings to compile OddOrder (make -j1 on my laptop):
-    * without semirings: 2074.59user 18.59system 35:21.32elapsed
-    * with semirings: 2209.54user 13.78system 37:09.35elapsed
-
-    So, that seems about 6% slower.
-  - analysis port still in progress (almost done ?)
-  - remainings TODO/FIXME
-
-
-```patch
-+++ algebra/mxalgebra.v
-+(* FIXME: to be understood. If you remove card, then there is no speedup *)
-+Lemma card_GL_predK n p : #|'GL_n.-1.+1(p)| = #|'GL_n(p)|. Proof. by []. Qed.
-Enrico Tassi      2021-04-19 19:08 work around inefficiency in mxalgebra
-~~> keep the FIXME for now?
-```
 
 ```patch
 +++ algebra/finalg.v
@@ -174,5 +158,3 @@ Enrico Tassi        2021-04-01 16:21 Partial port to HB
 Pierre Roux           2022-09-08 11:24 "Fix" test-suite
 ~~> ?
 ```
-
-- RFC: https://github.com/math-comp/math-comp/pull/934
