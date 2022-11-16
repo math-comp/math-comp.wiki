@@ -16,7 +16,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ```patch
 +++ algebra/mxalgebra.v
-+(* FIXME: to be understood. If you remove card, then there is no seepdup *)
++(* FIXME: to be understood. If you remove card, then there is no speedup *)
 +Lemma card_GL_predK n p : #|'GL_n.-1.+1(p)| = #|'GL_n(p)|. Proof. by []. Qed.
 Enrico Tassi      2021-04-19 19:08 work around inefficiency in mxalgebra
 ~~> keep the FIXME for now?
