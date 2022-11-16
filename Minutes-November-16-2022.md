@@ -68,3 +68,26 @@ https://github.com/math-comp/math-comp/blob/hierarchy-builder/mathcomp/algebra/m
   in HB is causing the slowdown, there is an inference at play with
   finite fields, (looking at `GLgroup`), time lost in the unification
   of the arguments, debugging using `Set Debug "unification"`
+- in the end the slowdown comes from a non trivial unification which becomes worse with flat packed classes
+```
+Pack T {| mixin1 n p1; ... ; mixinn n pn |}
+=
+Pack T {| mixin1 n.-1.+1 p1'; .... |}
+```
+where `pi` is such that `(mixini n pi)` reduces to `(.. n.-1.+1 ..)` and `pi'`
+is such that `(mixini n.-1.+1 pi')` reduces to `(.. n.-1.+1 ..)`.
+
+Since there are n mixins, instead of 1 mixin an 1 class, the new code has to
+perform the hard problem multiple times. In the actual problem there is also
+an unknown, to be filled in, but passing it explicitly does not completely remove
+the per problem.
+
+The hack is to perform the unif problem on a smaller term, once, making the
+`.-1.+1` bubble up, and rewrite everywhere, so that Coq has an easier time
+figuring out that the unitRing whatever of the maxtrix exists since the
+dimension is not 0.
+
+It is unclear if HB could be instrumented to bubble up these syntactic
+size constraints so that the hard work is shared once per class,
+instead of once per mixin.
+
