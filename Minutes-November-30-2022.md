@@ -1,6 +1,6 @@
-* port to HB [#733](https://github.com/math-comp/math-comp/pull/733)
-
 Participants: Enrico, Laurent, Pierre, Reynald, Yves
+
+* port to HB [#733](https://github.com/math-comp/math-comp/pull/733) (cont'd)
 
 ```patch
 +++ ssreflect/order.v
