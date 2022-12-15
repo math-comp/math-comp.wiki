@@ -32,6 +32,8 @@ Enrico: what happens if we declare twice the same identity coercion?
 
 Not sure...
 
+Pierre: actually, removing the Identity Coercion things are fine with HB 1.4.0.
+
 ```patch
 +  (* FIXME: we would have expected GRing.DecidableField.axiom *)
 +  Lemma decidable : GRing.decidable_field_axiom sat.
