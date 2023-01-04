@@ -53,3 +53,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
   * [#590](https://github.com/math-comp/math-comp/issues/590) remove big_uncond  
     remove 1.13 deprecations (22 of them)
+
+  * PRs we might consider adding to 1.16:
+[#709](https://github.com/math-comp/math-comp/pull/709)	[#934](https://github.com/math-comp/math-comp/pull/934)
+[#947](https://github.com/math-comp/math-comp/pull/947)	[#952](https://github.com/math-comp/math-comp/pull/952)
