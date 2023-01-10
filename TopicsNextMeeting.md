@@ -27,7 +27,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   * [#311](https://github.com/math-comp/math-comp/issues/311) [meta-issue] Clanup using features of Arguments  
     postpone? (same as above)
 
-  * [#316](https://github.com/math-comp/math-comp/pull/316) [build] Support for building with Dune.
+  * [#316](https://github.com/math-comp/math-comp/pull/316) [build] Support for building with Dune.  
     postpone? (Dune only got full support of coq-native in recent dune 3.6,  
     maybe wait a bit until it's reasonnable to require that version?)
 
