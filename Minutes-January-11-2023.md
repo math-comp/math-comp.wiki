@@ -1,3 +1,5 @@
+Participants: Cyril, Julien, Laurent, Pierre, Reynald, Yves
+
 * Now that Coq 8.17+rc1 is out, we should release 1.16 https://github.com/math-comp/math-comp/milestone/12
 
 - [#440](https://github.com/math-comp/math-comp/issues/440) Checking that all new lemmas, Exports modules, and Canonical Structures are exported in ssralg.v  
