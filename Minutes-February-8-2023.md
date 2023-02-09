@@ -42,8 +42,8 @@ ET: to be started
 - Per file timing (in s) with Coq 8.16 on my old laptop
   (total without semirings: 30min, with semirings: 36min (+20%))
 
-| diff  | HB+semiring | HB      | file
-|-------|-------------|---------|------------------
+| diff  | HB          | HB+semiring | file
+|-------|-------------|-------------|------------------
 | 52.95 | 80.07 | 133.02        | algebra/finalg.v
 | 28.66 | 29.30 | 57.95 | field/closed_field.v
 | 25.55 | 48.09 | 73.64 | field/finfield.v
