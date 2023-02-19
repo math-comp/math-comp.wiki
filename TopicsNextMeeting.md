@@ -10,7 +10,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   * hb+semiring: 1.73 GB
 
 * generalized additive and ring morphisms as well as matrices (and not just polynomials) in [semiring branch](https://github.com/proux01/math-comp/tree/hierarchy-builder-semiring):  
-  * slowdown goes from 25% to 35%
+  * slowdown goes from 20% to 35%
   * slowdown seems to mostly come from HB.instance lines
   * compilation times (in s)
 
