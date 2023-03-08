@@ -11,4 +11,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * ~oothm and semiring, help fixing it needed (blocks coq-elpi release for 8.17 hence AT for 8.17)~ (fixed overnight)
 * Nix CI seems off on the HB branch
 * Multinomials (at least remind and advertise there will be a meeting)
-* Sprint on MC 2.0
+* Sprint on MC 2.0 (documentation)
