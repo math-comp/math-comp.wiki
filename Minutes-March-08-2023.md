@@ -58,7 +58,7 @@ Participants: Reynald, Cyril, Enrico, Thomas, Yves, Julien, Kazuhiko, Pierre
 ```
 - TODO(cyril): to investigate
 
-* Multinomials (at least remind and advertise there will be a meeting)
+## Multinomials (at least remind and advertise there will be a meeting)
 
 - poll: https://framadate.org/gNRLbYxxDxYQrYwq
 - topic: several orderings on multinomials, this calls for a refactoring
