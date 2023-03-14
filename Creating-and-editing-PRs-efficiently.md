@@ -1,4 +1,4 @@
-# Creating and editing PRs
+# Creating and editing PRs efficiently
 
 I strongly advise you [install nix and mathcomp cachix](https://github.com/math-comp/math-comp/wiki/Using-nix#nix-installation-pre-requisite-for-the-rest) to facilitate and speedup setup.
 
