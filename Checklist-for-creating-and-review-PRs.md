@@ -1,4 +1,4 @@
-# Handling PRs
+# Creating and Reviewing Pull Requests
 
 ## Using git to create, submit, fetch, and edit pull requests
 
