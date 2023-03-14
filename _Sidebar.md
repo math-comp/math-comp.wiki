@@ -4,4 +4,4 @@
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
-- Howto [[release|Howto-Release]] or [[add an overlay|How-to-add-overlays-for-PRs]] or [[https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
+- Howto [[release|Howto-Release]] or [[add an overlay|How-to-add-overlays-for-PRs]] or [[create/review a PR|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
