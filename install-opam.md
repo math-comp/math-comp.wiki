@@ -1,1 +1,1 @@
-_[EDIT by Reynald] Contents moved and expanded on [MathComp homepage](https://math-comp.github.io/installation.html) on 2019-07-02_
+_[EDIT by Reynald] Contents moved and expanded on [the MathComp website](https://math-comp.github.io/installation.html) on 2019-07-02_
