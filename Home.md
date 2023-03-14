@@ -23,7 +23,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Contributing
 - writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
-- Reviewing and following Pull Requests (PR), please read [[Checklist-for-following,-reviewing-and-playing-with-a-PR]]
+- Reviewing and following Pull Requests (PR), please read [[https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
 - When a Pull Request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change The page [[How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via ci).
 - For release managers, [[Howto-Release]].
 
