@@ -1,7 +1,7 @@
 - [[Topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]]
 - [[Join the MathComp meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 - [[Minutes of past meetings|https://github.com/math-comp/math-comp/wiki#previous-meetings-minutes]]
-- [[Good practices|good practices]]
+- [[Good practices|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
 - Howto [[release|Howto-Release]] or [[add an overlay|How-to-add-overlays-for-PRs]] or [[create/review a PR|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
