@@ -1,6 +1,6 @@
-# The Math Comp github organization
+# The MathComp github organization
 
-The aim of the organisation is to foster projects that are related to or built on the Mathematical Components libraries. 
+The aim of the organization is to foster projects that are related to or built on the Mathematical Components (MathComp) libraries. 
 
 The present wiki is devoted to the tips and tricks that help installing and using the libraries: teaching material, comments from users, extended documentation... Feel free to contribute! If you experience problems with writing, please contact 
 <a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr,cyril.cohen@inria.fr">the admins</a>.
@@ -15,26 +15,25 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Tips
 
-- [[Good practices|good practices]]
+- Naming conventions and good practices: see the [[contribution guide|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] 
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
 - [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
-- Naming conventions: see the [[contribution guide|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] 
 
 # Contributing
-- writing code, please read [[https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
-- Reviewing and following Pull Requests (PR), please read [[https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
-- When a Pull Request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change The page [[How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via ci).
-- For release managers, [[Howto-Release]].
+- [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
+- [[Guide to create and reviewing pull requests|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
+  + When a pull request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change. [[This page|How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via CI).
+- For release managers: [[howto release guide|Howto-Release]].
 
 # Using the Libraries
 
 - Overview of the main library (graphs are a bit outdated):
   + [[Mathematical Components library|http://ssr.msr-inria.inria.fr/doc/mathcomp-1.5/]]
   + [[SSReflect library|http://ssr.msr-inria.inria.fr/doc/ssreflect-1.5/]]
-- See [[math-comp's github|https://github.com/math-comp]] for up-to-date information and more libraries
-  + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative
-- See the many [[papers|https://math-comp.github.io/papers.html]] for applications of the libraries
+- See [[MathComp's organization on github|https://github.com/math-comp]] for up-to-date information and more libraries.
+  + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
+- See the many [[papers|https://math-comp.github.io/papers.html]] for applications of the libraries.
 
 # Meetings
 
