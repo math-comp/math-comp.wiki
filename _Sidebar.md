@@ -1,6 +1,6 @@
 - [[Topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]]
-- [[Joining a mathcomp meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
-- [[Previous meeting list and minutes|https://github.com/math-comp/math-comp/wiki#previous-meetings-minutes]]
+- [[Join the MathComp meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
+- [[Minutes of past meetings|https://github.com/math-comp/math-comp/wiki#previous-meetings-minutes]]
 - [[Good practices|good practices]]
 - [[Gotchas|gotchas]]
 - [[Using Search command|Search]]
