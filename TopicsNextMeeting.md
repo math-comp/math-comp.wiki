@@ -6,3 +6,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 * adding example(s): https://github.com/math-comp/math-comp/issues/892#issuecomment-1471642279
 * progress report on https://github.com/math-comp/math-comp/pull/934 (renaming long suffixes)
+* discussion about the scope discipline and order displays, particularly with extended reals (c.f., the discussion in [math-comp/980](https://github.com/math-comp/math-comp/pull/980)) (time permiting, this is maybe more an Analysis point as extended reals are still there)
