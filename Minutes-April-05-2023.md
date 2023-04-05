@@ -42,9 +42,9 @@ Participants: Julien, Pierre, Reynald, Thomas, Yves
       the elaborator will generate `nat_eqType` for you, no need to wrap `nat` into `[the eqType of ...]`
     * (the elaborator uses the solution to the unification problem triggered by the fancy notation with Phantom arguments,
       in some sense it triggers the same unification). These are the "reverse coercions" thing.
-  + `[eqType of _]` makes a copy of an instance
-  + `copy` is for mixins, it copies the complete structrure
-  + `clone` copies only the class
-  + `.on` similar to `clone`, for structures that already exist
+  + `clone` reconstructs a canonical instance using a constructor e.g. `Equality.clone nat` is `Equality.Pack nat nat_eqClass`, `Equality.clone T` will eta-expand and hence clone should be used with caution.
+  + `[eqType of _]` are string notations for clone (historically it was not always eta-expanding, bug only in some very specific cases)
+  + `copy` copies the class but might change the key, e.g. `Equality.copy T nat` is an `Equality` class on `T` which is definitely equal to that of `nat`.
+  + `S.on T` is an abbreviation of `S.copy T T`, i.e. it tries to infer a class instance of `S` on `T` (either because it already exists on `T` or because it can be obtained by unfolding`) a typical usecase is for aliases. Example, if I create an alias `nat' := nat` and want to copy everything up to `Choice` I can do `HB.instance Definition _ := Choice.on nat'` and then I can create diverging instances from nat.
   + NB: don't document if it is not supposed to last (e.g., `.on`)
 - TODO: pierre and reynald to meet next week to make progress
