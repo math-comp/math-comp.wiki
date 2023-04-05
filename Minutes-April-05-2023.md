@@ -38,6 +38,10 @@ Participants: Julien, Pierre, Reynald, Thomas, Yves
     and there may be many of them in `ssralg` and `order`
 - we may need to add the topic of documenting HB to the program of the sprint
   + `[the A of B]` is to recover an instance
+    * Remark(enrico): may become less and less used, since Coq 8.16 if you write `nat` where an `eqType` is expected,
+      the elaborator will generate `nat_eqType` for you, no need to wrap `nat` into `[the eqType of ...]`
+    * (the elaborator uses the solution to the unification problem triggered by the fancy notation with Phantom arguments,
+      in some sense it triggers the same unification). These are the "reverse coercions" thing.
   + `[eqType of _]` makes a copy of an instance
   + `copy` is for mixins, it copies the complete structrure
   + `clone` copies only the class
