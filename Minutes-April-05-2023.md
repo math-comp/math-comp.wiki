@@ -5,8 +5,8 @@ Participants: Julien, Pierre, Reynald, Thomas, Yves
 - the `e` in `ltreXn2l` means "exterior"
 - TODO: put underscores in front of `i` and `e`
 - rule: don't put `_` when the suffix starts with a cap
-- the documentation mentions `sp`/`sn` but they do not seem to be used
-  + TODO: update the documentation
+- the documentation mentions `sp`/`sn` but they are not used that much (exception: `ltr_spaddl`, etc.)
+  + TODO: update the documentation?
 - TODO: modify the contributing guidelines
 - `maxrnMr` -> `maxr_nMr`
 - what about `div` -> `MV`?
