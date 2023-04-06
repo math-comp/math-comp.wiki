@@ -18,7 +18,7 @@ Participants: Julien, Pierre, Reynald, Thomas, Yves
 - `ler_pdivl_mulr` -> `ler_pdivl_Mr` or `ler_pdivlMr`?
    + the 2nd `_` would mean "equal"
    + however, we do not want to change `ler_subl_addl` -> `lerBlDl`
-   + rule: put `_` in from of small prefixes but not suffixes
+   + rule: put `_` in front of small prefixes but not suffixes
 ## merge https://github.com/math-comp/math-comp/pull/790 ?
 - NB: `name` -> `binder`
 - TODO(rei): merge
