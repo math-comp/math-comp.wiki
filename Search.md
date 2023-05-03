@@ -1,6 +1,6 @@
 ## Search tips, tricks, and gotchas
 
-- [SSReflect searching tool](https://coq.github.io/doc/master/refman/proof-engine/ssreflect-proof-language.html#ssr-searching-tool) in Coq's reference manual.
+- [Search command](https://coq.github.io/doc/master/refman/proof-engine/vernacular-commands.html#coq:cmd.Search) in Coq's reference manual.
 
 - Typical search pattern: `Search "prefix" "suffix"* (symbol|pattern)* in library.`
 See [here](https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md#naming-conventions-non-exhaustive)
