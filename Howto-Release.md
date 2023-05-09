@@ -229,5 +229,4 @@ Then:
 - Click on the link printed to open the pull request
   + add a comment `FYI @vbgl @Zimmi48 @CohenCyril`
   + if you have the rights add a comment saying `@GrahamcOfBorg build coqPackages_8_14`
-
-
+- test the PR on coq-nix-toolbox following instructions on https://github.com/coq-community/coq-nix-toolbox
