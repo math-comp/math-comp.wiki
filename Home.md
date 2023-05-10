@@ -29,6 +29,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # Using the Libraries
 
+- :new: [[Porting Coq scripts to MathComp 2|https://github.com/math-comp/math-comp/blob/master/etc/porting_to_mathcomp2/porting.pdf]] 
 - Overview of the main library (graphs are a bit outdated):
   + [[Mathematical Components library|http://ssr.msr-inria.inria.fr/doc/mathcomp-1.5/]]
   + [[SSReflect library|http://ssr.msr-inria.inria.fr/doc/ssreflect-1.5/]]
