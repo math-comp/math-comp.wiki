@@ -33,7 +33,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - Overview of the main library:
   + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_0_0/libgraph.html]]
   + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_0_0/index.html]]
-  + [[SSReflect manual|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
+  + [[SSReflect manual in HTML|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
     * [[SSReflect manual Version 17 in pdf|https://inria.hal.science/inria-00258384v17/file/main.pdf]]
 - See [[MathComp's organization on github|https://github.com/math-comp]] for up-to-date information and more libraries.
   + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
