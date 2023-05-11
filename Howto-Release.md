@@ -185,7 +185,7 @@ To prepare the configuration and automatically build the images:
 - Merge the PR in master, which will generate a new pipeline with an additional (deploy) step to <https://hub.docker.com/r/mathcomp/mathcomp>
   + Access to docker.com might be slow in general
 - *Note: there may be some time − up to 30' − between the push to GitHub and the update of the GitLab mirror itself*.
-  + To speedup the update, you might want to browse <https://gitlab.com/math-comp/docker-mathcomp/-/branches> and click on `Update Now`:  
+  + To speedup the update, you might want to browse <https://gitlab.inria.fr/math-comp/docker-mathcomp/-/branches> and click on `Update Now`:  
     ![pull-mirroring](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-mathcomp_pull_mirroring.png)
   + NB: Rendering in your web browser might slightly differ
 - When the pipeline associated with the PR terminates:
