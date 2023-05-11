@@ -176,7 +176,7 @@ To prepare the configuration and automatically build the images:
   + (As by convention with Docker tags, the `latest` keyword always denotes a stable release.)
 - Commit your changes by doing `git commit -a -m 'New release'`
 - Run `git push -u origin mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request).
-- Wait for the https://gitlab.com/math-comp/docker-mathcomp/-/pipelines to terminate.
+- Wait for the https://gitlab.inria.fr/math-comp/docker-mathcomp/-/pipelines to terminate.
   + Several linting/consistency-tests are performed by GitLab CI.
 - Review the computed list of tags from the `images.yml` spec by browsing the pipeline job `debrief` and opening the `README` artifact URL.
 - FTR, another standard way to retrieve the generated artifacts amounts to browse list of all pipelines, and click on the right-hand-side icon (see screenshot below)
