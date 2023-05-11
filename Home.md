@@ -24,7 +24,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 - [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
 - [[Guide to create and reviewing pull requests|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
   + When a pull request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change. [[This page|How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via CI).
-- [[How to document|How-to-document]]
+- [[Guide to document MathComp scripts|How-to-document]]
 - For release managers: [[howto release guide|Howto-Release]].
 
 # Using the Libraries
