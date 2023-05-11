@@ -4,7 +4,7 @@
 - [[Good practices|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
 - [[Gotchas|gotchas]]
 - [[Using the Search command|Search]]
+- Howto [[document|How-to-document]]
 - Howto [[create/review a PR|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
 - Howto [[add an overlay|How-to-add-overlays-for-PRs]]
 - Howto [[release|Howto-Release]]
-- Howto [[document|How-to-document]]
