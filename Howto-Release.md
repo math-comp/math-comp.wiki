@@ -180,7 +180,7 @@ To prepare the configuration and automatically build the images:
   + Several linting/consistency-tests are performed by GitLab CI.
 - Review the computed list of tags from the `images.yml` spec by browsing the pipeline job `debrief` and opening the `README` artifact URL.
 - FTR, another standard way to retrieve the generated artifacts amounts to browse list of all pipelines, and click on the right-hand-side icon (see screenshot below)
-  [![docker-keeper artifacts](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-keeper_artifacts.png)](https://gitlab.com/math-comp/docker-mathcomp/-/pipelines)
+  [![docker-keeper artifacts](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-keeper_artifacts.png)](https://gitlab.inria.fr/math-comp/docker-mathcomp/-/pipelines)
   + NB: Rendering in your web browser might slightly differ
 - Merge the PR in master, which will generate a new pipeline with an additional (deploy) step to <https://hub.docker.com/r/mathcomp/mathcomp>
   + Access to docker.com might be slow in general
