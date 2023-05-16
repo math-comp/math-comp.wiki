@@ -8,24 +8,27 @@
 
 (pre-requisite for the rest)
 
-  - To install it on a single-user unix system where you have admin
-    rights, just type:
-
+  - To install it on a single-user unix system where you have admin rights, just type:
     ```sh
     curl -L https://nixos.org/nix/install | sh
     ```
+    or
+    ```sh
+    sh <(curl -L https://nixos.org/nix/install) --no-daemon
+    ```
+    The `--no-daemon` option is for a single-user installation. (See the [nix install manual](https://nixos.org/download.html#nix-install-linux) for alternatives.)
 
-    You should run this under your usual user account, not as
-    root. The script will invoke `sudo` as needed. See [Troubleshooting](#error-when-installing-nix) in case of error.
+    You should run this under your usual user account, not as root. The script will invoke `sudo` as needed. See [Troubleshooting](#error-when-installing-nix) in case of error.
 
-    For other configurations (in particular if multiple users share
-    the machine) or for nix uninstallation, go to the
+    For other configurations (in particular if multiple users share the machine) or for nix uninstallation, go to the
     [appropriate section of the nix manual](https://nixos.org/nix/manual/#ch-installing-binary).
 
   - At the end of the installation, a message explains that several environment variables have to be set before you get a working environment.
     The simplest way to do so is to **log out from your X session and log in again**.
     See [Troubleshooting](#source-without-logging-out) if you prefer
     not to terminate your session.
+
+  - This step (Nix installation) only need to be done once on a same machine.
 
   - **To get most coq and mathcomp some packages faster**,
     Setup nix once and for all:
