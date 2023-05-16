@@ -4,7 +4,9 @@
 - [Troubleshooting](#troubleshooting)
 - [More on this nix-shell](#more-on-this-nix-shell)
 
-# Nix installation (pre-requisite for the rest)
+# Nix installation
+
+(pre-requisite for the rest)
 
   - To install it on a single-user unix system where you have admin
     rights, just type:
@@ -25,7 +27,8 @@
     See [Troubleshooting](#source-without-logging-out) if you prefer
     not to terminate your session.
 
-  - **To get most coq and mathcomp some packages faster**, do
+  - **To get most coq and mathcomp some packages faster**,
+    Setup nix once and for all:
     ```sh
     nix-env -iA nixpkgs.cachix
     cachix use coq
@@ -56,14 +59,8 @@ Here is an example:
 
 ### Nix Example: Instantaneously work on a branch---Example of use of the nix toolchain in mathcomp
 
-#### Setup cachix once and for all  (if not already done)
-```bash
-nix-env -iA nixpkgs.cachix
-cachix use coq
-cachix use coq-community
-cachix use math-comp
-```
-#### Work!
+1. Install nix and setup cachix has explained [above](#Nix-installation)
+2. Work!
 ```bash
 TMP=$(mktemp -d) # or wherever you like
 git clone -o upstream -b master https://github.com/math-comp/math-comp $TMP && cd $TMP
