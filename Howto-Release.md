@@ -163,7 +163,7 @@ as well as in the Zulip Coq and mathcomp channels and Coq's discourse (a mail to
 ### Work on this section should be done only after the pull-request for opam packages has been duly merged.  The construction of docker images (see below) cannot happen before.
 
 To prepare the configuration and automatically build the images:
-- Clone <https://github.com/math-comp/docker-mathcomp.git> (`git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`) or update your existing copy of this repository (`git pull`).
+- Clone <https://github.com/math-comp/docker-mathcomp.git> (`git clone git@github.com:math-comp/docker-mathcomp.git && cd docker-mathcomp`) or update your existing copy of this repository (`git checkout master && git pull`).
 - Create a branch, e.g., `git checkout -b mathcomp-1.8.0` .
 - Modify the [`images.yml`](https://github.com/math-comp/docker-mathcomp/blob/master/images.yml) specification file by adding one item (or two items, if the new release supports `coq-dev`) at the beginning of the `images` YAML list.
 - Ensure the item(s) you add also contain the following snippet (to enable automatic cross-repo image rebuild using a GitLab CI trigger from Docker-Coq and [docker-keeper](https://gitlab.com/erikmd/docker-keeper/-/wikis/home)):
