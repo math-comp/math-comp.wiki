@@ -9,7 +9,7 @@ Current model:
 ## Prerequisites
 - The person in charge of the release should have accounts on all services involved in the automatic verification of versions and pull requests:
   + `github.com` : `math-comp/math-comp` and `math-comp/docker-mathcomp`,
-  + `gitlab.com` : `math-comp/math-comp`, and
+  + `gitlab.inria.fr` : (`math-comp/math-comp` ([not-yet-created](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/On-going.20migration.20of.20Docker.20mathcomp.20images.20infrastructure/near/352944701)) and) `math-comp/docker-mathcomp`,
   + `docker.com` : `mathcomp`.
 - In addition, this person should be registered as a member of the `math-comp` core team on all these sites.
 
@@ -182,12 +182,8 @@ To prepare the configuration and automatically build the images:
 - FTR, another standard way to retrieve the generated artifacts amounts to browse list of all pipelines, and click on the right-hand-side icon (see screenshot below)
   [![docker-keeper artifacts](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-keeper_artifacts.png)](https://gitlab.inria.fr/math-comp/docker-mathcomp/-/pipelines)
   + NB: Rendering in your web browser might slightly differ
-- Merge the PR in master, which will generate a new pipeline with an additional (deploy) step to <https://hub.docker.com/r/mathcomp/mathcomp>
-  + Access to docker.com might be slow in general
-- *Note: there may be some time − up to 30' − between the push to GitHub and the update of the GitLab mirror itself*.
-  + To speedup the update, you might want to browse <https://gitlab.inria.fr/math-comp/docker-mathcomp/-/branches> and click on `Update Now`:  
-    ![pull-mirroring](https://github.com/math-comp/docker-mathcomp/wiki/2020-06-30_Screenshot_docker-mathcomp_pull_mirroring.png)
-  + NB: Rendering in your web browser might slightly differ
+- As soon as the new release package is available in opam-coq-archive, Merge the docker-mathcomp PR in master, which will generate a new pipeline with an additional (deploy) step to <https://hub.docker.com/r/mathcomp/mathcomp>
+  + (Access to docker.com might be slow in general)
 - When the pipeline associated with the PR terminates:
   + click on the "**notify / debrief**" job (the last one of the pipeline)
     * to reach for the textual output of the run of the virtual machine
