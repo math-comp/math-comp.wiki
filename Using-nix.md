@@ -56,7 +56,18 @@ See [more on this nix-shell](#more-on-this-nix-shell).
 ```bash
 nix-shell
 ```
+
+- This will download and build the required packages, wait until you get a shell.
+- You need to type this command every time you open a new terminal.
+- You can call nixEnv after you start the nix shell to see your work environemnet (or call nix-shell with option --arg print-env true).
+
 If a appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
+
+You are now in the correct work environment. You can do
+> make
+and do whatever you are accustomed to do with Coq.
+
+See [Troubleshooting](https://github.com/math-comp/analysis/blob/master/NIX.md#error-when-executing-make) in case of error.
 
 Here is an example:
 
@@ -71,6 +82,14 @@ nix-shell --run cachedMake # Wait about one minute
 nix-shell --run "emacs mathcomp/field/galois.v" # add "--arg withEmacs true" if you do not have emacs & PG installed
 ```
 That's it!
+
+# File edition with `emacs` or `coqide`
+
+- If you were already using emacs with proof general, make sure you empty your `coq-prog-name` variables and any other proof general options that used to be tied to a previous local installation of Coq.
+- Proof general will rely on the file `_CoqProject`, so you want to make sure that your `.emacs` configuration has not overwritten the `coq-project-filename` either.
+- If you do not have emacs installed, but want to use it, you can go back call `nix-shell` with the following option
+> nix-shell --arg withEmacs true
+in order to get a temporary installation of emacs and proof-general. Make sure you add `(require 'proof-site)` to your `$HOME/.emacs`.
 
 # Make your own package
 
