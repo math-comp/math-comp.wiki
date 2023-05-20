@@ -31,7 +31,7 @@ Use mczify.
       - e.g., `nat_canonicalSemiRing` should be turned into `SemiRing.pack nat natSemiRingType` and only `nat` should be printed
       - Enrico suggests to do this printing using notations (though displays in `order.v` might cause difficulties)
         because API are already available to implement it
-      - Cyril suggests instead an improvement of HB, would also solve the pbm with predicates and morphisms
+      - Cyril suggests instead to implement the feature in Coq, which would also solve the pbm with predicates and morphisms
 - see also [this Zulip conversation](https://coq.zulipchat.com/#narrow/stream/237656-Coq-devs-.26-plugin-devs/topic/Only.20printing.20abbreviations)
 
 ## suborders in `order.v`
