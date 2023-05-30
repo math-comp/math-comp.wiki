@@ -4,12 +4,17 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
-* close the following issue https://github.com/math-comp/math-comp/issues/263 by just saying that it is algebra-tactics or mczify? (5 minutes)
+* what about the MathComp book regarding MC2?
 
-* can anyone release a multinomial 1.6.0 ? https://github.com/math-comp/multinomials/issues/77 (5 minutes)
-
-* finmap port to HB2: https://github.com/math-comp/finmap/pull/84 (10 minutes)
-
-* Adding a new "of_type" coercion class to Coq? Would enable to make `%:R` (`: nat -> R` with `R : ringType`), `ratr` (`: rat -> R` with `R : ringType`) or `%:E` (`: R -> \bar R` in analysis) actual coercions (20 minutes)
-
-* suborders in `order.v`: `[Order of sT by <:]` uses `min` and `max` as `meet` and `join` for the intermediate lattice structure (the hierarchy is basically POrderType < Lattice < Order), that's fine as long as we only have `[POrder of sT by <:]` and `[Order of sT by <:]` but when adding things like `[Lattice of sT by <:]` one cannot define `meet` and `join` as `min` and `max` making the result incompatible with `[Order of sT by <:]` (20 minutes)
+* performance issue, I (Pierre) did some profiling:
+  * most of HB time (probably more than 1/4 of total compil time) is spent in Elpi Accumulate to reload the DB containing the hierarchy at each command
+  * remaining HB time (i.e., time spent actually computing) is decomposed as follow in a 42:26 compilation (mm:ss, using make -j1):
+    * all HB: 11:08
+    * all HB.structure: 06:43
+    * all HB.instance: 02:44
+    * all HB.factory: 00:33
+    * all HB.builders: 00:24
+    * all HB.mixin: 00:21
+    * all HB.pack: 00:19
+    * all HB.end: 00:02
+    * all HB.(re)export: 00:02
