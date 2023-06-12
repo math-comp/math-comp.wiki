@@ -6,3 +6,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 * sum up on performance issues
 * sump up on merging overlays for MathCOmp 2 (c.f. [#733](https://github.com/math-comp/math-comp/pull/733) )
+* MC2 in Coq CI: [coq/coq#17722](https://github.com/coq/coq/pull/17722) out of memory
