@@ -191,7 +191,8 @@ To prepare the configuration and automatically build the images:
     * (E.g., `latest-coq-8.7` if compatibility with Coq 8.7 has been dropped by the new release.)
     * Concretely, this means: select the tags to be removed and choose the "remove" action using the webpage interface of docker.com.
   + upload the generated README.md to <https://hub.docker.com/repository/docker/mathcomp/mathcomp/general>
-    * By manual edition using the webpage interface of docker.com.
+    * by clicking on `Edit` at the bottom of the docker.com webpage.
+    * ⚠️ **NB:** this documentation step is important, otherwise end users may believe that the mathcomp release is not available on Docker Hub.
 - Announce the immediate availability of Docker images for the new release (useful for the CI of mathcomp-based projects)
   ```
   We are pleased to announce the availability of Docker images for MathComp ${version}.
