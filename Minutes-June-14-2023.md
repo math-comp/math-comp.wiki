@@ -2,7 +2,7 @@ Participants: Reynald, Cyril, Laurent, Pierre, Enrico, Yves
 
 ## docker images
 
-- Erik has rebuilt the docker images for mathcomp master (8.16, 8.17, coq-master)
+- Erik has rebuilt the docker images for mathcomp master (8.16, 8.17), coq-master to come once the coq-master branch of HB is updated
   + using coq-bot
 
 ## sum up on performance issues
