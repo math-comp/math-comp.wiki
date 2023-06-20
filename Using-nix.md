@@ -96,26 +96,6 @@ Once inside a shell, to see your work environment (available packages):
 > nix-shell --arg withEmacs true
 in order to get a temporary installation of emacs and proof-general. Make sure you add `(require 'proof-site)` to your `$HOME/.emacs`.
 
-# Make your own package
-
-## Locally
-
-1. Download the latest `default.nix`
-```bash
-$ nix-shell https://coq.inria.fr/nix/math-comp --run generateNixDefault
-```
-
-2. Initialize a `.nix/config.nix`
-```bash
-$ nix-shell https://coq.inria.fr/nix/math-comp --run "initNixConfig YOURPACKAGENAME"
-```
-
-3. Edit `.nix/config.nix` following the recommendations inside
-  
-## Sharing a package on nixpkgs
-
-The design pattern changed, wait for this section to be updated or ask on zulip.
-
 # Troubleshooting
 
 ## Error when installing nix
@@ -153,6 +133,25 @@ shell by sourcing the appropriate file:
 ```
 . ${HOME}/.nix-profile/etc/profile.d/nix.sh
 ```
+# Make your own package
+
+## Locally
+
+1. Download the latest `default.nix`
+```bash
+$ nix-shell https://coq.inria.fr/nix/math-comp --run generateNixDefault
+```
+
+2. Initialize a `.nix/config.nix`
+```bash
+$ nix-shell https://coq.inria.fr/nix/math-comp --run "initNixConfig YOURPACKAGENAME"
+```
+
+3. Edit `.nix/config.nix` following the recommendations inside
+  
+## Sharing a package on nixpkgs
+
+The design pattern changed, wait for this section to be updated or ask on zulip.
 
 # More on this nix-shell
 
