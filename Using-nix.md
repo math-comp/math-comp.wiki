@@ -82,6 +82,12 @@ nix-shell --run "emacs mathcomp/field/galois.v" # add "--arg withEmacs true" if 
 ```
 That's it!
 
+## In shell commands
+
+Once inside a shell, to see your work environment (available packages):
+- command `nixEnv` or `ppNixEnv`
+- or call `nix-shell` with the option `--arg print-env true`
+
 # File edition with `emacs` or `coqide`
 
 - If you were already using emacs with proof general, make sure you empty your `coq-prog-name` variables and any other proof general options that used to be tied to a previous local installation of Coq.
@@ -89,12 +95,6 @@ That's it!
 - If you do not have emacs installed, but want to use it, you can go back call `nix-shell` with the following option
 > nix-shell --arg withEmacs true
 in order to get a temporary installation of emacs and proof-general. Make sure you add `(require 'proof-site)` to your `$HOME/.emacs`.
-
-## In shell commands
-
-Once inside a shell, to see your work environment (available packages):
-- command `nixEnv` or `ppNixEnv`
-- or call `nix-shell` with the option `--arg print-env true`
 
 # Make your own package
 
