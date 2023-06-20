@@ -59,7 +59,6 @@ nix-shell
 
 - This will download and build the required packages, wait until you get a shell.
 - You need to type this command every time you open a new terminal.
-- You can call nixEnv after you start the nix shell to see your work environemnet (or call nix-shell with option --arg print-env true).
 
 If a appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
 
@@ -90,6 +89,12 @@ That's it!
 - If you do not have emacs installed, but want to use it, you can go back call `nix-shell` with the following option
 > nix-shell --arg withEmacs true
 in order to get a temporary installation of emacs and proof-general. Make sure you add `(require 'proof-site)` to your `$HOME/.emacs`.
+
+## In shell commands
+
+Once inside a shell, to see your work environment (available packages):
+- command `nixEnv` or `ppNixEnv`
+- or call `nix-shell` with the option `--arg print-env true`
 
 # Make your own package
 
@@ -163,11 +168,6 @@ This `nix-shell https://coq.inria.fr/nix/math-comp` command could **optionally**
 - For `mathcomp`, instead of `"x.y.z"`, you may use any branch name (e.g. `"master"`) or a local path (e.g. `./.` or `~/git/math-comp/your-local-branch` or a pull request `"#207"`)
 - You can also add to `override` the version, revision or path of other coq packages you would like to use. e.g. `coqeal = "master";` or `mathcomp-finmap = ~/git/finmap/your-local-branch;` etc
 - You can also call `nix-build` instead of `nix-shell` to build a package instead of getting a context for it.
-
-## In shell commands
-
-Once inside a shell,
-- you can access the available packages with the command `ppNixEnv`
 
 ## Examples
 
