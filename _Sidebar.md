@@ -2,7 +2,7 @@
 - [[Join the MathComp meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 - [[Minutes of past meetings|https://github.com/math-comp/math-comp/wiki#previous-meetings-minutes]]
 - [[Good practices|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
-- [[Gotchas|gotchas]]
+- [[FAQ|FAQ]]
 - [[Using the Search command|Search]]
 - Howto [[document|How-to-document]]
 - Howto [[create/review a PR|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
