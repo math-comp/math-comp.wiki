@@ -16,7 +16,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 # Tips
 
 - Naming conventions and good practices: see the [[contribution guide|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] 
-- [[Gotchas|gotchas]]
+- [[FAQ|FAQ]]
 - [[Using the Search command|Search]]
 - [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
 
