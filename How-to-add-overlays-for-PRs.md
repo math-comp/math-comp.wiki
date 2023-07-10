@@ -1,3 +1,5 @@
+**:warning: this page is outdated, it is about the Docker based CI which is mostly unused nowadays and replaced by the Nix based CI, to add an overlay in th Nix CI, it is often enough to add a line in `.nix/config.nix` like `mathcomp-real-closed.override.version = "<github_login>:<branch>";`**
+
 ## Add overlays for PRs in math-comp's GitLab CI setup
 
 In case a PR breaks a *"child project"* tested in math-comp's CI, it is possible to slightly edit the [`.gitlab-ci.yml`](https://github.com/math-comp/math-comp/tree/master/.gitlab-ci.yml) file within the PR to act as an *overlay* (borrowing the terminology used [in the coq repository](https://github.com/coq/coq/tree/master/dev/ci/user-overlays#readme)).
