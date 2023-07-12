@@ -72,6 +72,7 @@ End DemoCoercions.
 ```
 
 - NB: use `n :> R` rather than `n : R` (no cast left in the term)
+- TODO Pierre: try to isaolate `nat` semiring instances in a module so that `n + x` would be `n%:R + x` by default
 
 ##  performance of MC2, last benchmarks:
 
@@ -95,6 +96,6 @@ End DemoCoercions.
 
 Discussion:
 - it looks like in analysis the HB database is reloaded too often
-- memory consumption is now small enough to enter the CI
-- discussion about the PR970 of mathcomp-analysis
-  + the last fix about the choiceType might be the key to solve the others
+- memory consumption is now small enough to enter the CI (TODO Pierre: check that on https://github.com/coq/coq/pull/17722 )
+- discussion about the PR970 of mathcomp-analysis (https://github.com/math-comp/analysis/pull/970)
+  + the last fix about the choiceType might be the key to solve the others (TODO Pierre: investigate and minimize that bug)
