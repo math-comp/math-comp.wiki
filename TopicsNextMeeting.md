@@ -5,7 +5,44 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
 * replacing coqdoc with coq2html?
-* coercions/notations for `%:R`, `%:~R`, `%:E`... (short demo)
+* coercions/notations for `%:R`, `%:~R`, `%:E`... (short demo)  
+  branch: https://github.com/proux01/math-comp/tree/ring_coercions
+```Coq
+From mathcomp Require Import all_ssreflect ssralg.
+
+Import GRing.Theory.
+
+Local Open Scope ring_scope.
+
+Section DemoCoercions.
+
+Variable R : ringType.
+
+Variables (x : R) (n : nat).
+
+Lemma test : x + n + 1 = x + n.+1.
+Proof.
+rewrite -addn1.
+(* now we need some printing of coercions *)
+Enable Notation : ring_coercions.
+rewrite natrD.
+Disable Notation : ring_coercions.
+by rewrite addrA.
+Qed.
+
+(* still need improvement *)
+Fail Check x + (n + 1).
+(* The term "n + 1" has type "GRing.Nmodule.sort Datatypes_nat__canonical__GRing_Nmodule" while it is expected to have type *)
+(*  "GRing.Nmodule.sort R". *)
+
+(* Unfortunately, sometimes %:R remains required *)
+Fail Check n + x.
+(* The term "x" has type "GRing.Ring.sort R" while it is expected to have type "GRing.Nmodule.sort Datatypes_nat__canonical__GRing_Nmodule". *)
+Check n%:R + x.
+
+End DemoCoercions.
+```
+
 * performance of MC2, last benchmarks:
   * MathComp  
     coq: aaaf8994b0 (V8.19+alpha + improved printing of reverse coercion)  
