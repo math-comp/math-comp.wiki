@@ -5,6 +5,7 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
 Topics for 2023/09/06:
+* FYI: MathComp master (2) is back in Coq's CI: https://github.com/coq/coq/pull/17722
 * follow up on MC2 performance: [math-comp#1059](https://github.com/math-comp/math-comp/pull/1059) and [hierarchy-builder#380](https://github.com/math-comp/hierarchy-builder/pull/380)
 * ring coercions: [#1051](https://github.com/math-comp/math-comp/pull/1051)
   * as discussed last time need to remove algebraic instances on `nat`, `int` and `rat`
