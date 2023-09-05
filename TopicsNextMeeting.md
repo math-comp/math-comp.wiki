@@ -16,3 +16,18 @@ Topics for 2023/09/06:
 * deprecating the qualify mechanism? only used to display `\is`, `\is a` and `\is an` instead of `\in`, makes declaration of predicate instances more complicated and tricky (introduces a coercion from qualified to `{pred _}`)
 
 * Overdue milestones: https://github.com/math-comp/math-comp/milestones
+
+* pending PRs
+  * [#990](https://github.com/math-comp/math-comp/pull/990) Add subset lemmas  
+    status?
+  * [#1047](https://github.com/math-comp/math-comp/pull/1047) Adressing new warnings of Coq master  
+    status?
+  * [#1052](https://github.com/math-comp/math-comp/pull/1052) Parse negative number constants in ssralg  
+    ready, could be merged?  
+    but maybe parsing constants to `intmul` (`%:~R`) rather than `3%:R` and `- (3%:R)` in `ssrint` was a bad idea after all
+  * [#1059](https://github.com/math-comp/math-comp/pull/1059) Memory issue  
+    ready, could be merged?
+  * [#1062](https://github.com/math-comp/math-comp/pull/1062) Adding ltn_min  
+    discussion on lemmas already there but not intuitive to find (ex `ltn_min` useless because of `leq_min` or `ltn_leq_trans` useless because of `leq_trans`)
+  * [#1065](https://github.com/math-comp/math-comp/pull/1065) implicits of natr1/nat1r  
+    requires Analysis overlay
