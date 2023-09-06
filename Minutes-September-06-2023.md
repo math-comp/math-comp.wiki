@@ -70,12 +70,8 @@ Topics for 2023/09/06:
   - [#1047](https://github.com/math-comp/math-comp/pull/1047) Adressing new warnings of Coq master  
     + merged
 
-
   - [#1059](https://github.com/math-comp/math-comp/pull/1059) Memory issue  
     + merged
-
-  - [#1062](https://github.com/math-comp/math-comp/pull/1062) Adding ltn_min  
-    + discussion on lemmas already there but not intuitive to find (ex `ltn_min` useless because of `leq_min` or `ltn_leq_trans` useless because of `leq_trans`)
 
   - [#1065](https://github.com/math-comp/math-comp/pull/1065) implicits of natr1/nat1r  
     requires Analysis overlay
