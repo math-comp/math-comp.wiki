@@ -22,7 +22,7 @@ Topics for 2023/09/06:
   * [#990](https://github.com/math-comp/math-comp/pull/990) Add subset lemmas  
     status?
   * [#1047](https://github.com/math-comp/math-comp/pull/1047) Adressing new warnings of Coq master  
-    status?
+    ready, could be merged?
   * [#1052](https://github.com/math-comp/math-comp/pull/1052) Parse negative number constants in ssralg  
     ready, could be merged?  
     but maybe parsing constants to `intmul` (`%:~R`) rather than `3%:R` and `- (3%:R)` in `ssrint` was a bad idea after all
