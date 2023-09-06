@@ -52,15 +52,17 @@ Topics for 2023/09/06:
 * Overdue milestones: https://github.com/math-comp/math-comp/milestones
 
   - Yves: had problem to replace `[eqType of _]` with MathComp 2 because the message is mentioning a solution using `clone`
-  - Pierre: `??? : eqType` should suffice
-  - Cyril: it should be possible to do a PR to Coq to tell the user that a structure canonique is lacking
-  - Pierre: need a "canonical structure Debug" like for type classes
-  - Cyril: need a difference trace if we are designing a hierarchy or if we are lacking an instance
-  - Cyril: Shouldn't information be displayed with mouse hovering with a mode "show more" like in Lean?
-  - Enrico: at least, we would like to display more information than `HB.about`
-  - TODO: discuss the issue with Romain
-  - Enrico: automatization of the release of coq-elpi
-  - Cyril: we should check the documentation when PRing
+    - Pierre: `??? : eqType` should suffice
+    - Cyril: it should be possible to do a PR to Coq to tell the user that a structure canonique is lacking
+    - Pierre: need a "canonical structure Debug" like for type classes
+    - Cyril: need a difference trace if we are designing a hierarchy or if we are lacking an instance
+    - Cyril: Shouldn't information be displayed with mouse hovering with a mode "show more" like in Lean?
+    - Enrico: at least, we would like to display more information than `HB.about`
+    - TODO: discuss the issue with Romain
+    - Enrico: automatization of the release of coq-elpi
+    - Cyril: we should check the documentation when PRing
+  - discussion about regular releases (every 6 month ?): inconclusive
+  - not much release-manager volunteers, Reynald and Pierre to release a 2.1.0 at some point in October
 
 * pending PRs
   - [#990](https://github.com/math-comp/math-comp/pull/990) Add subset lemmas  
