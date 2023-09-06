@@ -17,7 +17,7 @@ Topics for 2023/09/06:
     + communicate the probleme to Coq developers
   - [hierarchy-builder#380](https://github.com/math-comp/hierarchy-builder/pull/380)
     + Enrico: would have merged but the CI is too broken
-    + Enrico: are we still supported 8.15?
+    + Enrico: are we still supporting 8.15?
     + Cyril: keep 8.16, 8.17. 8.18 so that we can enjoy reverse coercions
       * this will also improve performance (factor 2 observed with category theory)
       * Pierre: the infer parameter is then not needed anymore (?)
