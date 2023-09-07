@@ -6,6 +6,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 Topics for 2023/09/20:
 
+* followup of previous meeting: should we release on a periodic schedule?
+
 * Pending PRs:
   - [#1052](https://github.com/math-comp/math-comp/pull/1052) Parse negative number constants in ssralg  
     ready, could be merged?  
