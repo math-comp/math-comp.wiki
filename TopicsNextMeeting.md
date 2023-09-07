@@ -4,7 +4,7 @@ To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created 
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
-Topics for 2023/10/04:
+Topics for 2023/09/20:
 
 * Pending PRs:
   - [#1052](https://github.com/math-comp/math-comp/pull/1052) Parse negative number constants in ssralg  
