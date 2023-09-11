@@ -8,6 +8,8 @@ Topics for 2023/09/20:
 
 * followup of previous meeting: should we release on a periodic schedule?
 
+* do we want a 2.1 release (for coq 8.18 and the upcoming platform)?
+
 * Pending PRs:
   - [#1052](https://github.com/math-comp/math-comp/pull/1052) Parse negative number constants in ssralg  
     ready, could be merged?  
