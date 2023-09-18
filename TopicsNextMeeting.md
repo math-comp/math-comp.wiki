@@ -17,3 +17,7 @@ Topics for 2023/09/20:
 
   - [#1062](https://github.com/math-comp/math-comp/pull/1062) Adding ltn_min  
     + discussion on lemmas already there but not intuitive to find (ex `ltn_min` useless because of `leq_min` or `ltn_leq_trans` useless because of `leq_trans`)
+
+  - [#1070](https://github.com/math-comp/math-comp/pull/1070) Remove "x : p" notation
+
+  - [#1068](https://github.com/math-comp/math-comp/pull/1068) Remove infer HB attribute
