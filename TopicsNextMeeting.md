@@ -1,4 +1,4 @@
-To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created yet, please wait a few minutes)
+[[Instructions to join|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#meetings]]
 
