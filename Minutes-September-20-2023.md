@@ -15,7 +15,7 @@ Participants: Reynald, Cyril, Enrico, Pierre
       https://github.com/coq/coq/issues/18017
       (Related to HB.pack that use `have`? There are only about ten of them.
     * We still have a major inefficiency to deal with MathComp-Analysis
-    * TODO(rei): test MathComp-Analysis with hierarchy-builder
+    * TODO(rei): test MathComp-Analysis with recent hierarchy-builder (requires a release of HB)
 - Before merging MathComp-Analysis, we need to merge finmap:
   + https://github.com/math-comp/math-comp/issues/92
   + Shall we do that in an ad hoc way?
