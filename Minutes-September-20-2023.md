@@ -49,7 +49,7 @@ Participants: Reynald, Cyril, Enrico, Pierre
     + original notation was adding `%:R` to numbers, which was not compatible with negative numbers,
       this PR fixes that
     + in `ssrint.v`, it was adding `%:~R` (parsing was different depending on loading `ssrint.v`)
-    + The notation should not `%:~R` and favor `%:R`.
+    + The notation should not use `%:~R` and favor `%:R`.
 
   - [#1062](https://github.com/math-comp/math-comp/pull/1062) Adding ltn_min  
     + discussion on lemmas already there but not intuitive to find
@@ -67,4 +67,4 @@ Participants: Reynald, Cyril, Enrico, Pierre
   - [#1068](https://github.com/math-comp/math-comp/pull/1068) Remove infer HB attribute
     + CI is green
     + `infer` is not necessary now that we have reversible coercions
-      * Enrico: This was an MathComp hack using phantoms.
+      * Enrico: This was a MathComp hack using phantoms.
