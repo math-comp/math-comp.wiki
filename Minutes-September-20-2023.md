@@ -10,7 +10,7 @@ Participants: Reynald, Cyril, Enrico, Pierre
 - Pierre:
   + We should at least wait for mathcomp-analysis to be ported to MathComp 2.
   + last benches https://github.com/math-comp/hierarchy-builder/pull/380
-    * One third of the time is spent in HB (Cyril: not in the Coq-elpi scripts but in unification)
+    * One third of the time is spent in HB (Cyril: so there is also a slowdown not in the Coq-elpi scripts but in unification)
     * NB: Found a Coq problem recently: have became transparent, causing inefficiencies
       https://github.com/coq/coq/issues/18017
       (Related to HB.pack that use `have`? There are only about ten of them.
