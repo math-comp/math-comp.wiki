@@ -8,7 +8,7 @@ Topics for 2023/10/04:
   + Cyril: after 1.18 we can stop with mathcomp 1
     * Reynald: infotheo and monae are not on mathcomp 2 yet, because of
       a bug in HB, so we may have to have a mathcomp 1.19
-    * Pierre: Abel n'est pas passé à mathcomp 2 et Jasmin non plus.
+    * Pierre: The mathcomp 2 pr of Abel was not merged yet and Jasmin's neither
 - scope issues with constant literals in ssrint: #1086
   + we would like 42%:~R parses to `(intmul 1 (Posz 42))`,
   + Cyril does not understand why we want `Posz` and not `natmul`,
