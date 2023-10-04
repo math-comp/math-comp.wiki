@@ -31,5 +31,5 @@ Topics for 2023/10/04:
     lemma which augments the context. This could also be a side effect
     of https://github.com/coq/ceps/pull/42
     * Pierre: add to Coq Roadmap https://github.com/coq/ceps/pull/69
-    * Pierre: mathcomp compiles just with prelude and without stdlib.
+    * Pierre: mathcomp compiles just with prelude and without stdlib https://github.com/proux01/math-comp/commit/c3150b7a650efee5490c7c7b8a57c298d5341efa .
       Looks for a volunteer for stdlib chapter of the roadmap.
