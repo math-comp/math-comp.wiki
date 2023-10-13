@@ -20,5 +20,7 @@ Topics for 2023/10/18:
   - cad: https://github.com/math-comp/cad/blob/master/extra_ssr.v
   - newtonsums: https://github.com/math-comp/newtonsums/blob/master/auxresults.v
   - multinomials: https://github.com/math-comp/multinomials/blob/master/src/ssrcomplements.v
+  - CoqEAL: https://github.com/coq-community/coqeal/blob/master/theory/ssrcomplements.v
+
   it would be nice to collect useful things from them but how to do that efficiently?
 
