@@ -62,9 +62,7 @@ nix-shell
 
 If a appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
 
-You are now in the correct work environment. You can do
-> make
-and do whatever you are accustomed to do with Coq.
+You are now in the correct work environment. You can run `make` and do whatever you are accustomed to do with Coq.
 
 See [Troubleshooting](https://github.com/math-comp/analysis/blob/master/NIX.md#error-when-executing-make) in case of error.
 
