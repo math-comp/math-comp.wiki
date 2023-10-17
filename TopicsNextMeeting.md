@@ -24,3 +24,5 @@ Topics for 2023/10/18:
 
   it would be nice to collect useful things from them but how to do that efficiently?
 
+* PR triaging in preparation for releases.
+
