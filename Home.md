@@ -45,12 +45,13 @@ The present wiki is devoted to the tips and tricks that help installing and usin
   [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
 - To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 - Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time, GMT+2).
-- Next fortnightly meetings are: *2023-10-18*, 2023-11-01, 2023-11-15, etc.
+- Next fortnightly meetings are: *2023-11-08*, 2023-11-22, 2023-12-02, etc.
 
 ### Previous Meetings (minutes)
 
 The meetings were online unless specified otherwise.
 
+- [[October 18th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-October-10-18]]
 - [[October 4th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-October-04-2023]]
 - [[September 20th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-September-20-2023]]
 - [[September 6th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-September-06-2023]]
