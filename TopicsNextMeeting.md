@@ -23,5 +23,5 @@ Topics for 2023-11-08:
 * PR triaging:
   - Abel backports (https://github.com/math-comp/math-comp/pull/944)
 
-
+* should we add more keywords to the opam files at the root?  
 
