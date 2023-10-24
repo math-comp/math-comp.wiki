@@ -20,4 +20,8 @@ Topics for 2023-11-08:
   - Inria application that would include the topic of putting together "mathcomp extra files" and
     about general maintenance of MathComp
 
+* PR triaging:
+  - Abel backports (https://github.com/math-comp/math-comp/pull/944)
+
+
 
