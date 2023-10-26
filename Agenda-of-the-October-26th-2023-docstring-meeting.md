@@ -18,3 +18,21 @@ We will discuss the following:
   - How to continue: next meeting, and potential physical meeting as a part of [the Hausdorff Trimester](https://www.him.uni-bonn.de/programs/future-programs/future-trimester-programs/prospects-of-formal-mathematics/description/)?
 
 # Minutes
+
+
+### coq-lsp demo
+
+- coq-lsp has a table of contents with all the definitions and kind for the project
+- this TOC is maintained incrementality
+- demo: use the TOC to show the user the comment attached to the definition
+- implementation: a hover plugin ~20 lines of code, mostly for parsing the comment
+
+### coq-lsp prototype
+
+One possibility is to extend the previous coq-lsp plugin to prototype the following:
+
+- have a tag entry in the document Table of Contents
+- the data is filled from the comments / or attributes attached to a definition
+- have coq-lsp show the user a link to the tag data if present
+- have coq-lsp propose to fill this data if not present
+- more complex: query HB for relationships (requires tweaking the Coq plugin API)
