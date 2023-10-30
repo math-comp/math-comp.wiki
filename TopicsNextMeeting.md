@@ -6,6 +6,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 Topics for 2023-11-08:
 
+* scope issues with constant literals in ssrint: [#1086](https://github.com/math-comp/math-comp/pull/1086)
+
 * recurring topic from the previous meeting:
   there are several "mathcomp complements" files and directories in the mathcomp hierarchy, e.g.:
   - Coq-Combi: https://github.com/math-comp/Coq-Combi/tree/master/theories/SSRcomplements
