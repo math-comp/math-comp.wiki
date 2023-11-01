@@ -125,15 +125,6 @@ Current model:
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
 - `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
-- Once the PR for the opam packages has been merged, announce the availability
-  ```
-  We are pleased to announce the availability of the opam packages
-  coq-mathcomp-{ssreflect,algebra,field,characted,fingroup,solvable}
-  for MathComp ${version}.
-
-  See https://coq.inria.fr/opam/www/.
-  ```
-  + On Zulip
 
 ## Advertise the release
 - in your math-comp git directory, run `git fetch --tags` to synchronize the information about the freshly made release
