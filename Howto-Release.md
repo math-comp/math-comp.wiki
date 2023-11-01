@@ -111,6 +111,30 @@ Current model:
   ```
 - send the same contents to the topic `v${version} release` in the stream #math-comp-devs
 
+## Opam packages
+- in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
+- run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
+  + note that this tool takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
+  + if the opam files were changed after the release, you can run `bash etc/utils/packager` with an extra argument (or use option `--help`).
+    E.g. you can run `bash etc/utils/packager 1.8.0 master` if the updated opam files are in your master branch.
+- make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
+- `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
+- `git remote add USERNAME git@github.com:USERNAME/opam-coq-archive.git`
+- `git checkout master && git pull origin master` (if you use an old existing copy of the repository instead of the previous line)
+- `git checkout -b mathcomp-1.8.0` 
+- `cp -r ~/work/math-comp/opam/released/packages released/`
+- `git add released && git commit -m 'update mathcomp packages'`
+- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
+- Once the PR for the opam packages has been merged, announce the availability
+  ```
+  We are pleased to announce the availability of the opam packages
+  coq-mathcomp-{ssreflect,algebra,field,characted,fingroup,solvable}
+  for MathComp ${version}.
+
+  See https://coq.inria.fr/opam/www/.
+  ```
+  + On Zulip
+
 ## Advertise the release
 - in your math-comp git directory, run `git fetch --tags` to synchronize the information about the freshly made release
 - write to the coq club and ssreflect mailing lists (currently `coq-club@inria.fr` and `ssreflect@msr-inria.inria.fr` ) a message following this template
@@ -135,30 +159,6 @@ The Mathematical Components team
 ```
 
 as well as in the Zulip Coq and mathcomp channels and Coq's discourse (a mail to `coq+announcements <coq+announcements@discoursemail.com>` would do).
-
-## Opam packages
-- in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
-- run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
-  + note that this tool takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
-  + if the opam files were changed after the release, you can run `bash etc/utils/packager` with an extra argument (or use option `--help`).
-    E.g. you can run `bash etc/utils/packager 1.8.0 master` if the updated opam files are in your master branch.
-- make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
-- `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
-- `git remote add USERNAME git@github.com:USERNAME/opam-coq-archive.git`
-- `git checkout master && git pull origin master` (if you use an old existing copy of the repository instead of the previous line)
-- `git checkout -b mathcomp-1.8.0` 
-- `cp -r ~/work/math-comp/opam/released/packages released/`
-- `git add released && git commit -m 'update mathcomp packages'`
-- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
-- Once the PR for the opam packages has been merged, announce the availability
-  ```
-  We are pleased to announce the availability of the opam packages
-  coq-mathcomp-{ssreflect,algebra,field,characted,fingroup,solvable}
-  for MathComp ${version}.
-
-  See https://coq.inria.fr/opam/www/.
-  ```
-  + On Zulip
 
 ## Docker images
 ### Work on this section should be done only after the pull-request for opam packages has been duly merged.  The construction of docker images (see below) cannot happen before.
