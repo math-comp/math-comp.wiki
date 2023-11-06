@@ -8,6 +8,8 @@ Topics for 2023-11-08:
 
 * scope issues with constant literals in ssrint: [#1086](https://github.com/math-comp/math-comp/pull/1086)
 
+* compatibility issues with [#1110](https://github.com/math-comp/math-comp/pull/1110) to adapt to removal of recovery mechanism in Coq [coq#17876](https://github.com/coq/coq/pull/17876) (even if first a warning)
+
 * maintenance of multinomials
 
 * recurring topic from the previous meeting:
