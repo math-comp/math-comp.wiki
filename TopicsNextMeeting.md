@@ -33,4 +33,4 @@ Topics for 2023-11-08:
 
 * should we add more keywords to the opam files at the root?  
 
-* the tentative schedule for the coding sprint is 2023-12-11--15
+* the tentative schedule for the coding sprint is 2023-12-11-15
