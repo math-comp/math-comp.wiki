@@ -6,14 +6,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 Topics for 2023-11-08:
 
-* FYI [coq#17576 Let with Qed: produce really-Qed side definition](https://github.com/coq/coq/pull/17576)
-
-* scope issues with constant literals in ssrint: [#1086](https://github.com/math-comp/math-comp/pull/1086)
-
-* compatibility issues with [#1110](https://github.com/math-comp/math-comp/pull/1110) to adapt to removal of recovery mechanism in Coq [coq#17876](https://github.com/coq/coq/pull/17876) (even if first a warning)
-
-* maintenance of multinomials
-
 * recurring topic from the previous meeting:
   there are several "mathcomp complements" files and directories in the mathcomp hierarchy, e.g.:
   - Coq-Combi: https://github.com/math-comp/Coq-Combi/tree/master/theories/SSRcomplements
@@ -31,6 +23,6 @@ Topics for 2023-11-08:
 * PR triaging:
   - Abel backports (https://github.com/math-comp/math-comp/pull/944)
 
-* should we add more keywords to the opam files at the root?  
+Chair: Pierre Roux (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 
-* the tentative schedule for the coding sprint is from 2023-12-11 to 2023-12-15
+Secretary: ? (taking notes, can be decided at the beginning of the meeting)
