@@ -51,6 +51,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 The meetings were online unless specified otherwise.
 
+- [[November 8th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-November-08-2023]]
 - [[October 18th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-October-10-18]]
 - [[October 4th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-October-04-2023]]
 - [[September 20th, 2023 | https://github.com/math-comp/math-comp/wiki/Minutes-September-20-2023]]
