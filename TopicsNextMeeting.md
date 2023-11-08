@@ -4,6 +4,10 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 [[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
+_Chair_: Pierre Roux (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+
+_Secretary_: ? (taking notes, can be decided at the beginning of the meeting)
+
 Topics for 2023-11-22:
 
 * recurring topic from the previous meeting:
@@ -22,7 +26,3 @@ Topics for 2023-11-22:
 
 * PR triaging:
   - Abel backports (https://github.com/math-comp/math-comp/pull/944)
-
-Chair: Pierre Roux (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-
-Secretary: ? (taking notes, can be decided at the beginning of the meeting)
