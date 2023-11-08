@@ -4,7 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 [[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
-Topics for 2023-11-08:
+Topics for 2023-11-22:
 
 * recurring topic from the previous meeting:
   there are several "mathcomp complements" files and directories in the mathcomp hierarchy, e.g.:
