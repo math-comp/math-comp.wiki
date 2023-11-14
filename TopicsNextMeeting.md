@@ -11,6 +11,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### Topics queue:
 
+* merging [#1046](https://github.com/math-comp/math-comp/pull/1046)? (cleanup of phantom types)
+
 * recurring topic from the previous meeting:
   there are several "mathcomp complements" files and directories in the mathcomp hierarchy, e.g.:
   - Coq-Combi: https://github.com/math-comp/Coq-Combi/tree/master/theories/SSRcomplements
