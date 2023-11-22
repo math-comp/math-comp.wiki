@@ -39,7 +39,7 @@
 ### PR triaging:
 
 - Abel backports (https://github.com/math-comp/math-comp/pull/944)
-  - not discussed
+  - cyril should rebase and merge
 
 - Add semi-module and semi-algebra (https://github.com/math-comp/math-comp/pull/1125)
   - some issue about scaling morphisms (semiring acting on a monoid), axioms are weird,
@@ -56,7 +56,12 @@
   - the attributes supported by Coq commands such as Lemma and Definition should be extensible
   - maybe ping Assia for character, not necessarily wait for her to merge
 
-- 
+- inductions on a measure https://github.com/math-comp/math-cocompmp/pull/1120
+  - the PR cannot be merged as is
+  - hints at lack of proper documentation
+
+- sets https://github.com/math-comp/math-cocompmp/pull/1119
+  - cyril reviews it
 
 ## Sprint on finmap
 
