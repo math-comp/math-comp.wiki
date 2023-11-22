@@ -11,7 +11,9 @@
 
 ### [#1127](https://github.com/math-comp/math-comp/issues/1127): Incoherence of the implicit status of lemmas (everywhere but particularly in ssralg)
 
-- 
+- Should we `Set Maximal Implicit Insertion`?
+  - Pierre, Cyril and Enrico agrees
+- let's try and see if there is a lot of breakage or not
 
 ### recurring topic from the previous meeting
 
