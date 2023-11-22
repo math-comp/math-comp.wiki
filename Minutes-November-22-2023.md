@@ -34,6 +34,28 @@
     Inria application that would include the topic of putting together "mathcomp extra files"
     and about general maintenance of MathComp
 
+- to the next meeting, Cyrils has to do some prior work
+
 ### PR triaging:
 
-    Abel backports (https://github.com/math-comp/math-comp/pull/944)
+- Abel backports (https://github.com/math-comp/math-comp/pull/944)
+  - not discussed
+
+- Add semi-module and semi-algebra (https://github.com/math-comp/math-comp/pull/1125)
+  - some issue about scaling morphisms (semiring acting on a monoid), axioms are weird,
+    looks only technical, not really interesting from a math perspective.
+  - the current solution is not "composable"
+  - cyril suggests following, which composes but does not cover "forms"
+    https://drops.dagstuhl.de/storage/00lipics/lipics-vol237-itp2022/LIPIcs.ITP.2022.10/LIPIcs.ITP.2022.10.pdf
+  - the PR affects multinomials, a generalization of it
+    - another idea: `op 1 = id`, `op -1 = neg` should suffice for the generalization
+
+- Keywords (https://github.com/math-comp/math-comp/pull/1123)
+  - can be merge even if it is not the ultimate list
+  - this metadata should be generated, but for now we don't have tools
+  - the attributes supported by Coq commands such as Lemma and Definition should be extensible
+
+## Sprint on finmap
+
+- collision with Liberabaci on monday
+- cyril does the announcement, the sprint starts on Tuesday
