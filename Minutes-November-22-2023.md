@@ -1,3 +1,5 @@
+Participants: Cyril, Enrio, Kazuhiko, Pierre, Quentin and Yves.
+
 ### merging [#1046](https://github.com/math-comp/math-comp/pull/1046)? (cleanup of phantom types)
 
 - Was waiting 8.18, since the display is horrible on previous versions.
