@@ -27,7 +27,7 @@
 
     it would be nice to collect useful things from them but how to do that efficiently?
 
-- Cyril proposes to make sprints for that
+- Cyril proposes to make sprints for that, after the finmap one (i.e. February)
 
 ### follow-up from the previous meeting
 
