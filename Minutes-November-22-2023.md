@@ -54,6 +54,9 @@
   - can be merge even if it is not the ultimate list
   - this metadata should be generated, but for now we don't have tools
   - the attributes supported by Coq commands such as Lemma and Definition should be extensible
+  - maybe ping Assia for character, not necessarily wait for her to merge
+
+- 
 
 ## Sprint on finmap
 
