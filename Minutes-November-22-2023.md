@@ -1,10 +1,17 @@
 ### merging [#1046](https://github.com/math-comp/math-comp/pull/1046)? (cleanup of phantom types)
 
-
+- Was waiting 8.18, since the display is horrible on previous versions.
+- Some commits should be removed, eg `{poly R}` -> `poly R` in code and doc, since the notations are sometimes nicer even if not needed anymore (no phantoms).
 
 ### [#986](https://github.com/math-comp/math-comp/pull/986) (Generalize ler_sqrt)
 
+- MC classical is broken, to be investigated
+- ssrnum uses french conventions about positive/strictly-positive, we should fix this in another PR
+  - analysis already uses it
+
 ### [#1127](https://github.com/math-comp/math-comp/issues/1127): Incoherence of the implicit status of lemmas (everywhere but particularly in ssralg)
+
+- 
 
 ### recurring topic from the previous meeting
 
