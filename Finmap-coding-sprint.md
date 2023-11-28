@@ -12,4 +12,5 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - Cyril Cohen
 - Pierre Roux
 - Enrico Tassi
+- Quentin Vermande
 - ...
