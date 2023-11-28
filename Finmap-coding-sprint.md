@@ -10,6 +10,7 @@ Online on https://rendez-vous.renater.fr/mathcomp
 
 - Reynald Affeldt
 - Cyril Cohen
+- Karl Palmskog
 - Pierre Roux
 - Enrico Tassi
 - Quentin Vermande
