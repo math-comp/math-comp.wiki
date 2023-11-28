@@ -14,4 +14,5 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - Pierre Roux
 - Enrico Tassi
 - Quentin Vermande
+- Huỳnh Trần Khanh
 - ...
