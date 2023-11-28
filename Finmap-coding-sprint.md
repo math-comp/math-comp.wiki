@@ -10,5 +10,6 @@ Online on https://rendez-vous.renater.fr/mathcomp
 
 - Reynald Affeldt
 - Cyril Cohen
+- Pierre Roux
 - Enrico Tassi
 - ...
