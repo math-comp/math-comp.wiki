@@ -6,7 +6,7 @@ December 12 -- 15, 2013
 
 Online on https://rendez-vous.renater.fr/mathcomp
 
-# Participants
+# Participants (please add your name below)
 
 - Reynald Affeldt
 - Cyril Cohen
