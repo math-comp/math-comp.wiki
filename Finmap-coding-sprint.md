@@ -15,4 +15,5 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - Enrico Tassi
 - Quentin Vermande
 - Huỳnh Trần Khanh
+- Georges Gonthier
 - ...
