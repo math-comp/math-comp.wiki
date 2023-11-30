@@ -16,7 +16,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     about general maintenance of MathComp
 
 * HB PRs:
-  * would be nice to merge https://github.com/math-comp/hierarchy-builder/pull/396 to avoid breaking CoqEAL again without noticing
   * should https://github.com/math-comp/hierarchy-builder/pull/385 be merged anyway? further simplifications can still come later
   * https://github.com/math-comp/hierarchy-builder/pull/375
   * https://github.com/math-comp/hierarchy-builder/pull/358 seems outdated? closing? (but we may have an issue with 8.20 soon, see https://github.com/math-comp/hierarchy-builder/issues/399)
