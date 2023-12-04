@@ -11,6 +11,9 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### Topics queue:
 
+* follow-up on performance issue already discussed in a previous meeting https://github.com/math-comp/math-comp/wiki/Minutes-November-08-2023#scope-issues-with-constant-literals-in-ssrint which pointed at issue [#1088](https://github.com/math-comp/math-comp/issues/1088)
+  * sub instances automatically built by HB (for instance semiring when building a commutative ring) seem to contain a trace of the originally instanciated instance, this should probably be simplified by HB
+
 * follow-up from the previous meeting:
   - Inria application that would include the topic of putting together "mathcomp extra files" and
     about general maintenance of MathComp
