@@ -16,4 +16,5 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - Quentin Vermande
 - Huỳnh Trần Khanh
 - Georges Gonthier
+- Takafumi Saikawa
 - ...
