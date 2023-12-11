@@ -32,6 +32,10 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - PR: https://github.com/math-comp/math-comp/pull/1138
 - Direct link to the graph of the MC files: https://math-comp.github.io/htmldoc_for_hb/libgraph_colored.html?pr=1138
 
+# Chat
+
+Zulip topic: [math-comp-devs/Finnmap coding sprint](https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Finmap.20coding.20sprint)
+
 # Participants (please add your name below)
 
 - Reynald Affeldt
