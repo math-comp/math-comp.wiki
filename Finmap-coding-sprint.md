@@ -2,9 +2,30 @@
 
 December 12 -- 15, 2013
 
+# Schedule
+
+- [2023-12-12]:
+  + 09:30--12:00
+    * Recap of the situation and of the goal.
+    * Setting of the programming environment.
+    * Presentation of the approach and strategy.
+  + 13:30--16:30
+    * Coding (details to come)
+  + 16:30: 
+- [2023-12-13]: 09:30--17:00
+    * Coding (details to come)
+- [2023-12-14]: 09:30--17:00
+    * Coding (details to come)
+- [2023-12-15]: 09:30--17:00
+    * Coding (details to come)
+
 # Location
 
 Online on https://rendez-vous.renater.fr/mathcomp
+
+# Development
+
+PR: https://github.com/math-comp/math-comp/pull/1138
 
 # Participants (please add your name below)
 
