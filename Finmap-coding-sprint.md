@@ -1,6 +1,10 @@
 # Dates
 
-December 12 -- 15, 2013
+December 12--15, 2013
+
+# Location
+
+Online on https://rendez-vous.renater.fr/mathcomp
 
 # Schedule
 
@@ -11,17 +15,13 @@ December 12 -- 15, 2013
     * Presentation of the approach and strategy.
   + 13:30--16:30
     - Coding (details to come)
-  + 16:30: 
-- [2023-12-13]: 09:30--17:00
-    - Coding (details to come)
-- [2023-12-14]: 09:30--17:00
-    - Coding (details to come)
-- [2023-12-15]: 09:30--17:00
-    - Coding (details to come)
-
-# Location
-
-Online on https://rendez-vous.renater.fr/mathcomp
+  + 16:30--17:00: wrap-up 
+- [2023-12-13]:
+  + 09:30--17:00: Coding (details to come)
+- [2023-12-14]:
+  + 09:30--17:00: Coding (details to come)
+- [2023-12-15]:
+  + 09:30--17:00: Coding (details to come)
 
 # Development
 
