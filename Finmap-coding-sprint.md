@@ -13,7 +13,6 @@ Online on https://rendez-vous.renater.fr/mathcomp
     * Recap of the situation and of the goal
       - The finmap library: https://github.com/math-comp/finmap
       - The finset library: https://github.com/math-comp/math-comp/blob/master/mathcomp/ssreflect/finset.v
-      - The "classical sets" library: https://github.com/math-comp/analysis/blob/master/classical/classical_sets.v
     * Setting of the programming environment (first, check that https://github.com/math-comp/math-comp/pull/1138 compiles)
     * Presentation of the approach and strategy
     * Tasks attribution
@@ -26,10 +25,12 @@ Online on https://rendez-vous.renater.fr/mathcomp
   + 09:30--17:00: Coding (details to come)
 - [2023-12-15]:
   + 09:30--17:00: Coding (details to come)
+    - Porting of user libraries using finset and/or finmap
 
 # Development
 
 - PR: https://github.com/math-comp/math-comp/pull/1138
+- Direct link to the graph of the MC files: https://math-comp.github.io/htmldoc_for_hb/libgraph_colored.html?pr=1138
 
 # Participants (please add your name below)
 
