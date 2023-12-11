@@ -11,7 +11,7 @@ Online on https://rendez-vous.renater.fr/mathcomp
 - [2023-12-12]:
   + 09:30--12:00
     * Recap of the situation and of the goal
-    * Setting of the programming environment
+    * Setting of the programming environment (first, check that https://github.com/math-comp/math-comp/pull/1138 compiles)
     * Presentation of the approach and strategy
     * Tasks attribution
   + 13:30--16:30
@@ -26,7 +26,7 @@ Online on https://rendez-vous.renater.fr/mathcomp
 
 # Development
 
-PR: https://github.com/math-comp/math-comp/pull/1138
+- PR: https://github.com/math-comp/math-comp/pull/1138
 
 # Participants (please add your name below)
 
