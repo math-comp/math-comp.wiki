@@ -10,9 +10,10 @@ Online on https://rendez-vous.renater.fr/mathcomp
 
 - [2023-12-12]:
   + 09:30--12:00
-    * Recap of the situation and of the goal.
-    * Setting of the programming environment.
-    * Presentation of the approach and strategy.
+    * Recap of the situation and of the goal
+    * Setting of the programming environment
+    * Presentation of the approach and strategy
+    * Tasks attribution
   + 13:30--16:30
     - Coding (details to come)
   + 16:30--17:00: wrap-up 
