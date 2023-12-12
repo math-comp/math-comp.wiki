@@ -9,7 +9,7 @@ Online on https://rendez-vous.renater.fr/mathcomp
 # Schedule
 
 - [2023-12-12]:
-  + 09:30--12:00
+  + 09:30--12:15
     * Recap of the situation and of the goal
       - The finmap library: https://github.com/math-comp/finmap
       - The finset library: https://github.com/math-comp/math-comp/blob/master/mathcomp/ssreflect/finset.v
