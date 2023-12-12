@@ -16,7 +16,7 @@ Online on https://rendez-vous.renater.fr/mathcomp
     * Setting of the programming environment (first, check that https://github.com/math-comp/math-comp/pull/1138 compiles)
     * Presentation of the approach and strategy
     * Tasks attribution
-  + 13:30--16:30
+  + 13:45--16:30
     - Coding (details to come)
   + 16:30--17:00: wrap-up 
 - [2023-12-13]:
