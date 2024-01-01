@@ -21,7 +21,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     about general maintenance of MathComp
 
 * HB PRs:
-  * https://github.com/math-comp/hierarchy-builder/pull/385
   * https://github.com/math-comp/hierarchy-builder/pull/195 ?
 
 * PR triaging:
