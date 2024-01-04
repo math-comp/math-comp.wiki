@@ -4,7 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 [[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
-### 2013-01-?? meeting:
+### 2013-01-10 meeting:
 
 - *Chair*:  Cyril Cohen (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
@@ -15,6 +15,9 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   * sub instances automatically built by HB (for instance semiring when building a commutative ring) seem to contain a trace of the originally instanciated instance, this should probably be simplified by HB
 
 * Coq 8.19+rc1 will be out soon, last releases (2.1 and 1.18) are not compatible with it (master is), so a release (at least a 2.2 but likely also a 1.19) will be in order, need release manager(s)
+
+* ring coercions (making `_%:R` a coercion): https://github.com/math-comp/math-comp/pull/1051#issuecomment-1877159942  
+  offer to add directionality hints to Coq
 
 * follow-up from the previous meeting:
   - Inria application that would include the topic of putting together "mathcomp extra files" and
