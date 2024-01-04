@@ -27,4 +27,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   * https://github.com/math-comp/hierarchy-builder/pull/195 ?
 
 * PR triaging:
-
+  * https://github.com/math-comp/math-comp/pull/1123
