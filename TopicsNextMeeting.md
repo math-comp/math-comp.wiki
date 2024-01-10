@@ -29,4 +29,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * PR triaging:
   * https://github.com/math-comp/math-comp/pull/1123
 
-* HB is slow in combination with Equation in infotheo, cf [...]
+* HB is slow in combination with Equation in infotheo, cf https://github.com/affeldt-aist/monae/pull/122
