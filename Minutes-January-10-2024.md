@@ -17,7 +17,7 @@ Coq 8.19+rc1 will be out soon, last releases (2.1 and 1.18) are not compatible w
 * Pierre volunteer to coRM with a new volunteer
 * more midterm: would be nice to automate release process
 
-# Ring coercions (c.f. discussion in https://github.com/math-comp/math-comp/pull/1051#issuecomment-1877159942 )
+# Ring coercions
 
 making _%:R a coercion: https://github.com/math-comp/math-comp/pull/1051#issuecomment-1877159942
 offer to add directionality hints to Coq
