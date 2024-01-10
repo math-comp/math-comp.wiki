@@ -41,7 +41,9 @@ old, test if bug (test case in the PR) still applies, if yes rebase, if no close
 ** nothing happened, merging
 ** extra space in "semi rings"
 
-# HB is slow in combination with Equation in infotheo, cf https://github.com/affeldt-aist/monae/pull/122
+# HB is slow in combination with Equation in infotheo
+
+cf https://github.com/affeldt-aist/monae/pull/122
 
 * wanted to do a git bisect between HB 1.5 and 1.6 but gave up due to many things to recompile every time
 -> still applies
