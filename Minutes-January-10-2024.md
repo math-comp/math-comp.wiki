@@ -16,6 +16,10 @@ Coq 8.19+rc1 will be out soon, last releases (2.1 and 1.18) are not compatible w
 * would be nice for release managers to turn (Reynald and Pierre did the last four releases last year)
 * Pierre volunteer to coRM with a new volunteer
 * more midterm: would be nice to automate release process
+* side note about performance: on Intel Xeon E-2236 3.4GHz, 32GB,
+  - MathComp-Analysis with Coq 8.18.0 HB 1.5.0 -> 38m33
+  - MathComp-Analysis with Coq 8.18.0 HB 1.6.0 -> 20m2
+
 
 # Ring coercions
 
@@ -41,7 +45,7 @@ old, test if bug (test case in the PR) still applies, if yes rebase, if no close
 ** nothing happened, merging
 ** extra space in "semi rings"
 
-# HB is slow in combination with Equation in infotheo
+# HB is slow in combination with Equation in monae
 
 cf https://github.com/affeldt-aist/monae/pull/122
 
