@@ -17,8 +17,10 @@ Coq 8.19+rc1 will be out soon, last releases (2.1 and 1.18) are not compatible w
 * Pierre volunteer to coRM with a new volunteer
 * more midterm: would be nice to automate release process
 * side note about performance: on Intel Xeon E-2236 3.4GHz, 32GB,
-  - MathComp-Analysis with Coq 8.18.0 HB 1.5.0 -> 38m33
-  - MathComp-Analysis with Coq 8.18.0 HB 1.6.0 -> 20m2
+  - MathComp-Analysis 1.0 with Coq 8.18.0 HB 1.5.0 -> 38m33
+  - MathComp-Analysis 1.0 with Coq 8.18.0 HB 1.6.0 -> 20m2
+  on Intel i7 i7-1265U
+  - MathComp-Analysis 0.6.7 with Coq 8.17.1 HB 1.5.0 -> 7min51
 
 
 # Ring coercions
