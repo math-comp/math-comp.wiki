@@ -14,3 +14,9 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * follow-up from the previous meeting:
   - Inria application that would include the topic of putting together "mathcomp extra files" and
     about general maintenance of MathComp
+
+* About the teams: https://github.com/orgs/math-comp/teams
+  - we maybe need a team for release managers (whose need write access to the website and to the docker repo)
+    + a team for the website might become useful if we are to put more docs online
+  - the "reporter" team is not active (some roles maybe need to be updated)
+
