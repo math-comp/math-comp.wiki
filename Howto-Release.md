@@ -125,6 +125,7 @@ Current model:
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
 - `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
+- in the pull request description, one can use `ci-skip: coq-mathcomp-ssreflect.1.19.0 coq-mathcomp-fingroup.1.19.0 coq-mathcomp-algebra.1.19.0 coq-mathcomp-solvable.1.19.0 coq-mathcomp-field.1.19.0` to avoid having the CI compile each package multiple times (thanks Karl Palmskog for the trick)
 
 ## Advertise the release
 - in your math-comp git directory, run `git fetch --tags` to synchronize the information about the freshly made release
