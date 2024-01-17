@@ -20,3 +20,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     + a team for the website might become useful if we are to put more docs online
   - the "reporter" team is not active (some roles maybe need to be updated)
 
+* https://github.com/math-comp/math-comp/issues/311
+
