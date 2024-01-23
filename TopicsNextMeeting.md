@@ -24,3 +24,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 * dropping support for Coq 8.16 and 8.17? https://github.com/math-comp/math-comp/pull/1162
 
+* PR triaging
