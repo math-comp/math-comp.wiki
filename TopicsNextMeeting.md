@@ -25,3 +25,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * dropping support for Coq 8.16 and 8.17? https://github.com/math-comp/math-comp/pull/1162
 
 * PR triaging
+
+* FYI : we stumbled on a universe issue while porting validsdp to MC2 with Erik, still investigating the details but it involves subType that used to be completely "flat" (no mixin, nor even a class) in MC1, could also be due to paramcoq in CoqEAL, maybe not handling universes correctly
