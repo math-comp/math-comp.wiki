@@ -11,4 +11,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### Topics queue:
 
+- FYI: https://github.com/coq/coq/pull/18705 merged, fixing the excess reversible coercions
+- FYI: https://github.com/coq/coq/pull/18712 merged
 - News from the finmap coding sprint.
