@@ -24,3 +24,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - Pierre and Reynald looked at issue 1170 (https://github.com/math-comp/math-comp/pull/1179)
   but no solution yet
+
+- splitting order.v into subfiles / its own mathcomp-order package?
