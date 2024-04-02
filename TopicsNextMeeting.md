@@ -16,3 +16,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - discuss the plan for integrating mathcomp extra stuff
 
 - how to setup your machine to build mathcomp, how to review a PR: add a dev container? better documentation? [Cyril, 15 min]
+
+- implement subst ssreflect style (cf. https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs) [Cyril, 10 min]
