@@ -28,7 +28,7 @@ If you read the PR and have any opinion about it, it is fine to submit even a pa
 1. Perform the "Bureaucratic" and "Contents" checks explained below.
 2. Write a review about the contents of the changed files, asking for changes if necessary. (You can add tickboxes to the first item of the conversation for clarity.)
 3. (Optional) Contribute by suggesting more changes or even commits and PRs of your own.
-4. If help is needed, it is find to tag others and ask for advice.
+4. If help is needed, it is fine to tag others and ask for advice.
 
 ### Bureaucratic checks
 - Is the PR rebased or at least mergable with master? If not, ask the author of the PR.
