@@ -13,7 +13,6 @@ Efficiency concerns may arise when manipulating more than one pull request on a 
   + It is fine to (gently) ping the reviewer(s) in the absence of response.
 - Check if updates meet all reviewers' recommendations and that nothing non-reviewed has been introduced.
 - Check if the history of the pull request is clean and rebased onto master.
-  + Clean histories are linear and each commit must have a good log message; no merges should be found in PRs.
 - Verify that automatic checks done by CI are successful.
   + In case of failure, ask the author to prepare an overlay as described in [[How-to-add-overlays-for-PRs]].
 - If all checks are successful:
@@ -33,7 +32,9 @@ If you read the PR and have any opinion about it, it is fine to submit even a pa
 ### Bureaucratic checks
 - Is the PR rebased or at least mergable with master? If not, ask the author of the PR.
   **Do not use github interface to solve conflicts**
-- Is the history tidy? (no merge, only meaningful commits) If not, ask the author of the PR to tidy up.
+- Is the history "tidy" (only meaningful commits)? If not, ask the author of the PR to tidy up.
+  + Clean histories are linear and each commit must have a good log message
+  + No merges should be found in PRs.
   + The default merge policy is to perform merge pull requests with an
     optimum number of meaningful commits (PRs are not squashed by default).
     The number and the relevance of commits should therefore be checked by
