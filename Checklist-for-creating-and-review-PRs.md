@@ -20,13 +20,15 @@ If you read a PR and have an opinion about it, it is fine to submit even a parti
 - Is the PR rebased or at least mergable with master?
   **Do not use github interface to solve conflicts!**
 - Is the history "tidy" (i.e., it consists of an optimum number of meaningful commits)?
-  + History is linear.
-  + There are no merges.
+  + History is linear, i.e., there are no merges.
+  + Each commit compiles.
+  + Commits are atomic, i.e. they don't contain unrelated changes.
   + Each commit has a good log message.
   + Otherwise, adjust with an interactive rebase (and a push-force).
   + The default merge policy is to perform merge pull requests, i.e., PRs are not squashed by default.
 - Are the changelog and the documentation present and complete?
 - Is there a milestone?
+- Does the PR compile without warnings? (when in doubt, check locally, CI is bad at displaying warnings)
 - Are the automatic checks done by the CI successful?
   + Otherwise, prepare an overlay as described in [[How-to-add-overlays-for-PRs]].
 
