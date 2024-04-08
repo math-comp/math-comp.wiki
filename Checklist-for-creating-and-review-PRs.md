@@ -11,7 +11,7 @@ If you read a PR and have an opinion about it, it is fine to submit even a parti
 ### What to do?
 
 1. Perform the "Bureaucratic" and "Contents" checks explained below.
-2. Write a review about the contents of the changed files, asking for changes if necessary. (You can add tickboxes to the first item of the conversation for clarity.)
+2. Write a review about the contents of the changed files, asking for changes if necessary.
 3. (Optional) Contribute by suggesting more changes or even commits and PRs of your own.
 4. If help is needed, it is fine to tag others and ask for advice.
 
@@ -19,28 +19,28 @@ If you read a PR and have an opinion about it, it is fine to submit even a parti
 
 - Is the PR rebased or at least mergable with master?
   **Do not use github interface to solve conflicts**
-- Is the history "tidy" (only meaningful commits)?
-  + Clean histories are linear and each commit must have a good log message.
-  + No merges should be found in PRs.
+- Is the history "tidy" (i.e., it consists of an optimum number of meaningful commits)?
+  + History is linear.
+  + There are no merges.
+  + Each commit has a good log message.
   + Otherwise, adjust with an interactive rebase (and a push-force).
-  + The default merge policy is to perform merge pull requests with an
-    optimum number of meaningful commits (PRs are not squashed by default).
-- Changelog and doc are present and complete?
-- Check that there is a milestone.
-- Verify that automatic checks done by CI are successful.
-  + In case of failure, ask the author to prepare an overlay as described in [[How-to-add-overlays-for-PRs]].
+  + The default merge policy is to perform merge pull requests, i.e., PRs are not squashed by default.
+- Are the changelog and the documentation present and complete?
+- Is there a milestone?
+- Are the automatic checks done by the CI successful?
+  + Otherwise, prepare an overlay as described in [[How-to-add-overlays-for-PRs]].
 
 ### Contents checks
-- Are the changelog and doc understandable?
-- Is the naming convention consistent locally? Is it consistent with the library?
+- Are the changelog and the documentation understandable?
+- Is the naming convention consistent locally and with the library?
 - Do the proof scripts abide by the [contributing guide](https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md)?
 - Are the modifications located in the right part of the section/file/package/library?
-- Are the results general/specific enough? Are they not superseeded by material from the library?
-- If necessary, checkout the contents in a local workdir and try to find limits and corner cases.
+- Are the results general/specific enough? Are they superseeded by material from the library?
+  + If necessary, checkout the contents in a local workdir and try to find limits and corner cases.
 - Check if updates meet all reviewers' recommendations and that nothing non-reviewed has been introduced.
 - If all checks are successful:
-  + Merge now (by creating a merge commit).
-  + Otherwise, identify what is missing and ping either a reviewer or the author.
+  + Merge by creating a merge commit.
+  + Otherwise, identify what is missing.
 
 ## About the distinction assignee/reviewer
 
