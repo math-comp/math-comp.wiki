@@ -18,7 +18,7 @@ If you read a PR and have an opinion about it, it is fine to submit even a parti
 ### Bureaucratic checks
 
 - Is the PR rebased or at least mergable with master?
-  **Do not use github interface to solve conflicts**
+  **Do not use github interface to solve conflicts!**
 - Is the history "tidy" (i.e., it consists of an optimum number of meaningful commits)?
   + History is linear.
   + There are no merges.
