@@ -4,7 +4,7 @@
 
 PRs to MathComp can be created in the standard way, as documented, say, [here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) on github.com.
 
-If you read the PR and have any opinion about it, it is fine to submit even a partial comment ASAP.
+If you read a PR and have an opinion about it, it is fine to submit even a partial comment ASAP.
 
 ## Checklist for reviewing a PR
 
@@ -17,17 +17,15 @@ If you read the PR and have any opinion about it, it is fine to submit even a pa
 
 ### Bureaucratic checks
 
-- Is the PR rebased or at least mergable with master? If not, ask the author of the PR.
+- Is the PR rebased or at least mergable with master?
   **Do not use github interface to solve conflicts**
-- Is the history "tidy" (only meaningful commits)? If not, ask the author of the PR to tidy up.
-  + Clean histories are linear and each commit must have a good log message
+- Is the history "tidy" (only meaningful commits)?
+  + Clean histories are linear and each commit must have a good log message.
   + No merges should be found in PRs.
+  + Otherwise, adjust with an interactive rebase (and a push-force).
   + The default merge policy is to perform merge pull requests with an
     optimum number of meaningful commits (PRs are not squashed by default).
-    The number and the relevance of commits should therefore be checked by
-    authors and reviewers before merging and possibly adjusted with an
-    interactive rebase (and a push-force).
-- Changelog and doc are present and complete? If not, ask the author of the PR for it.
+- Changelog and doc are present and complete?
 - Check that there is a milestone.
 - Verify that automatic checks done by CI are successful.
   + In case of failure, ask the author to prepare an overlay as described in [[How-to-add-overlays-for-PRs]].
