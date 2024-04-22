@@ -1,8 +1,13 @@
 # Mathcomp Sharing Days
 
+In order to foster the community, mathcomp developers decided to organise regular mathcomp sharing days.
+The purpose of these days is to enhance mathematical components in various ways.
+If all goes according to plan, these days may happen approximately every month, and the candidate day for a regular even is the last wednesday of each month.
+
 ## First edition 2024-04-24
 
-Dear Rocq/Coq and mathcomp users, we are pleased to announce our first "Mathcomp sharing day". On April 24th 2024, From 10am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to meetup online and engage in various activity among: contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
+Announcement:
+> Dear Rocq/Coq and mathcomp users, we are pleased to announce our first "Mathcomp sharing day". On April 24th 2024, From 10am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to meetup online and engage in various activity among: contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
