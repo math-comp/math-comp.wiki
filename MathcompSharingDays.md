@@ -6,7 +6,8 @@ Dear Rocq/Coq and mathcomp users, we are pleased to announce our first "Mathcomp
 
 ### Participants
 
-Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
+- Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
+- ...
 
 ### Meeting details:
 
