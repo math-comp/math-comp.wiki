@@ -8,6 +8,7 @@ Dear Rocq/Coq and mathcomp users, we are pleased to announce our first "Mathcomp
 
 - Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
 - Pierre Roux (10:00-12:00 then 13:30-17:00 Paris time)
+- Quentin Vermande (10:00-12:00 then 13:00-17:00 Paris time)
 - ...
 
 ### Meeting details:
