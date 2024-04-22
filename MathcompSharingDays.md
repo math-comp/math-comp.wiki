@@ -5,6 +5,7 @@
 Dear Rocq/Coq and mathcomp users, we are pleased to announce our first "Mathcomp sharing day". On April 24th 2024, From 10am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to meetup online and engage in various activity among: contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
 ### Participants
+The registration is not mandatory, but it would help us have more visibility on the event.
 
 - Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
 - Pierre Roux (10:00-12:00 then 13:30-17:00 Paris time)
