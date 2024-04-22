@@ -1,7 +1,7 @@
 # Mathcomp Sharing Days
 
 In order to foster the community, mathcomp developers decided to organise regular mathcomp sharing days.
-The purpose of these days is to enhance mathematical components in various ways.
+The purpose of these days is to enhance the Mathematical Components in various ways.
 
 ## First edition 2024-04-24
 
