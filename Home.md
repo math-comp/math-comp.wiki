@@ -5,6 +5,10 @@ The aim of the organization is to foster projects that are related to or built o
 The present wiki is devoted to the tips and tricks that help installing and using the libraries: teaching material, comments from users, extended documentation... Feel free to contribute! If you experience problems with writing, please contact 
 <a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr,cyril.cohen@inria.fr">the admins</a>.
 
+# News
+
+- On [[April 24th, 2024 the first Mathcomp Sharing Day|]]  will be held
+
 # Getting Started
 
 - [[Homepage|https://math-comp.github.io/]]
