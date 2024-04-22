@@ -1,0 +1,32 @@
+# Mathcomp Sharing Day
+
+## First edition 2024-04-24
+
+### Participants
+
+Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
+
+### Meeting details:
+
+Meeting link:
+https://inria.webex.com/inria/j.php?MTID=m5a44af3e9589a8e3fcf692e661d723c9
+
+Meeting number:
+2744 413 5072
+
+Meeting password:
+eFmvAQy9v58
+
+Join from a video or application
+Dial 27444135072@inria.webex.com
+You can also dial 62.109.219.4 and enter your meeting number.
+
+
+Join by phone
++33-1-8514-8835 France Toll 2
+Access code: 27444135072
+
+
+Global call-in numbers
+https://inria.webex.com/inria/globalcallin.php?MTID=m0a16de687b40e5dfd436bf604e0c0db0
+
