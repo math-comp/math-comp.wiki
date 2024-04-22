@@ -2,7 +2,7 @@
 
 In order to foster the community, mathcomp developers decided to organise regular mathcomp sharing days.
 The purpose of these days is to enhance mathematical components in various ways.
-If all goes according to plan, these days may happen approximately every month, and the candidate day for a regular even is the last wednesday of each month.
+If all goes according to plan, these days may happen approximately every month, and the candidate day for a regular event is the last wednesday of each month.
 
 ## First edition 2024-04-24
 
