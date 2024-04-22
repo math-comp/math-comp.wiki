@@ -1,4 +1,4 @@
-# Mathcomp Sharing Day
+# Mathcomp Sharing Days
 
 ## First edition 2024-04-24
 
