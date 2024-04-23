@@ -16,3 +16,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Report on the first mathcomp sharing days.
 
 - semilattices and involutive dual [#1166](https://github.com/math-comp/math-comp/pull/1166) and HB performance
+
+- future of MC1: https://github.com/math-comp/math-comp/issues/1154
