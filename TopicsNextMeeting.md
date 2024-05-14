@@ -8,7 +8,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### 2024-05-15 meeting:
 
-- *Chair*:  Cyril Cohen (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
