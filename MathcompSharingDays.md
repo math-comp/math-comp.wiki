@@ -6,6 +6,9 @@ The purpose of these days is to enhance the Mathematical Components in various w
 
 ## First edition 2024-05-29
 
+Announcement:
+> Dear Rocq/Coq and mathcomp users, we are pleased to announce our second "Mathcomp sharing day". On May 29th 2024, From 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to meetup online and engage in various activity ranging from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
+
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen (9:00-12:00 Paris time only)
