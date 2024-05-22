@@ -6,8 +6,12 @@ The purpose of these days is to enhance the Mathematical Components in various w
 
 ## Second edition 2024-05-29
 
-Announcement:
+### Announcement:
 > Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our first ["Mathcomp sharing day"](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On May 29th 2024, From 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
+
+### Mathcomp fortnightly meeting
+
+Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris time. Everyone is welcome to attend both events. People who plan to attend the sharing days but not the mathcomp meeting can have a breakout room created upon request. 
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
