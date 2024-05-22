@@ -17,6 +17,7 @@ Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris tim
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen (9:00-12:00 Paris time only)
 - Ana Borges (from 10:00 Paris time)
+- Reynald Affeldt (9:00-11:00, 14:30-17:00 Paris Time)
 
 ### Meeting details:
 
