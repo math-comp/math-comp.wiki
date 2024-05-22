@@ -1,7 +1,36 @@
 # Mathcomp Sharing Days
 
 In order to foster the community, mathcomp developers decided to organise regular mathcomp sharing days.
+Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
+
+## First edition 2024-05-29
+
+### Participants
+The registration is **not mandatory**, but it would help us have more visibility on the event.
+- Cyril Cohen (9:00-12:00 Paris time only)
+
+### Meeting details:
+
+Meeting link:
+https://inria.webex.com/inria/j.php?MTID=m1c6ce154625e0c55fe5bc2c43ed9c98f
+
+Meeting number:
+2742 691 5055
+
+Meeting password:
+5rMDDB2m6yh
+
+Join from a video or application
+Dial 27426915055@inria.webex.com
+You can also dial 62.109.219.4 and enter your meeting number.
+
+Join by phone
++33-1-8514-8835 France Toll 2
+Access code: 27426915055
+
+Global call-in numbers
+https://inria.webex.com/inria/globalcallin.php?MTID=m738c5e729a168f589113b43c6750f1ab
 
 ## First edition 2024-04-24
 
@@ -16,27 +45,4 @@ The registration is **not mandatory**, but it would help us have more visibility
 - Quentin Vermande (10:00-12:00 then 13:00-17:00 Paris time)
 - ...
 
-### Meeting details:
-
-Meeting link:
-https://inria.webex.com/inria/j.php?MTID=m5a44af3e9589a8e3fcf692e661d723c9
-
-Meeting number:
-2744 413 5072
-
-Meeting password:
-eFmvAQy9v58
-
-Join from a video or application
-Dial 27444135072@inria.webex.com
-You can also dial 62.109.219.4 and enter your meeting number.
-
-
-Join by phone
-+33-1-8514-8835 France Toll 2
-Access code: 27444135072
-
-
-Global call-in numbers
-https://inria.webex.com/inria/globalcallin.php?MTID=m0a16de687b40e5dfd436bf604e0c0db0
 
