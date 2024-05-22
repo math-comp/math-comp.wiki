@@ -16,7 +16,7 @@ Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris tim
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen (9:00-12:00 Paris time only)
-- ...
+- Ana Borges (from 10:00 Paris time)
 
 ### Meeting details:
 
@@ -51,6 +51,6 @@ The registration is **not mandatory**, but it would help us have more visibility
 - Cyril Cohen (10:00-12:00 then 13:00-17:00 Paris time)
 - Pierre Roux (10:00-12:00 then 13:30-17:00 Paris time)
 - Quentin Vermande (10:00-12:00 then 13:00-17:00 Paris time)
-- ...
+- Ana Borges
 
 
