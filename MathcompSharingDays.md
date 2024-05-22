@@ -16,6 +16,7 @@ Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris tim
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen (9:00-12:00 Paris time only)
+- ...
 
 ### Meeting details:
 
