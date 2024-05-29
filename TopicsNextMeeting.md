@@ -12,3 +12,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
+- When will the canonical structure hook be integrated into Coq?
