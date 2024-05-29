@@ -18,6 +18,7 @@ The registration is **not mandatory**, but it would help us have more visibility
 - Cyril Cohen (9:00-9:30 and 10:00-12:00 Paris time only)
 - Ana Borges (from 10:00 Paris time)
 - Reynald Affeldt (9:00-11:00, 14:30-17:00 Paris Time)
+- Quentin Vermande (9:00-12:00, 13:00-17:00 Paris Time)
 
 ### Meeting details:
 
