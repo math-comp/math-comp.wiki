@@ -7,7 +7,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # News
 
-- On [[April 24th, 2024 the first Mathcomp Sharing Day|https://github.com/math-comp/math-comp/wiki/MathcompSharingDays]]  will be held
+- On [[June 26th, 2024 the third Mathcomp Sharing Day|https://github.com/math-comp/math-comp/wiki/MathcompSharingDays]]  will be held
 
 # Getting Started
 
@@ -49,7 +49,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
   [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
 - To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 - Meetings take place every 2 weeks, on Wednesday 10AM (Paris Time, GMT+2).
-- Next fortnightly meetings are: **2024-05-29**, 2024-06-12, 2024-06-26, etc.
+- Next fortnightly meetings are: **2024-06-26**, **2024-07-10**, **2024-07-24**  etc.
 
 ### Previous Meetings (minutes)
 
