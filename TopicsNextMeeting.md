@@ -14,3 +14,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### Topics queue:
 
 * report on the HB sprint
+* [PR #1237](https://github.com/math-comp/math-comp/pull/1237) (Move the definitions of archimedean structures from ssrnum.v to archimedean.v) is almost ready.
+  * Nix CI is still broken in the overlay for Abel.
+  * Since archimedean.v depends on ssrint.v, we can consider changing the archimedean mixin to include the `floor` function instead of the `trunc` function.
