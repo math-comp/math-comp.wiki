@@ -4,7 +4,7 @@ In order to foster the community, mathcomp developers decided to organise regula
 Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
 
-## Third edition 2024-06-26
+## Fourth edition 2024-07-31
 
 ### Announcement:
 Not publicly announced yet.
@@ -15,12 +15,24 @@ Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris tim
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
-- Reynald Affeldt (trying to attend the full event but from Tokyo)
-- Pierre Roux
+- Cyril Cohen 10:00-12:00 then 14:00-17:00
 
-### Meeting details:
+### Meeting details
 Not publicly announced yet.
 
+## Third edition 2024-06-26
+
+### Announcement:
+Not publicly announced.
+
+### Mathcomp fortnightly meeting
+
+Our usual fortnightly MathComp will take place from 10:00 to 11:00(am) Paris time. Everyone is welcome to attend both events. People who plan to attend the sharing days but not the mathcomp meeting can have a breakout room created upon request. 
+
+### Participants
+The registration is **not mandatory**, but it would help us have more visibility on the event.
+- Reynald Affeldt (trying to attend the full event but from Tokyo)
+- Pierre Roux
 
 ## Second edition 2024-05-29
 
@@ -37,29 +49,6 @@ The registration is **not mandatory**, but it would help us have more visibility
 - Ana Borges (from 10:00 Paris time)
 - Reynald Affeldt (9:00-11:00, 14:30-17:00 Paris Time)
 - Quentin Vermande (9:00-12:00, 13:00-17:00 Paris Time)
-
-### Meeting details:
-
-Meeting link:
-https://inria.webex.com/inria/j.php?MTID=m1c6ce154625e0c55fe5bc2c43ed9c98f
-
-Meeting number:
-2742 691 5055
-
-Meeting password:
-5rMDDB2m6yh
-
-Join from a video or application
-Dial 27426915055@inria.webex.com
-You can also dial 62.109.219.4 and enter your meeting number.
-
-Join by phone
-+33-1-8514-8835 France Toll 2
-Access code: 27426915055
-
-Global call-in numbers
-https://inria.webex.com/inria/globalcallin.php?MTID=m738c5e729a168f589113b43c6750f1ab
-
 ## First edition 2024-04-24
 
 Announcement:
