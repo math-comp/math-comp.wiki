@@ -14,3 +14,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### Topics queue:
 
 - release?
+- Issue [#1208](https://github.com/math-comp/math-comp/issues/1208): `FalgType` has been renamed to `falgType` since MathComp 2.0, but there might be a reason that it was capitalized. Should we revert this renaming?
