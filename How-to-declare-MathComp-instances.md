@@ -36,84 +36,10 @@ Fail Check prime1 == prime2.
 
 There are two paths for declaring a type to be an `eqType`: by transferring, that is, connecting the type with another `eqType`; or by using a factory, and defining and proving the axioms of the theory of `eqType`s for your particular type.
 
-The recommended path for declaring an instance is by transferring. 
-
-### Declaring an instance by transferring
-
-In this setting there are three options to transfer the `eqType` declaration:
-1. by subtyping, if the type you want to declare is subtype of an `eqType`.
-2. by injection, if you can provide an injective encoding from `prime` to an `eqType`. 
-3. by providing an encoding and decoding functions, and prove they cancel or partially cancel each other, i.e. provide `code : prime -> T`, `decode : T -> prime`, or `pdecode : T -> option prime`, and prove `cancel code decode` or `pcancel code pdecode`.
-
-#### Transferring by subtyping.
-Since every `prime` is a `nat` satisfying more properties and `nat` is already an `eqType`,  we can transfer the equality by subtyping.
-
-```coq
-(* Declare that prime is subtype of nat by showing the fuction p *)
-HB.instance Definition _ := [isSub for p].
-
-(* Transfers the eqType from nat to prime by subtyping *)
-HB.instance Definition _ := [Equality of prime by <:].
-```
-
-We show below which are the explicit declarations happening under the hood. For understanding them you need to know how to declare an instance using a factory, which is explained at the end of the file. 
-
-```coq
-Lemma prime_rect : (forall K : prime -> Type,
-     (forall (x : nat) (Px : is_prime x), K {| p := x; p_prime := Px |}) ->
-     forall u : prime, K u).
-Proof. by move=> K kprime [] p pP; apply kprime. Qed.
-
-Lemma mkPrimeK : forall (x : nat) (Px : is_prime x), p {| p := x; p_prime := Px |} = x.
-Proof. by []. Qed.
-
-(* We declare primes to be a subtype of natural numbers using isSub factory *)
-HB.instance Definition _ := isSub.Build nat is_prime prime prime_rect mkPrimeK.
-
-(* Now we can declare prime an eqType. *)
-HB.instance Definition _ := Equality.copy prime (pcan_type valK).
-```
-
-#### Transferring by injection
-In this working example `nat` is a good candidate for the `eqType` transfer, but any `eqType` for which you can provide an injective function to it will work. We have to provide an injective function from `prime` to `nat`. We already have one. The function `p : prime -> nat`, which projects the underlying natural number from a prime is injective.
-
-```coq
-Lemma p_inj : injective p.
-Proof.
-move=> [p1 p1P] [p2 p2P] /= eqp.
-by subst; congr mkPrime; apply eq_irrelevance.
-Qed.
-
-(* Now we can declare prime an eqType. *)
-HB.instance Definition _ := Equality.copy prime (inj_type p_inj).
-```
-
-#### Transferring by code decode
-For transferring by encoding and decoding we have to provide two functions. 
-The target type will be again the natural numbers. 
-We define `p` as the encoding, and for the decoding we define a function which checks whether the input satisfy the primality test. Then, we prove they partially cancel each other.
-
-```coq
-Definition code_prime := p.
-
-Definition pdecode_prime n : option prime :=
-  if insub n : {? x | is_prime x} is Some ss then
-    Some (mkPrime _ (valP ss))
-  else None.
-
-Lemma code_decodeK : pcancel code_prime pdecode_prime.
-Proof.
-move=> [n nP] /=.
-rewrite /pdecode_prime.
-case: (insubP _ _) => [p pP ps |]; last by rewrite nP.
-by congr Some; subst; congr mkPrime; apply: eq_irrelevance.
-Qed.
-
-HB.instance Definition _ := Equality.copy prime (pcan_type code_decodeK).
-
-```
-
-### Declaring an instance using a factory.
+The recommended path for declaring an instance is by transferring, but we start using factories since: 
+1. It is not always possible to transfer.
+2. Factories are more pedestrian.
+### Declaring an instance using a factory
 We now describe the general process to declare a MathComp instance using a factory.
 The overview follows the following three steps: 
 
@@ -159,9 +85,12 @@ Definition eqb_prime (p1 p2 : prime) :=
   end.
 ```
 
- Now we have to prove the equality axiom holds for `eqb_prime`.
+ Now we have to prove the equality axiom holds for `eqb_prime`. We need to proof that `eqb_prime` is correct, i.e. `forall x y : prime, eqb_prime x y -> x = y`, and that it is complete, i.e. `forall x y : prime, x = y -> eqb_prime`. 
+ Proving completeness is straightforward. 
+ For proving correctness, the key ingredient lies on `eq_irrelevance : forall [T : eqType] [x y : T] (e1 e2 : x = y), e1 = e2`. The lemma says that equality proofs are equal for terms of `eqType`. Since `bool` is an `eqType`, we use it to prove `p1P` and `p2P` are equal.
+ 
 ```
-Lemma eqP : Equality.axiom eqb_prime.
+Lemma prime_eqDec : Equality.axiom eqb_prime.
 Proof.
   move=> [p1 p1P] [p2 p2P]; apply (iffP idP).
   + by move=> /eqP eqp; subst; congr mkPrime; apply eq_irrelevance.
@@ -171,6 +100,86 @@ Qed.
 
 Finally, we can declare `prime` an `eqType`.
 ```
-HB.instance Definition _ := hasDecEq.Build prime eqP.
+HB.instance Definition _ := hasDecEq.Build prime prime_eqDec.
+```
+
+### Declaring an instance by transferring
+
+In this setting there are three options to transfer the `eqType` declaration:
+1. by injection, if you can provide an injective encoding from `prime` to an `eqType`. 
+2. by subtyping, if the type you want to declare is subtype of an `eqType`.
+3. by providing an encoding and decoding functions, and prove they cancel or partially cancel each other, i.e. provide `code : prime -> T`, `decode : T -> prime`, or `pdecode : T -> option prime`, and prove `cancel code decode` or `pcancel code pdecode`.
+
+#### Transferring by injection
+In this working example `nat` is a good candidate for the `eqType` transfer, but any `eqType` for which you can provide an injective function to it will work. We have to provide an injective function from `prime` to `nat`. We already have one. The function `p : prime -> nat`, which projects the underlying natural number from a prime is injective.
+
+```coq
+Lemma p_inj : injective p.
+Proof.
+move=> [p1 p1P] [p2 p2P] /= eqp.
+by subst; congr mkPrime; apply eq_irrelevance.
+Qed.
+
+(* Now we can declare prime an eqType. *)
+HB.instance Definition _ := Equality.copy prime (inj_type p_inj).
+```
+
+#### Transferring by subtyping.
+For boolean sigma types, as `prime`, the lemma required for injection is already proved given the projection and can be accessed by declaring the type as a subtype. 
+Since every `prime` is a `nat` satisfying more properties and `nat` is already an `eqType`,  we can declare `prime` as subtype of `nat` using `isSub`.
+
+```coq
+(* Declare that prime is subtype of nat by showing the fuction p *)
+HB.instance Definition _ := [isSub for p].
+
+(* Transfers the eqType from nat to prime by subtyping *)
+HB.instance Definition _ := [Equality of prime by <:].
+```
+
+We show below which are the explicit declarations happening under the hood. 
+
+```coq
+Lemma prime_rect : (forall K : prime -> Type,
+     (forall (x : nat) (Px : is_prime x), K {| p := x; p_prime := Px |}) ->
+     forall u : prime, K u).
+Proof. by move=> K kprime [] p pP; apply kprime. Qed.
+
+Lemma mkPrimeK : forall (x : nat) (Px : is_prime x), p {| p := x; p_prime := Px |} = x.
+Proof. by []. Qed.
+
+(* We declare primes to be a subtype of natural numbers using isSub factory *)
+HB.instance Definition _ := isSub.Build nat is_prime prime prime_rect mkPrimeK.
+
+(* Now we can declare prime an eqType. *)
+HB.instance Definition _ := Equality.copy prime (pcan_type valK).
+```
+
+#### Transferring by code decode
+When the type in question is not a boolean sigma type `isSub` cannot be used.
+However, we can declare the instance by providing a more generic encoding system.
+This system requires the definition of encoding and decoding functions to an `eqType`.
+We will again use the natural numbers as the target type.
+For the encoding we use `p`. For the decoding, we define a function which checks whether the input satisfy the primality test. Then, we prove they partially cancel each other.
+
+```coq
+Definition code_prime : prime -> nat := p.
+
+Definition pdecode_prime (n : nat) : option prime :=
+  if insub n : {? x | is_prime x} is Some ss then
+    Some (mkPrime _ (valP ss))
+  else None.
+
+Lemma code_decodeK : pcancel code_prime pdecode_prime.
+Proof.
+move=> [n nP] /=.
+rewrite /pdecode_prime.
+case: (insubP _ _) => [p pP ps |]; last by rewrite nP.
+by congr Some; subst; congr mkPrime; apply: eq_irrelevance.
+Qed.
+```
+
+Now we can declare prime an eqType. 
+```coq
+HB.instance Definition _ := Equality.copy prime (pcan_type code_decodeK).
 ```
 
