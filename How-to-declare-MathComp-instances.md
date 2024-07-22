@@ -85,9 +85,9 @@ Definition eqb_prime (p1 p2 : prime) :=
   end.
 ```
 
- Now we have to prove the equality axiom holds for `eqb_prime`. We need to proof that `eqb_prime` is correct, i.e. `forall x y : prime, eqb_prime x y -> x = y`, and that it is complete, i.e. `forall x y : prime, x = y -> eqb_prime`. 
+ Now we have to prove the equality axiom holds for `eqb_prime`. We need to prove that `eqb_prime` is correct, i.e. `forall x y : prime, eqb_prime x y -> x = y`, and that it is complete, i.e. `forall x y : prime, x = y -> eqb_prime`. 
  Proving completeness is straightforward. 
- For proving correctness, the key ingredient lies in `eq_irrelevance : forall [T : eqType] [x y : T] (e1 e2 : x = y), e1 = e2`. The lemma says that equality proofs are equal for terms of `eqType`. Since `bool` is an `eqType`, we use it to prove `p1P` and `p2P` are equal.
+ For proving correctness, the key ingredient lies in `eq_irrelevance : forall [T : eqType] [x y : T] (e1 e2 : x = y), e1 = e2`. The lemma says that equality proofs are equal for terms that are `eqType`s. Since `bool` is an `eqType`, we use `eq_irrelevance` to prove that `p1P` and `p2P` are equal.
  
 ```
 Lemma prime_eqDec : Equality.axiom eqb_prime.
@@ -106,9 +106,9 @@ HB.instance Definition _ := hasDecEq.Build prime prime_eqDec.
 ### Declaring an instance by transferring
 
 In this setting, there are three options to transfer the `eqType` declaration:
-1. by injection, if you can provide an injective encoding from `prime` to an `eqType`. 
-2. by subtyping, if the type you want to declare is subtype of an `eqType`.
-3. by providing an encoding and decoding functions, and prove they cancel or partially cancel each other, i.e. provide `code : prime -> T`, `decode : T -> prime`, or `pdecode : T -> option prime`, and prove `cancel code decode` or `pcancel code pdecode`.
+1. By injection, if you can provide an injective encoding from `prime` to an `eqType`. 
+2. By subtyping, if the type you want to declare is subtype of an `eqType`.
+3. By providing an encoding and decoding functions, and prove they cancel or partially cancel each other, i.e. provide `code : prime -> T`, `decode : T -> prime`, or `pdecode : T -> option prime`, and prove `cancel code decode` or `pcancel code pdecode`.
 
 #### Transferring by injection
 In this working example, `nat` is a good candidate for the `eqType` transfer, but any `eqType` for which you can provide an injective function to it will work. We have to provide an injective function from `prime` to `nat`. We already have one. The function `p : prime -> nat`, which projects the underlying natural number from a prime, is injective.
