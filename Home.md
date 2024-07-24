@@ -54,6 +54,7 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 ### Previous Meetings (minutes)
 
 The meetings were online unless specified otherwise.
+- [[July 24th, 2024 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-07-24]]
 - [[July 10th, 2024 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-07-10]]
 - [[May 15th, 2024 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-05-15]]
 - [[April 3rd, 2024 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-04-03]]
