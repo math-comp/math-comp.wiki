@@ -9,7 +9,7 @@ Installation:
 We first propose a working example, then we show the different ways to declare it an `eqType`. 
 We cover the declaration by transferring and by using factories.
 
-## Working example
+# Working example
 As a working example, we define the prime numbers as natural numbers satisfying a primality test. 
 Next, we show the different options for declaring it an `eqType`. 
 
@@ -39,7 +39,8 @@ There are two paths for declaring a type to be an `eqType`: by transferring, tha
 The recommended path for declaring an instance is by transferring, but we start using factories since: 
 1. It is not always possible to transfer.
 2. Factories are more pedestrian.
-### Declaring an instance using a factory
+
+## Declaring an instance using a factory
 We now describe the general process to declare a MathComp instance using a factory.
 The overview follows these three steps: 
 
@@ -47,7 +48,7 @@ The overview follows these three steps:
 2. Check the arguments for the factories.
 3. Choose one of the factories, implement the arguments, and call `HB` using the factory and the arguments.
 
-#### Discovering available factories
+### Discovering available factories
 
 The command `HB.how T` enumerates the available factories for `T`.
 ```coq
@@ -57,7 +58,7 @@ HB.howto eqType.
 ```
 The output says we have one factory to declare instances of `eqType`: `hasDecEq`. 
 
-#### Checking the arguments for the factories
+### Checking the arguments for the factories
 We can discover the arguments of the factory using the command `HB.about F.Build`, where `F` is the name of the factory.
 
 ```
@@ -74,7 +75,7 @@ HB.about hasDecEq.Build.
 
 The output says that to build an `eqType` using `hasDecEq`, we have to provide a type `T`, an equality operator `eq_op: T -> T -> bool`, and a proof of `Equality axiom (T:=T) eq_op`.
 
-#### Implementing the arguments and build the instance
+### Implementing the arguments and build the instance
 It suffices to implement the arguments from the factory and then use them to declare the instance of `eqType`.
 
 For testing whether two primes are equal, we check that the underlying natural numbers are equal. 
@@ -103,15 +104,18 @@ Finally, we can declare `prime` an `eqType`.
 HB.instance Definition _ := hasDecEq.Build prime prime_eqDec.
 ```
 
-### Declaring an instance by transferring
+## Declaring an instance by transferring
 
 In this setting, there are three options to transfer the `eqType` declaration:
 1. By injection, if you can provide an injective encoding from `prime` to an `eqType`. 
 2. By subtyping, if the type you want to declare is subtype of an `eqType`.
 3. By providing an encoding and decoding functions, and prove they cancel or partially cancel each other, i.e. provide `code : prime -> T`, `decode : T -> prime`, or `pdecode : T -> option prime`, and prove `cancel code decode` or `pcancel code pdecode`.
 
-#### Transferring by injection
+### Transferring by injection
 In this working example, `nat` is a good candidate for the `eqType` transfer, but any `eqType` for which you can provide an injective function to it will work. We have to provide an injective function from `prime` to `nat`. We already have one. The function `p : prime -> nat`, which projects the underlying natural number from a prime, is injective.
+
+> [!IMPORTANT]  
+> This method only applies for declaring instances of `eqType`.
 
 ```coq
 Lemma p_inj : injective p.
@@ -124,7 +128,7 @@ Qed.
 HB.instance Definition _ := Equality.copy prime (inj_type p_inj).
 ```
 
-#### Transferring by subtyping.
+### Transferring by subtyping.
 For boolean sigma types, like `prime`, the lemma required for injection is already proved given the projection. This lemma can be accessed by declaring the type as a subtype. 
 Since every `prime` is a `nat` satisfying more properties and `nat` is already an `eqType`,  we can declare `prime` as subtype of `nat` using `isSub`.
 
@@ -154,12 +158,16 @@ HB.instance Definition _ := isSub.Build nat is_prime prime prime_rect mkPrimeK.
 HB.instance Definition _ := Equality.copy prime (pcan_type valK).
 ```
 
-#### Transferring by code decode
+### Transferring by code decode
 When the type in question is not a boolean sigma type, `isSub` cannot be used.
 However, we can declare the instance by providing a more generic encoding system.
 This system requires the definition of encoding and decoding functions to an `eqType`.
 We will again use the natural numbers as the target type.
 For the encoding, we use `p`. For the decoding, we define a function which checks whether the input satisfies the primality test. Then, we prove they partially cancel each other.
+
+> [!IMPORTANT]  
+> This method only applies for declaring instances of `eqType`, `countType`, `choiceType` and `finType`.
+
 
 ```coq
 Definition code_prime : prime -> nat := p.
