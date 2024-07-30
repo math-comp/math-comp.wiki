@@ -12,6 +12,7 @@ Not publicly announced yet.
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen 10:00-12:00 then 14:00-17:00
+- Kazuhiko Sakaguchi 10:00-12:00 then 13:30-15:00
 
 ### Meeting details
 Not publicly announced yet.
