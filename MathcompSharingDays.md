@@ -13,9 +13,10 @@ Not publicly announced yet.
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen 10:00-12:00 then 14:00-17:00
 - Kazuhiko Sakaguchi 10:00-12:00 then 13:30-15:00
+- Quentin Vermande 10:00-12:00 then 13:30-17:00
 
 ### Meeting details
-Not publicly announced yet.
+The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
 
 ## Third edition 2024-06-26
 
