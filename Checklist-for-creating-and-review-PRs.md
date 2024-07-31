@@ -50,4 +50,17 @@ Ideally, each PR should have an assignee in charge of finding reviewers.
  
 ## Advanced topics
 
+### Efficient handling of PR
+
 Efficiency concerns may arise when manipulating more than one pull request on a single machine, in which case it might be worth using git's worktrees and nix-shell to save disk space and compilation time. [This tutorial](https://github.com/math-comp/math-comp/wiki/Creating-and-editing-PRs-efficiently) explains a workflow using these tools.
+
+### Making benches:
+
+[Example from @pi8027](https://github.com/math-comp/math-comp/pull/1125#issuecomment-2260493121)
+```bash
+make -C mathcomp Makefile.coq
+TIMING=before make -C mathcomp -f Makefile.coq make-pretty-timed-before 
+git reset --hard ...
+touch **/*.v
+TIMING=after make -C mathcomp -f Makefile.coq make-pretty-timed-after 
+```
