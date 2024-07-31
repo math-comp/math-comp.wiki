@@ -7,7 +7,7 @@ The purpose of these days is to enhance the Mathematical Components in various w
 ## Fourth edition 2024-07-31
 
 ### Announcement:
-Not publicly announced yet.
+Announced [on Zulip](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Mathcomp.20sharing.20day.20on.20July.2031.2C.202024/near/455307667).
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
