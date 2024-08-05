@@ -56,11 +56,15 @@ Efficiency concerns may arise when manipulating more than one pull request on a 
 
 ### Making benches:
 
-[Example from @pi8027](https://github.com/math-comp/math-comp/pull/1125#issuecomment-2260493121)
+To do per-file and per-line performance comparisons between the `master` branch and your PR (say, `<your-branch>` branch) at the same time, try the following bash script.
+
 ```bash
+shopt -s globstar # not needed in zsh
+git reset --hard master
+make -C mathcomp clean
 make -C mathcomp Makefile.coq
-TIMING=before make -C mathcomp -f Makefile.coq make-pretty-timed-before 
-git reset --hard ...
+TIMING=before make -C mathcomp -f Makefile.coq make-pretty-timed-before
+git reset --hard <your-branch>
 touch **/*.v
-TIMING=after make -C mathcomp -f Makefile.coq make-pretty-timed-after 
+TIMING=after make -C mathcomp -f Makefile.coq make-pretty-timed-after
 ```
