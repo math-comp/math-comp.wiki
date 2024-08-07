@@ -4,7 +4,8 @@ In order to foster the community, mathcomp developers decided to organise regula
 Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
 
-## Fifth edition 2024-09-25
+<!--
+## Sixth edition 2024-09-25
 
 ### Announcement:
 TBA.
@@ -12,6 +13,18 @@ TBA.
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Cyril Cohen 10:00-12:00 then 14:00-17:00
+
+### Meeting details
+The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
+-->
+## Fifth edition 2024-08-28
+
+### Announcement:
+TBA.
+
+### Participants
+The registration is **not mandatory**, but it would help us have more visibility on the event.
+- Quentin Vermande 10:00-12:00 then 13:00-17:00
 
 ### Meeting details
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
