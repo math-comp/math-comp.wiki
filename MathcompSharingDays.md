@@ -26,6 +26,7 @@ TBA.
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 - Quentin Vermande 10:00-12:00 then 13:00-17:00
 - Reynald Affeldt 09:00-12:00 then 13:00-16:00
+- Kazuhiko Sakaguchi 10:00-12:00 then 14:00-18:00
 
 ### Meeting details
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
