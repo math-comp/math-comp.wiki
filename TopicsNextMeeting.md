@@ -12,3 +12,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
+
+- [#1127](https://github.com/math-comp/math-comp/issues/1127): The starting point of the issue is the incoherence of the implicit status of lemmas. `Set Maximal Implicit Insertion` makes the maximal implicit default. However, it makes the binders hidden behind some constants like `cancel` and `antisymmetric` maximally inserted too, which is too aggressive since it makes it difficult to pass such a lemma to another lemma such as `canLR`. Therefore, we probably need a new flag or option that makes an implicit argument maximally inserted iff the corresponding binder is visible in the type of the constant without any reduction.
+- Release?
