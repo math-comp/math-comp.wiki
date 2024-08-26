@@ -8,7 +8,7 @@ The purpose of these days is to enhance the Mathematical Components in various w
 ## Sixth edition 2024-09-25
 
 ### Announcement:
-Announced [on Zulip](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Mathcomp.20sharing.20day.20on.20August.2028.2C.202024/near/465156291)
+TBA.
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
@@ -20,7 +20,7 @@ The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
 ## Fifth edition 2024-08-28
 
 ### Announcement:
-TBA.
+Announced [on Zulip](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Mathcomp.20sharing.20day.20on.20August.2028.2C.202024/near/465156291).
 
 ### Participants
 The registration is **not mandatory**, but it would help us have more visibility on the event.
