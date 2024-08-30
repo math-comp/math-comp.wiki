@@ -17,4 +17,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 - Release?
 - Uniformize `natmul` and `expgn` (cf. [#1256](https://github.com/math-comp/math-comp/pull/1256#discussion_r1734782122)).
 - (Thomas Lamiaux) disccus the documentation of ssreflect and mathcomp linked to the Platform Docs project
-- Mixin names, algebra notations and group/ring/extended... scopes (see [#1256]https://github.com/math-comp/math-comp/pull/1256#discussion_r1736094750)).
+- Mixin names, algebra notations and group/ring/extended... scopes (see [#1256](https://github.com/math-comp/math-comp/pull/1256#discussion_r1736094750)).
