@@ -4,7 +4,6 @@ In order to foster the community, mathcomp developers decided to organise regula
 Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
 
-<!--
 ## Sixth edition 2024-09-25
 
 ### Announcement:
@@ -16,7 +15,7 @@ The registration is **not mandatory**, but it would help us have more visibility
 
 ### Meeting details
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
--->
+
 ## Fifth edition 2024-08-28
 
 ### Announcement:
