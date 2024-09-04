@@ -15,3 +15,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - Release?
 - (Thomas Lamiaux) disccus the documentation of ssreflect and mathcomp linked to the Platform Docs project
+  (sorry for missing it las time, I have confused the date of the meetings with the one of the mathcomp day)
