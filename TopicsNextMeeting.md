@@ -20,3 +20,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
     - [#1256](https://github.com/math-comp/math-comp/pull/1256#discussion_r1734782122) : Uniformize `natmul` and `expgn`.
     - [#1256](https://github.com/math-comp/math-comp/pull/1256#discussion_r1736094750) : Mixin names, algebra notations and group/ring/extended... scopes.
     - [#1256](https://github.com/math-comp/math-comp/pull/1256#discussion_r1734785355) : algebraic structures, `choiceType` and function types.
+    - [#1256](https://github.com/math-comp/math-comp/pull/1256#issuecomment-2317236762) : may we remove the GRing module in `ssralg.v`.
