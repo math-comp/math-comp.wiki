@@ -21,4 +21,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + The addition of new parameters (e.g., ring morphism) to the `Linear` structure seems unnecessary: https://github.com/math-comp/math-comp/pull/1125#discussion_r1752177930
 
     So I removed them: https://github.com/math-comp/math-comp/pull/1125/commits/c326bc2c54ab959ed4c3f0519b715967643f99bf
-- (Kazuhiko) Declaring the join instances for morphism structures in both directions seems super useful. Should we consider doing it automatically in HB? https://github.com/math-comp/math-comp/pull/1256#discussion_r1763317402 https://github.com/math-comp/math-comp/pull/1125#discussion_r1761203652
+- (Kazuhiko) Declaring the join instances for morphism structures in both directions seems super useful and may allow us to remove the duplications of morphism lemmas, e.g., `rmorphD := raddfD`. Should we consider doing it automatically in HB? https://github.com/math-comp/math-comp/pull/1256#discussion_r1763317402 https://github.com/math-comp/math-comp/pull/1125#discussion_r1761203652
