@@ -8,7 +8,7 @@ The purpose of these days is to enhance the Mathematical Components in various w
 
 ### Announcement:
 
-Announced on [Zulip](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Mathcomp.20sharing.20day.20on.20August.2028.2C.202024/near/465156291) and [Discourse](https://coq.discourse.group/t/sixth-mathcomp-sharing-day/2430).
+Announced on [Zulip](https://coq.zulipchat.com/#narrow/stream/237664-math-comp-users/topic/Mathcomp.20sharing.20day.20on.20September.2025.2C.202024/near/471238925) and [Discourse](https://coq.discourse.group/t/sixth-mathcomp-sharing-day/2430).
 
 > Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our sixth ["Mathcomp sharing day"](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On September 25th 2024, from 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
