@@ -14,3 +14,13 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### Topics queue:
 
 - News from the next release.
+- There is an annoying inconsistency between the `semi_additive` and `multiplicative` axioms (ie. neutral first or last):
+```
+Definition semi_additive (U V : nmodType) (f : U -> V) : Prop :=
+  (f 0 = 0) * {morph f : x y / x + y}.
+
+Definition multiplicative (R S : semiRingType) (f : R -> S) : Prop :=
+  {morph f : x y / x * y}%R * (f 1 = 1).
+```
+Should it be fixed or not ? if yes, how to take care of backward compat. See
+https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Additive.20.2F.20Multiplicative.20mixins.20consistency
