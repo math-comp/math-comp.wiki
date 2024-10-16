@@ -50,7 +50,7 @@ The overview follows these three steps:
 
 ### Discovering available factories
 
-The command `HB.how T` enumerates the available factories for `T`.
+The command `HB.howto T` enumerates the available factories for `T`.
 ```coq
 HB.howto eqType.
 (* HB: solutions (use 'HB.about F.Build' to see the arguments of each factory F): *)
