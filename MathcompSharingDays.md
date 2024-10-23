@@ -17,6 +17,7 @@ The registration is **not mandatory**, but it would help us have more visibility
 
 - Reynald Affeldt 09:00-12:00 then 14:00-17:00 (tentative)
 - Quentin Vermande 09:00-11:45 then 13:00-17:00
+- Florent Hivert - Not sure of the schedule - I'll be in visit in Nantes.
 
 ### Meeting details
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
