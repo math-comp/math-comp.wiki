@@ -8,7 +8,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### 2024-10-30 meeting:
 
-- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
