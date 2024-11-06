@@ -15,7 +15,7 @@ Current model:
 
 ## Steps
 - (optional but recommended) set up commit/tag GPG signing following instructions at https://help.github.com/en/articles/managing-commit-signature-verification
-- milestone faithful: look for [issues and PR with no milestone](https://github.com/math-comp/math-comp/pulls?utf8=%E2%9C%93&q=no%3Amilestone) that should belong to the current release, and give it the right milestone.
+- milestone faithful: look for [issues and PR with no milestone](https://github.com/math-comp/math-comp/pulls?q=no%3Amilestone+is%3Aopen+draft%3Afalse) that should belong to the current release, and give it the right milestone.
 - milestone full: check if all issues/PR in https://github.com/math-comp/math-comp/milestones are fixed/merged
   (eventually change the milestone of not-fixed/not-merged items)
 - send email to mathcomp-dev@inria.fr telling your colleagues to please don't merge until further notice.  Proposed text for this email:
