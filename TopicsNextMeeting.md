@@ -38,4 +38,5 @@ https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Additive.20
 
 * github rights / teams ( https://github.com/orgs/math-comp/teams )
  
+### Feedback on experiments with category for multivariate polynomials
 
