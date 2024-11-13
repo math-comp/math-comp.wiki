@@ -4,6 +4,13 @@ In order to foster the community, mathcomp developers decided to organise regula
 Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
 
+## Eigth edition 2024-11-27
+
+### Participants
+The registration is **not mandatory**, but it would help us have more visibility on the event.
+
+- Cyril Cohen 9:30-12:00 then 15:30-17:00
+
 ## Seventh edition 2024-10-30
 
 ### Announcement:
