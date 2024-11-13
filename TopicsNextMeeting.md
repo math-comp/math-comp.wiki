@@ -32,7 +32,7 @@ https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Additive.20
   I personally think that two releases is too short, in particular,
   if the rhythm accelerates.
   Could we make the following clearer?
-  - Do we want the disappearance to be set in terms of time of releases?
+  - Do we want the disappearance to be set in terms of time or releases?
   - Will deprecated names necessarily disappear or is it just a possibility?
   - Shouldn't we advertise this policy a bit more clearly? (where?)
 
