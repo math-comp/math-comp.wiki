@@ -4,7 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 [[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
-**Announcement: [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) on October 30th 2024.**
+**Announcement: [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) on November 27th 2024.**
 
 ### 2024-11-13 meeting:
 
