@@ -4,13 +4,13 @@ In order to foster the community, mathcomp developers decided to organise regula
 Every last Wednesday of each month.
 The purpose of these days is to enhance the Mathematical Components in various ways.
 
-## Eigth edition 2024-11-27
+## Eighth edition 2024-11-27
 
 ### Announcement:
 
 To be announced on Zulip and Discourse.
 
-> Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our seventh ["Mathcomp sharing day"](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On November 27th 2024, from 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
+> Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our eighth ["Mathcomp sharing day"](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On November 27th 2024, from 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
 ### Participants
 
@@ -18,6 +18,9 @@ The registration is **not mandatory**, but it would help us have more visibility
 
 - Cyril Cohen 9:30-12:00 then 15:30-17:00
 - Quentin Vermande 9:00-12:00 then 13:00-17:00
+
+### Meeting details
+The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
 
 ## Seventh edition 2024-10-30
 
