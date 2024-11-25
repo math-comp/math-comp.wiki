@@ -40,3 +40,7 @@ https://coq.zulipchat.com/#narrow/stream/237665-math-comp-devs/topic/Additive.20
  
 ### Feedback on experiments with category for multivariate polynomials
 
+* Future of #1125, #1169 and #1256
+* Best name for non-trivial rings
+* Dependent `eq_fun`
+
