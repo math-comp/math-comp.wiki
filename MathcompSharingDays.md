@@ -8,7 +8,7 @@ The purpose of these days is to enhance the Mathematical Components in various w
 
 ### Announcement:
 
-To be announced on Zulip and Discourse.
+Announced on Zulip and Discourse.
 
 > Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our eighth ["Mathcomp sharing day"](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On November 27th 2024, from 9am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
