@@ -17,7 +17,7 @@ Announced on Zulip and Discourse.
 The registration is **not mandatory**, but it would help us have more visibility on the event.
 
 - Cyril Cohen 9:30-11:50 then 15:30-17:00
-- Quentin Vermande 9:00-12:00 then 13:00-17:00
+- Quentin Vermande 9:00-11:50 then 13:00-17:00
 - Yves Bertot 9:00-12:00 then 13:00-17:00
 
 ### Meeting details
