@@ -18,7 +18,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * Feedback on experiments with category for multivariate polynomials
 * Future of [#1125](https://github.com/math-comp/math-comp/pull/1125), [#1169](https://github.com/math-comp/math-comp/pull/1125) and [#1256](https://github.com/math-comp/math-comp/pull/1256)
 * Best name for non-trivial rings
-* Dependent `eq_fun`
+* Dependent `eqfun`
 
 
 
