@@ -112,7 +112,7 @@ Current model:
 - send the same contents to the topic `v${version} release` in the stream #math-comp-devs
 
 ## Opam packages
-- Start with setting the version name VOP="x.yy.z"
+- Start with setting the version name `VOP="x.yy.z"`
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
 - run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
   + note that this tool takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
