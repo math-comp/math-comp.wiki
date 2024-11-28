@@ -112,20 +112,21 @@ Current model:
 - send the same contents to the topic `v${version} release` in the stream #math-comp-devs
 
 ## Opam packages
+- Start with setting the version name VOP="x.yy.z"
 - in your math-comp git directory, run `git pull --tags` to synchronize the information about the freshly made release
 - run `bash etc/utils/packager 1.8.0` from the root of the mathcomp repository that generates `./opam/released/` 
   + note that this tool takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
   + if the opam files were changed after the release, you can run `bash etc/utils/packager` with an extra argument (or use option `--help`).
-    E.g. you can run `bash etc/utils/packager 1.8.0 master` if the updated opam files are in your master branch.
+    E.g. you can run `bash etc/utils/packager ${VOP} master` if the updated opam files are in your master branch.
 - make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
 - `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
-- `git remote add USERNAME git@github.com:USERNAME/opam-coq-archive.git`
+- `git remote add ${USERNAME} git@github.com:${USERNAME}/opam-coq-archive.git`
 - `git checkout master && git pull origin master` (if you use an old existing copy of the repository instead of the previous line)
-- `git checkout -b mathcomp-1.8.0` 
+- `git checkout -b mathcomp-${VOP}` 
 - `cp -r ~/work/math-comp/opam/released/packages released/`
 - `git add released && git commit -m 'update mathcomp packages'`
-- `git push USERNAME mathcomp-1.8.0` (then follow the link printed by git in order to open the pull request)
-- in the pull request description, one can use `ci-skip: coq-mathcomp-ssreflect.1.19.0 coq-mathcomp-fingroup.1.19.0 coq-mathcomp-algebra.1.19.0 coq-mathcomp-solvable.1.19.0 coq-mathcomp-field.1.19.0` to avoid having the CI compile each package multiple times (thanks Karl Palmskog for the trick, be careful to update all the version numbers, it won't work if the version numbers are not right first time)
+- `git push ${USERNAME} mathcomp-${VOP}` (then follow the link printed by git in order to open the pull request)
+- in the pull request description, one can use `ci-skip: coq-mathcomp-ssreflect.${VOP} coq-mathcomp-fingroup.${VOP} coq-mathcomp-algebra.1.19.0 coq-mathcomp-solvable.${VOP} coq-mathcomp-field.${VOP}` to avoid having the CI compile each package multiple times (thanks Karl Palmskog for the trick, be careful to update all the version numbers, it won't work if the version numbers are not right first time)
 
 ## Advertise the release
 - in your math-comp git directory, run `git fetch --tags` to synchronize the information about the freshly made release
