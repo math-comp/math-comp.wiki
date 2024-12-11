@@ -7,8 +7,6 @@ The present wiki is devoted to the tips and tricks that help installing and usin
 
 # News
 
-- On [[November 27, 2024 the 8th Mathcomp Sharing Day|https://github.com/math-comp/math-comp/wiki/MathcompSharingDays]] will be held
-
 # Getting Started
 
 - [[Homepage|https://math-comp.github.io/]]
