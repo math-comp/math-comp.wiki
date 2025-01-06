@@ -4,7 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 [[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
 
-**Announcement: [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) on December 11th 2024.**
+**Announcement: [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) on January 29th 2025.**
 
 ### 2024-01-08 meeting:
 
@@ -13,9 +13,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ### Topics queue:
 
-* a new numnmodType structure (nmodType with a porder compatible with the addition, would be useful for extended reals in analysis and particularly for interval_inference)
-* retrospective on last release
 * discuss eligibility to mathcomp namespace and checks to be perform (in particular to avoid  issue https://github.com/math-comp/analysis/issues/1425 in the future)
-
+* short summary about release 2.3.0 in opam and nix
+* getting rid of the Stdlib dependency (particularly in elpi)
 
 
