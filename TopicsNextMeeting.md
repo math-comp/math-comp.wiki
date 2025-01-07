@@ -17,5 +17,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * short summary about release 2.3.0 in opam and nix
 * getting rid of the Stdlib dependency (particularly in elpi)
 * math-comp vs mathcomp discrepancy https://coq.zulipchat.com/#narrow/channel/237665-math-comp-devs/topic/math-comp.20vs.20mathcomp/near/492121647
+* technical options to add latex rendering to mathcomp now
 
 
