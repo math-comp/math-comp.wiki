@@ -14,6 +14,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### Topics queue:
 
 * getting rid of the Stdlib dependency (particularly in elpi)
-* discuss eligibility to mathcomp namespace and checks to be perform (in particular to avoid  issue https://github.com/math-comp/analysis/issues/1425 in the future)
 * math-comp vs mathcomp discrepancy https://coq.zulipchat.com/#narrow/channel/237665-math-comp-devs/topic/math-comp.20vs.20mathcomp/near/492121647
 * technical options to add latex rendering to mathcomp now
