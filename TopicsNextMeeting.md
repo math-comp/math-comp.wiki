@@ -16,3 +16,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * getting rid of the Stdlib dependency (particularly in elpi, prototype: https://github.com/proux01/coq-elpi/commits/split-stdlib/ )
 * math-comp vs mathcomp discrepancy https://coq.zulipchat.com/#narrow/channel/237665-math-comp-devs/topic/math-comp.20vs.20mathcomp/near/492121647
 * technical options to add latex rendering to mathcomp now
+
+* [2025-02-12]: any MathComp-related paper spotted at POPL/CPP/CoqPL 2025? (this is to report on the website)
+
