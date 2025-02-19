@@ -6,12 +6,12 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 **Announcement: [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) on January 29th 2025.**
 
-### 2024-02-05 meeting:
+### 2024-03-05 meeting:
 
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: ? (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
-* [2025-02-12]: any MathComp-related paper spotted at POPL/CPP/CoqPL 2025? (this is to report on the website)
+* any MathComp-related paper spotted at POPL/CPP/CoqPL 2025? (this is to report on the website)
 
