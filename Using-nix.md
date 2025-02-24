@@ -18,6 +18,8 @@
     ```
     The `--no-daemon` option is for a single-user installation. (See the [nix install manual](https://nixos.org/download.html#nix-install-linux) for alternatives.)
 
+    NB: As of 2025-02-24, it looks like the `--no-daemon` option is not supported on Darwin/MacOS anymore.
+
     You should run this under your usual user account, not as root. The script will invoke `sudo` as needed. See [Troubleshooting](#error-when-installing-nix) in case of error.
 
     For other configurations (in particular if multiple users share the machine) or for nix uninstallation, go to the
