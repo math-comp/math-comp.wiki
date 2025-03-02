@@ -14,4 +14,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### Topics queue:
 
 * any MathComp-related paper spotted at POPL/CPP/CoqPL 2025? (this is to report on the website)
-
+* droping 8.19? [#1354](https://github.com/math-comp/math-comp/pull/1354)
