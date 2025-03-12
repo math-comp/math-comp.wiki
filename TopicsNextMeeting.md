@@ -15,3 +15,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 * any MathComp-related paper spotted at POPL/CPP/CoqPL 2025? (this is to report on the website)
 * droping 8.19? [#1354](https://github.com/math-comp/math-comp/pull/1354)
+* Using `deprecated.use` directive to make good use of vscode quickfixes.
