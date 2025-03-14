@@ -19,3 +19,4 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 * release ?
 * and merge long standing large PRs [#1256](https://github.com/math-comp/math-comp/pull/1256) [#1169](https://github.com/math-comp/math-comp/pull/1169) [#1125](https://github.com/math-comp/math-comp/pull/1125)
 * basic lemmas about trunc/floor/ceil [#1359](https://github.com/math-comp/math-comp/pull/1359)
+* naming of closure predicates (e.g. `addr_closed` vs. `nmod_closed`)
