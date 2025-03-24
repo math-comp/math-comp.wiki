@@ -16,7 +16,7 @@ Announced on [Zulip](https://coq.zulipchat.com/#narrow/channel/237664-math-comp-
 
 The registration is **not mandatory**, but it would help us have more visibility on the event (times are given in the Paris time zone).
 
-- Kazuhiko Sakaguchi 10:00-11:50 then 13:00-17:00
+- Kazuhiko Sakaguchi 10:00-11:45 then 13:00-17:00
 - Quentin Vermande 10:05-11:45 then 13:00-17:00
 - Pierre Roux 10:00-12:00 then 13:00-17:00
 - Yves Bertot 10:00-11:45 then 15:00-17:00
