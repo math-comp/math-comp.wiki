@@ -51,7 +51,7 @@ There are two regular meetings that are open to everybody:
   - To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays)
   - This meeting takes place the last Wednesday of every month (unless announced otherwise)
-  - Next Sharing day: **2025-03-26**
+  - Next Sharing day: **2025-04-30**
 
 # Minutes of the regular MathComp-dev meeting
 
