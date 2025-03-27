@@ -10,15 +10,15 @@ This wiki aims at providing information about
 Feel free to contribute! If you experience problems with writing, please contact 
 <a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr,cyril.cohen@inria.fr">the admins</a>.
 
-# Getting Started
+# Getting started 🚀 
 
-- [[Homepage|https://math-comp.github.io/]]
-- [[Documentation, Tutorials, teaching material|https://math-comp.github.io/documentation.html]]
-- [[Installation using OPAM|https://math-comp.github.io/installation.html]]
-- [[MathComp on nix|https://github.com/math-comp/math-comp/wiki/Using-nix]]
-- [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]] ([[archives|https://sympa.inria.fr/sympa/arc/ssreflect]])
+- [[Homepage|https://math-comp.github.io/]] 🌏 
+- [[Documentation, Tutorials, teaching material|https://math-comp.github.io/documentation.html]] 📚 
+- [[Installation using OPAM|https://math-comp.github.io/installation.html]] 📦 
+- [[MathComp on nix|https://github.com/math-comp/math-comp/wiki/Using-nix]] 📦 
+- [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]] ([[archives|https://sympa.inria.fr/sympa/arc/ssreflect]]) 📫 
 
-# Using the Libraries
+# Using the libraries 🏛️ 
 
 - Main library:
   + [[SSReflect manual in HTML|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
@@ -26,12 +26,12 @@ Feel free to contribute! If you experience problems with writing, please contact
   + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_3_0/libgraph.html]]
   + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_3_0/index.html]]
   + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
-- [[Using the Search command|Search]] to discover definitions and lemmas
+- [[Using the Search command|Search]] to discover definitions and lemmas 🔍 
 - More libraries: see [[MathComp's organization on github|https://github.com/math-comp]] or [[Rcoq community|https://github.com/rocq-community]]
 - Applications: see the many [[papers|https://math-comp.github.io/papers.html]]
 - For libraries predating MathComp 2 (2023): [[Porting Coq scripts to MathComp 2|https://github.com/math-comp/math-comp/blob/master/etc/porting_to_mathcomp2/porting.pdf]]
 
-# Contributing
+# Contributing 🧑‍🤝‍🧑 
 
 - [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] (naming conventions, good practices, etc.) 
 - [[FAQ|FAQ]] (in construction)
@@ -40,20 +40,20 @@ Feel free to contribute! If you experience problems with writing, please contact
 - [[Guide to document MathComp scripts|How-to-document]]
 - For release managers: [[howto release guide|Howto-Release]].
 
-# Meetings
+# Meetings 📆 
 
 There are two regular meetings that are open to everybody:
-1. the MathComp-dev meeting
+1. the MathComp-dev meeting 🛠️ 
   - This meeting takes place every 2 weeks, on Wednesday 10AM (Paris Time, i.e. CEST = UTC+2 summer time or CET = UTC+1 otherwise).
   - Next fortnightly meetings are: **2025-04-02**, 2025-04-16, 2025-04-30...
-  - You can put to the agenda any topic of interest at the bottom of the
+  - ✍️ You can put to the agenda any topic of interest at the bottom of the
     [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
   - To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
-2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays)
+2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month (unless announced otherwise)
   - Next Sharing day: **2025-04-30**
 
-# Minutes of the regular MathComp-dev meeting
+# Minutes of the regular MathComp-dev meeting 📝 
 
 The meetings were online unless specified otherwise.
 - 2025
