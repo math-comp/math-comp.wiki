@@ -2,44 +2,43 @@
 
 The aim of the organization is to foster projects that are related to or built on the Mathematical Components (MathComp) libraries. 
 
-The present wiki is devoted to the tips and tricks that help installing and using the libraries: teaching material, comments from users, extended documentation... Feel free to contribute! If you experience problems with writing, please contact 
-<a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr,cyril.cohen@inria.fr">the admins</a>.
+This wiki aims at providing information about
+- how to use the MathComp libraries,
+- about the organization of the development, and
+- for contributing to the MathComp project.
 
-# News
+Feel free to contribute! If you experience problems with writing, please contact 
+<a href="mailto:assia.mahboubi@inria.fr,enrico.tassi@inria.fr,cyril.cohen@inria.fr">the admins</a>.
 
 # Getting Started
 
 - [[Homepage|https://math-comp.github.io/]]
-- [[Tutorials, teaching material|https://math-comp.github.io/documentation.html]]
+- [[Documentation, Tutorials, teaching material|https://math-comp.github.io/documentation.html]]
 - [[Installation using OPAM|https://math-comp.github.io/installation.html]]
 - [[MathComp on nix|https://github.com/math-comp/math-comp/wiki/Using-nix]]
-- [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]]
+- [[Subscribe to the SSReflect mailing list|https://sympa.inria.fr/sympa/subscribe/ssreflect]] ([[archives|https://sympa.inria.fr/sympa/arc/ssreflect]])
 
-# Tips
+# Using the Libraries
 
-- Naming conventions and good practices: see the [[contribution guide|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] 
-- [[FAQ|FAQ]]
-- [[Using the Search command|Search]]
-- [[Archives of the SSReflect mailing list|https://sympa.inria.fr/sympa/arc/ssreflect]]
+- Main library:
+  + [[SSReflect manual in HTML|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
+    * original version: [[SSReflect manual Version 17 in pdf|https://inria.hal.science/inria-00258384v17/file/main.pdf]] (a bit old but still mostly accurate and compact presentation)
+  + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_3_0/libgraph.html]]
+  + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_3_0/index.html]]
+  + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
+- [[Using the Search command|Search]] to discover definitions and lemmas
+- More libraries: see [[MathComp's organization on github|https://github.com/math-comp]] or [[Rcoq community|https://github.com/rocq-community]]
+- Applications: see the many [[papers|https://math-comp.github.io/papers.html]]
+- For libraries predating MathComp 2 (2023): [[Porting Coq scripts to MathComp 2|https://github.com/math-comp/math-comp/blob/master/etc/porting_to_mathcomp2/porting.pdf]]
 
 # Contributing
-- [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]]
+
+- [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] (naming conventions, good practices, etc.) 
+- [[FAQ|FAQ]] (in construction)
 - [[Guide to create and reviewing pull requests|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
   + When a pull request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change. [[This page|How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via CI).
 - [[Guide to document MathComp scripts|How-to-document]]
 - For release managers: [[howto release guide|Howto-Release]].
-
-# Using the Libraries
-
-- [[Porting Coq scripts to MathComp 2|https://github.com/math-comp/math-comp/blob/master/etc/porting_to_mathcomp2/porting.pdf]] 
-- Overview of the main library:
-  + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_3_0/libgraph.html]]
-  + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_3_0/index.html]]
-  + [[SSReflect manual in HTML|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
-    * [[SSReflect manual Version 17 in pdf|https://inria.hal.science/inria-00258384v17/file/main.pdf]]
-- See [[MathComp's organization on github|https://github.com/math-comp]] for up-to-date information and more libraries.
-  + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
-- See the many [[papers|https://math-comp.github.io/papers.html]] for applications of the libraries.
 
 # Meetings
 
