@@ -1,13 +1,13 @@
-# Mathcomp and SSReflect FAQ
+1. [About `ssreflect`](#about-ssreflect)
+2. [About `algebra`](#about-algebra)
+
+# About `ssreflect`
 
 ## Boolean reflexion
 
 **Q: How do I prove a `reflect A B` lemma?**
 
-**A:**
-```
-apply: (iffP idP).
-```
+**A:** `apply: (iffP idP).`
 
 This works with more complicated reflexion lemmas than ``idP`` , for example
 ```
@@ -20,20 +20,13 @@ apply: (iffP forall_inP).
 
 **Q: How do I prove the equality of two booleans by double implications?**
 
-**A:**
-```
-apply/idP/idP.
-```
+**A:** `apply/idP/idP.`
 
 ## The `congr` tactic
 
 **Q: My goal is of the form `a = b -> P`. I'd like to transform it as `f a = f b -> P`**
 
-**A:**
-This is achieved by
-```
-move/(congr1 f).
-```
+**A:** This is achieved by `move/(congr1 f).`
 
 ## Iterated operators, a.k.a., "bigops"
 
@@ -48,3 +41,18 @@ The reason is threefold:
 
 `\big_(i in A | P i) F i` might seem not general enough to cover goals containing a bigop of the form `\big_(i <- r | P i) _`, but they can always be used
 by turning the latter into `\big_(i < size r | P (tnth r i)) F (tnth r i)` through `big_tnth`.
+
+# About `algebra`
+## Stability lemmas (`xyzClosed`, etc.)
+
+**Q: How to prove `x + y \in S` when `x \in S` and `y \in S` when `S` is stable by addition?**
+
+**A:**
+This is usually proved using the lemma `rpredD` provided that the predicate `S` is an instance of the `addrClosed` mathematical structure. There are many such stability lemmas: `rpred_sum`, `rpred0`, etc.
+See the documentation in `ssralg.v`.
+
+**Q: How do you handle morphisms, as in: `f(x + y) = f(x) + f(y)`?**
+
+**A:**
+Use `raddfD` provided that `f` is equipped with the `Additive` mathematical structure.
+There are several other kinds of such morpshisms. See `ssralg.v`.
