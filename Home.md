@@ -34,7 +34,7 @@ Feel free to contribute! If you experience problems with writing, please contact
 # Contributing 🧑‍🤝‍🧑 
 
 - [[Guide to write code for MathComp|https://github.com/math-comp/math-comp/blob/master/CONTRIBUTING.md]] (naming conventions, good practices, etc.) 
-- [[FAQ|FAQ]] (in construction)
+- [[FAQ|FAQ]]
 - [[Guide to create and reviewing pull requests|https://github.com/math-comp/math-comp/wiki/Checklist-for-creating-and-review-PRs]]
   + When a pull request removes or renames existing definitions and theorems, you need to configure automatic checking so that depending developments are adapted to the change. [[This page|How-to-add-overlays-for-PRs]] describes how to use a different branch of depending developments in tests (automatic checking via CI).
 - [[Guide to document MathComp scripts|How-to-document]]
