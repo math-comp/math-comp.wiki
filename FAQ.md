@@ -40,6 +40,7 @@ The reason is threefold:
 by turning the latter into `\big_(i < size r | P (tnth r i)) F (tnth r i)` through `big_tnth`.
 
 # About `algebra`
+
 ## Stability lemmas (`xyzClosed`, etc.)
 
 **Q: How to prove `x + y \in S` when `x \in S` and `y \in S` when `S` is stable by addition?**
@@ -47,6 +48,8 @@ by turning the latter into `\big_(i < size r | P (tnth r i)) F (tnth r i)` throu
 **A:**
 This is usually proved using the lemma `rpredD` provided that the predicate `S` is an instance of the `addrClosed` mathematical structure. There are many such stability lemmas: `rpred_sum`, `rpred0`, etc.
 See the documentation in `ssralg.v`.
+
+## Morphisms
 
 **Q: How do you handle morphisms, as in: `f(x + y) = f(x) + f(y)`?**
 
