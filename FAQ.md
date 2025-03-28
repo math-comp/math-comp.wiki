@@ -3,6 +3,12 @@
 
 # About `ssreflect`
 
+## The `congr` tactic
+
+**Q: My goal is of the form `a = b -> P`. I'd like to transform it as `f a = f b -> P`**
+
+**A:** This is achieved by `move/(congr1 f).`
+
 ## Boolean reflexion
 
 **Q: How do I prove a `reflect A B` lemma?**
@@ -13,20 +19,11 @@ This works with more complicated reflexion lemmas than ``idP`` , for example
 ```
 reflect (forall x, x \in E -> ...) [forall (x | x \in E), ...]
 ```
-is proved using
-```
-apply: (iffP forall_inP).
-```
+is proved using `apply: (iffP forall_inP).`
 
 **Q: How do I prove the equality of two booleans by double implications?**
 
 **A:** `apply/idP/idP.`
-
-## The `congr` tactic
-
-**Q: My goal is of the form `a = b -> P`. I'd like to transform it as `f a = f b -> P`**
-
-**A:** This is achieved by `move/(congr1 f).`
 
 ## Iterated operators, a.k.a., "bigops"
 
@@ -55,4 +52,4 @@ See the documentation in `ssralg.v`.
 
 **A:**
 Use `raddfD` provided that `f` is equipped with the `Additive` mathematical structure.
-There are several other kinds of such morpshisms. See `ssralg.v`.
+There are several other kinds of such morphisms. See `ssralg.v`.
