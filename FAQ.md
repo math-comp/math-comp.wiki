@@ -25,7 +25,7 @@ apply: (iffP forall_inP).
 apply/idP/idP.
 ```
 
-## The `congr` tactic:
+## The `congr` tactic
 
 **Q: My goal is of the form `a = b -> P`. I'd like to transform it as `f a = f b -> P`**
 
