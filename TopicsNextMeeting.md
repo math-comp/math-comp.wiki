@@ -18,3 +18,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 - naming for  Swap the order of the axioms for multiplicative #1296 
 - import all_ssreflect spends all its time importing order. Is there a possibility to have a light version ?
+
+- discuss the review and merging process in order to satisfy the following constraints:
+  + make sure no PR gets unreviewed for more than a few weeks (at worst)
+  + make sure no PR gets merged without necessary reviews, in particular: decide what kind of PR can actually be merged straightforwardly and which one cannot (e.g. only proof simplifications may be?)
+ Should we enforce monthly PR triaging?
