@@ -24,3 +24,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + make sure no PR gets merged without necessary reviews, in particular: decide what kind of PR can actually be merged straightforwardly and which one cannot (e.g. only proof simplifications may be?)
 
   Should we enforce monthly PR triaging during meetings?
+
+- PR #1380 breaks backward compat but passes CI, we should fix a policy.
