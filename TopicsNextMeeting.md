@@ -15,3 +15,6 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + what do we want to put docstrings on?
   + what should be their shape?
   + possible experimentation: LLM-generate them
+
+- naming for  Swap the order of the axioms for multiplicative #1296 
+- import all_ssreflect spends all its time importing order. Is there a possibility to have a light version ?
