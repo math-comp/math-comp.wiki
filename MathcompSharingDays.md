@@ -1,4 +1,4 @@
-# Mathcomp Sharing Days
+# Mathcomp Sharing Days 🥳 
 
 The mathcomp sharing days are an opportunity to share your experience using mathcomp with newcomers.
 They are a great opportunity if you have some questions about using the mathcomp library and discussions about more advanced projects using mathcomp are also welcome.
