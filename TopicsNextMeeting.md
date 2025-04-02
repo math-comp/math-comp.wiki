@@ -47,6 +47,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   -> yes we should!
 
   Mimicking Rocq, we made a new topi on zulip for emergency PR reviews, so that when we need a PR to be merged fast someone can propose a review. We called it 911, please pin it.
+https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/911/with/509649022
 
 - PR #1380 breaks backward compat but passes CI, we should fix a policy.
 
