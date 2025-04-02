@@ -7,7 +7,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 ### 2025-04-02 meeting:
 
 - *Chair*: Cyril Cohen (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
+- *Secretary*: Alessandro (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
@@ -16,7 +16,25 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   + what should be their shape?
   + possible experimentation: LLM-generate them
 
+  Cyril: automated generations of docstrings looks OK, what's a good approach to add docs?
+  - docstrings in code
+  - generated documentation
+  - catching up with missing docs
+
+  Reynald: books are needed
+
+  Florent: examples from SAGE: connection of docstrings to indexes is important, see e.g. https://doc.sagemath.org/html/en/reference/categories/sage/categories/examples/monoids.html#sage.categories.examples.monoids.FreeMonoid
+
+  Reynald: about tags: one could use the AMS classification for tagging
+
+  Cyril: about tags: e.g. link bibtex entry to formulate a proof, perhaps propose a CEP, Cyril will draft
+
 - naming for  Swap the order of the axioms for multiplicative #1296 
+
+  result: rebase/review/merge asap
+
+  name: monoid_morphism, then additive -> nmod_morphism
+
 - import all_ssreflect spends all its time importing order. Is there a possibility to have a light version ?
 
 - discuss the review and merging process in order to satisfy the following constraints:
@@ -26,3 +44,5 @@ The topics of the next Math Comp meeting are taken from this list. Please append
   Should we enforce monthly PR triaging during meetings?
 
 - PR #1380 breaks backward compat but passes CI, we should fix a policy.
+
+  put deprecation warning and merge
