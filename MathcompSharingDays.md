@@ -1,8 +1,8 @@
 # Mathcomp Sharing Days
 
-In order to foster the community, mathcomp developers decided to organise regular mathcomp sharing days.
-Every last Wednesday of each month.
-The purpose of these days is to enhance the Mathematical Components in various ways.
+The mathcomp sharing days are an opportunity to share your experience using mathcomp with newcomers.
+They are a great opportunity if you have some questions about using the mathcomp library and discussions about more advanced projects using mathcomp are also welcome.
+The meetings happen every last Wednesday of the month.
 
 ## Ninth edition 2025-03-26
 
