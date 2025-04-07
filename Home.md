@@ -57,6 +57,7 @@ There are two regular meetings that are open to everybody:
 
 The meetings were online unless specified otherwise.
 - 2025
+  + [[April 2 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-02]]
   + [[March 19 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-03-19]]
   + [[February 19 | https://github.com/math-comp/math-comp/wiki/Minutes%E2%80%902025%E2%80%9002%E2%80%9019]]
   + [[February 5 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-05-02]]
