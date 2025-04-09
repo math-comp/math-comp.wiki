@@ -59,8 +59,8 @@ The meetings were online unless specified otherwise.
 - 2025
   + [[April 2 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-02]]
   + [[March 19 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-03-19]]
-  + [[February 19 | https://github.com/math-comp/math-comp/wiki/Minutes%E2%80%902025%E2%80%9002%E2%80%9019]]
-  + [[February 5 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-05-02]]
+  + [[February 19 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-02-19]]
+  + [[February 5 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-02-05]]
   + [[January 22 | https://github.com/math-comp/mathcomp/wiki/Minutes-2025-01-22]]
 - 2024
   + [[December 11 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-12-11]]
