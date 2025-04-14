@@ -66,12 +66,12 @@ Current model:
   + compile the doc. There are two ways, a quick one using nix and its
     cache and a slower one which does rebuild mathcomp on your computer. 
     - if you opt for traditional compilation:
-      + `cd $FRESH_DIRECTORY/math-comp/mathcomp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
+      + `cd $FRESH_DIRECTORY/math-comp && make -j 10 doc` (it rebuilds the documentation inside directory `mathcomp/_build_doc`)
         * building the doc, in particular the browsable graph, requires the lua scripting language
           see https://github.com/math-comp/math-comp/blob/master/etc/buildlibgraph
         * building the doc, in particular putting the comments in coqdoc style, requires the *gnu* sed
           utility (`brew package gnu-sed` on OSX), see https://github.com/math-comp/math-comp/blob/master/etc/utils/builddoc_lib.sh
-      + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/mathcomp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
+      + copy the generated files `cp -r $FRESH_DIRECTORY/math-comp/_build_doc/htmldoc $FRESH_DIRECTORY/math-comp.github.io/htmldoc_$V`
       + copy the common material `cd $FRESH_DIRECTORY/math-comp.github.io && cp -r htmldoc_template/* htmldoc_$V/`
     - if you opt for nix:
       + run `cd $FRESH_DIRECTORY/math-comp; rm -f result; nix-build --argstr job mathcomp-doc`, it create a symlink `result` pointing to the build result
