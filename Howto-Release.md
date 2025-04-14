@@ -58,9 +58,9 @@ Current model:
     * `FRESH_DIRECTORY=$(mktemp -d)`
     * `echo $FRESH_DIRECTORY`
   + clone the math-comp web site (math-comp.github.io):
-    `git clone git@github.com:math-comp/math-comp.github.io.git $FRESH_DIRECTORY/math-comp.github.io`
+    `git clone --depth 1 git@github.com:math-comp/math-comp.github.io.git $FRESH_DIRECTORY/math-comp.github.io`
   + clone the math-comp repository
-    `git clone git@github.com:math-comp/math-comp.git $FRESH_DIRECTORY/math-comp`
+    `git clone --depth 1 git@github.com:math-comp/math-comp.git $FRESH_DIRECTORY/math-comp`
 
   + create a new branch `cd $FRESH_DIRECTORY/math-comp.github.io && git checkout -b doc_$V`
   + compile the doc. There are two ways, a quick one using nix and its
