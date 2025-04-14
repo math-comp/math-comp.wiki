@@ -118,9 +118,9 @@ Current model:
   + note that this tool takes the opam files from the release by default (e.g. in order to get the right versions of Coq at all times).
   + if the opam files were changed after the release, you can run `bash etc/utils/packager` with an extra argument (or use option `--help`).
     E.g. you can run `bash etc/utils/packager ${VOP} master` if the updated opam files are in your master branch.
-- make a "Fork" of https://github.com/coq/opam-coq-archive in your github account
-- `cd $FRESH_DIRECTORY && git clone git@github.com:coq/opam-coq-archive.git && cd opam-coq-archive`
-- `git remote add ${USERNAME} git@github.com:${USERNAME}/opam-coq-archive.git`
+- make a "Fork" of https://github.com/rocq-prover/opam in your github account
+- `cd $FRESH_DIRECTORY && git clone git@github.com:rocq-prover/opam.git && cd opam`
+- `git remote add ${USERNAME} git@github.com:${USERNAME}/opam.git`
 - `git checkout master && git pull origin master` (if you use an old existing copy of the repository instead of the previous line)
 - `git checkout -b mathcomp-${VOP}` 
 - `cp -r ~/work/math-comp/opam/released/packages released/`
