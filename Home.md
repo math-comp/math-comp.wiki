@@ -45,7 +45,7 @@ Feel free to contribute! If you experience problems with writing, please contact
 There are two regular meetings that are open to everybody:
 1. the MathComp-dev meeting 🛠️ 
   - This meeting takes place every 2 weeks, on Wednesday 10AM (Paris Time, i.e., CEST = UTC+2 summer time or CET = UTC+1 otherwise).
-  - Next fortnightly meetings are: **2025-04-02**, 2025-04-16, 2025-04-30, ...
+  - Next fortnightly meetings are: **2025-04-16**, 2025-04-30, 2025-04-14, ...
   - ✍️ You can put to the agenda any topic of interest at the bottom of the
     [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
   - To join the meeting [[follow these instructions|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]].
