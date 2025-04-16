@@ -4,8 +4,9 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~
 
+This time: https://inria.webex.com/inria/j.php?MTID=m84864b830019c69078d5475c6384669e
+
 ```
-https://inria.webex.com/inria/j.php?MTID=m84864b830019c69078d5475c6384669e
 mercredi 16 avril 2025 10:00 | 1 heure 30 minutes | (UTC+02:00) Bruxelles, Copenhague, Madrid, Paris
 Numéro de la réunion : 2744 903 7197
 Mot de passe : fUc26kfCsC3
