@@ -29,6 +29,7 @@ Code d'accès : 274 490 37197
 
 ### Topics queue:
 
+- release mathcomp 2.4.0
 - Tips in the README for math-comp.github.io
   + the instructions are unclear about generating the documentation
 - merge plan for large PRs: [#1256 structures with one operation](https://github.com/math-comp/math-comp/pull/1256), [#1169 preorder](https://github.com/math-comp/math-comp/pull/1169), [#1338 ssrnum split and ordered {n,z}modules](https://github.com/math-comp/math-comp/pull/1338)
