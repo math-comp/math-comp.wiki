@@ -35,3 +35,4 @@ Code d'accès : 274 490 37197
 - merge plan for large PRs: [#1256 structures with one operation](https://github.com/math-comp/math-comp/pull/1256), [#1169 preorder](https://github.com/math-comp/math-comp/pull/1169), [#1338 ssrnum split and ordered {n,z}modules](https://github.com/math-comp/math-comp/pull/1338)
 - package mathcomp-order
 - unifying the algebraic and bigop hierarchies
+- monoid and comoid files name
