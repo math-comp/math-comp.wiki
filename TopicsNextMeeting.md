@@ -2,7 +2,7 @@
 
 The topics of the next Math Comp meeting are taken from this list. Please append your topic
 
-[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]
+~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~
 
 ```
 https://inria.webex.com/inria/j.php?MTID=m84864b830019c69078d5475c6384669e
