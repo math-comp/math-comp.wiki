@@ -1,3 +1,5 @@
+[NB: this page is not referenced anymore from the main wiki page]
+
 ## User manual
 To join: https://rendez-vous.renater.fr/mathcomp (if the meeting is not created yet, please wait a few minutes)
 
