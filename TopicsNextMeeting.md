@@ -36,3 +36,5 @@ Code d'accès : 274 490 37197
 - package mathcomp-order
 - unifying the algebraic and bigop hierarchies
 - monoid and comoid files name
+- PR triage
+- pick a secretary
