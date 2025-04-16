@@ -37,4 +37,4 @@ Code d'accès : 274 490 37197
 - unifying the algebraic and bigop hierarchies
 - monoid and comoid files name
 - PR triage
-- pick a chair
+- pick a chair for next meeting
