@@ -17,6 +17,7 @@ Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-ma
 The registration is **not mandatory**, but it would help us have more visibility on the event (times are given in the Paris time zone).
 
 - Quentin Vermande 10:00-11:45 then 13:00-17:00
+- Pierre Roux 10:00-11:45 then 14:00-17:00
 
 ### Meeting details
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
