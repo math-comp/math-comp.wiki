@@ -20,7 +20,9 @@ The registration is **not mandatory**, but it would help us have more visibility
 - Pierre Roux 10:00-11:45 then 14:00-17:00
 
 ### Meeting details
-The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
+
+The meeting will start with a regular fortnightly mathcomp meeting.
+See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indications on the topics of the meeting and on how to join.
 
 ## Ninth edition 2025-03-26
 
