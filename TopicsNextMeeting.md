@@ -7,29 +7,32 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 This time: https://inria.webex.com/inria/j.php?MTID=m84864b830019c69078d5475c6384669e
 
 ```
-mercredi 16 avril 2025 10:00 | 1 heure 30 minutes | (UTC+02:00) Bruxelles, Copenhague, Madrid, Paris
-Numéro de la réunion : 2744 903 7197
-Mot de passe : fUc26kfCsC3
+Mathcomp meeting and sharing days
+Hosted by Cyril Cohen
 
-Rejoindre par système vidéo
-Composer : 27449037197@inria.webex.com
-Vous pouvez également composer 62.109.219.4 et saisir votre numéro de votre réunion.
+https://inria.webex.com/inria-en/j.php?MTID=m78bb522ec13641612e8ae8204949ae23
+mercredi 30 avril 2025 09:45 | 18 hours 30 minutes | (UTC+02:00) Brussels, Copenhagen, Madrid, Paris
+Meeting number: 2741 579 7829
+Password: Vyf23bAUCU8
 
-Rejoindre par téléphone
+Join by video system
+Dial 27415797829@inria.webex.com
+You can also dial 62.109.219.4 and enter your meeting number.
+
+Join by phone
 +33-1-8514-8835 France Toll 2
 
-Code d'accès : 274 490 37197
+Access code: 274 157 97829
 ```
 
 
-### 2025-04-16 meeting:
+### 2025-04-30 meeting:
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
-- release mathcomp 2.4.0 (quick status)
 - merge plan for large PRs: [#1256 structures with one operation](https://github.com/math-comp/math-comp/pull/1256), [#1169 preorder](https://github.com/math-comp/math-comp/pull/1169), [#1338 ssrnum split and ordered {n,z}modules](https://github.com/math-comp/math-comp/pull/1338)
 - package mathcomp-order
 - unifying the algebraic and bigop hierarchies
