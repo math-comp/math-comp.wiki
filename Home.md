@@ -61,6 +61,7 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2025
+  + [[April 30 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-30]]
   + [[April 16 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-16]]
   + [[April 2 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-02]]
   + [[March 19 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-03-19]]
