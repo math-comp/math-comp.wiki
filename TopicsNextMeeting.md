@@ -34,7 +34,7 @@ Access code: 274 157 97829
 ### Topics queue:
 
 - merge plan for large PRs: [#1256 structures with one operation](https://github.com/math-comp/math-comp/pull/1256), [#1169 preorder](https://github.com/math-comp/math-comp/pull/1169), [#1338 ssrnum split and ordered {n,z}modules](https://github.com/math-comp/math-comp/pull/1338)
-- package mathcomp-order
+- package mathcomp-order [#1415 Split package ssreflect into base and order](https://github.com/math-comp/math-comp/pull/1415)
 - unifying the algebraic and bigop hierarchies
 - PR triage
 - pick a chair for next meeting
