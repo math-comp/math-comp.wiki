@@ -51,7 +51,7 @@ There are two regular meetings that are open to everybody:
   - [To join](https://rendez-vous.renater.fr/mathcomp) (if the meeting is not created yet, please wait a few minutes)
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month (unless announced otherwise)
-  - Next Sharing day: **2025-04-30**
+  - Next Sharing day: **2025-05-28**
 
 ## Notes for the MathComp dev meeting organizer
 
