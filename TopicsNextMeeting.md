@@ -34,5 +34,8 @@ Access code: 274 025 04030
 
 ### Topics queue:
 
+- status of 2.4 release
+- retrieve algebra-tactics on master (i.e. adapt it to [#1256](https://github.com/math-comp/math-comp/pull/1256))
+- future of graph-theory (c.f., https://github.com/rocq-community/graph-theory/issues/45 )
 - PR triage
 - pick a chair for next meeting
