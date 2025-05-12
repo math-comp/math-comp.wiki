@@ -1,4 +1,4 @@
-1. [About `ssreflect`](#about-ssreflect)
+1. [About `ssreflect` (and the `ssreflect` (now known as the `boot`) directory)](#about-ssreflect)
 2. [About `algebra`](#about-algebra)
 
 # About `ssreflect` (and the `ssreflect` (now known as the `boot`) directory)
