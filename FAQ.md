@@ -53,6 +53,20 @@ outputs `forall n m : nat, n < m : Prop`.
 **A:** This is by design. When a notation is available, Rocq uses the notation to print a term.
 That does not mean that the notation is the canonical way to write the term.
 
+## About finite sets
+
+**Q: Why does `f @: A` prints as `[set f x | x <- A]`?**
+
+**A:** This is similar to lists.
+```
+Section image.
+Variables (T U : finType) (f : T -> U) (A : {set T}).
+
+Check f @: A. (* [set f x | x in A] : {set U} *)
+
+End image.
+```
+
 # About `algebra`
 
 ## Stability lemmas (`xyzClosed`, etc.)
