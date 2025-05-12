@@ -1,7 +1,7 @@
 1. [About `ssreflect`](#about-ssreflect)
 2. [About `algebra`](#about-algebra)
 
-# About `ssreflect`
+# About `ssreflect` (and the `ssreflect` (now known as the `boot`) directory)
 
 ## The `congr` tactic
 
