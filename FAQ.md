@@ -39,6 +39,20 @@ The reason is threefold:
 `\big_(i in A | P i) F i` might seem not general enough to cover goals containing a bigop of the form `\big_(i <- r | P i) _`, but they can always be used
 by turning the latter into `\big_(i < size r | P (tnth r i)) F (tnth r i)` through `big_tnth`.
 
+## About natural numbers
+
+**Q: Why does `<=` sometimes prints as `<`?**
+
+**A:** By definition of the notation `<`, we have, for example, `Check forall n m : nat, n.+1 <= m.`
+outputs `forall n m : nat, n < m : Prop`.
+
+## About lists
+
+**Q: Why does `map f s` prints as `[seq f x | x <- s]`?**
+
+**A:** This is by design. When a notation is available, Rocq uses the notation to print a term.
+That does not mean that the notation is the canonical way to write the term.
+
 # About `algebra`
 
 ## Stability lemmas (`xyzClosed`, etc.)
