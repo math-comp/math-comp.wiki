@@ -16,7 +16,7 @@
 **A:** `apply: (iffP idP).`
 
 This works with more complicated reflexion lemmas than ``idP`` , for example
-```
+```coq
 reflect (forall x, x \in E -> ...) [forall (x | x \in E), ...]
 ```
 is proved using `apply: (iffP forall_inP).`
@@ -53,18 +53,25 @@ outputs `forall n m : nat, n < m : Prop`.
 **A:** This is by design. When a notation is available, Rocq uses the notation to print a term.
 That does not mean that the notation is the canonical way to write the term.
 
-## About finite sets
+## About `finType` and finite sets
 
-**Q: Why does `f @: A` prints as `[set f x | x <- A]`?**
+**Q: Why does `image f A` and `f @: A` print as `[seq f x | x in A]` and `[set f x | x in A]`?**
 
-**A:** This is similar to lists.
-```
-Section image.
+**A:** The situation is similar to lists.
+```coq
+Section image_finType.
+Variables (T U : finType) (f : T -> U) (A : seq T).
+
+Check image f A. (* [seq f x | x in A] : seq U *)
+
+End image_finType.
+
+Section image_finset.
 Variables (T U : finType) (f : T -> U) (A : {set T}).
 
 Check f @: A. (* [set f x | x in A] : {set U} *)
 
-End image.
+End image_finset.
 ```
 
 # About `algebra`
