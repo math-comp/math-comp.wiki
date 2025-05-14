@@ -4,7 +4,7 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~
 
-This time: https://inria.webex.com/inria-en/j.php?MTID=m78bb522ec13641612e8ae8204949ae23
+This time: https://inria.webex.com/inria-en/j.php?MTID=m4eb3e8ccf90feb51900d889e329f1862
 
 ```
 Mathcomp fortnightly meeting
