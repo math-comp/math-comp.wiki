@@ -36,5 +36,6 @@ Access code: 274 025 04030
 
 - Prepare questions for Georges on the occasion of the workshop?
     - Finmap porting
+- In principle, the next sharing day should be June 25th, but it happens to be in the middle of Rocq'n'share 2025. What should we do? An in-person sharing day as a part of Rocq'n'share? Or do we postpone it?
 - PR triage
 - pick a chair for next meeting
