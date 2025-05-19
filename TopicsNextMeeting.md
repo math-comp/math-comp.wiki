@@ -27,15 +27,14 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-05-14 meeting:
+### 2025-05-28 meeting:
 
 - *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
-- status of 2.4 release
-- test-suite of algebra-tactics in CIs https://github.com/math-comp/algebra-tactics/pull/116
-- future of graph-theory (c.f., https://github.com/rocq-community/graph-theory/issues/45 )
+- Prepare questions for Georges on the occasion of the workshop?
+    - Finmap porting
 - PR triage
 - pick a chair for next meeting
