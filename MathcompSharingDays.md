@@ -4,6 +4,25 @@ The mathcomp sharing days are an opportunity to share your experience using math
 They are a great opportunity if you have some questions about using the mathcomp library and discussions about more advanced projects using mathcomp are also welcome.
 The meetings happen every last Wednesday of the month.
 
+## Eleventh edition 2025-05-28
+
+### Announcement:
+
+To be announced on Zulip and Discourse.
+
+> Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our tenth [“Mathcomp sharing day”](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On May 28th 2025, from 10am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
+
+### Participants
+
+The registration is **not mandatory**, but it would help us have more visibility on the event (times are given in the Paris time zone).
+
+- Kazuhiko Sakaguchi (maybe)
+
+### Meeting details
+
+The meeting will start with a regular fortnightly mathcomp meeting.
+See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indications on the topics of the meeting and on how to join.
+
 ## Tenth edition 2025-04-30
 
 ### Announcement:
