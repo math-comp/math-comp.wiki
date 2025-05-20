@@ -8,7 +8,7 @@ The meetings happen every last Wednesday of the month.
 
 ### Announcement:
 
-To be announced on Zulip and Discourse.
+Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/Eleventh.20Mathcomp.20sharing.20day/near/519325854) and [Discourse](https://discourse.rocq-prover.org/t/eleventh-mathcomp-sharing-day/2713).
 
 > Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our eleventh [“Mathcomp sharing day”](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On May 28th 2025, from 10am to 5pm Paris time, mathcomp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to mathcomp (fixing bugs, solving issues, adding features, integrating external developments to mathcomp, etc) to discussions on future directions of mathcomp.
 
