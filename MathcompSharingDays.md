@@ -18,6 +18,7 @@ The registration is **not mandatory**, but it would help us have more visibility
 
 - Kazuhiko Sakaguchi (maybe)
 - Quentin Vermande 10:00-11:45 then 13:00-17:00
+- Pierre Roux (10-11 only)
 
 ### Meeting details
 
