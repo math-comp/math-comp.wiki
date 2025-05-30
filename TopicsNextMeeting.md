@@ -34,8 +34,6 @@ Access code: 274 025 04030
 
 ### Topics queue:
 
-- Prepare questions for Georges on the occasion of the workshop?
-    - Finmap porting
-- In principle, the next sharing day should be June 25th, but it happens to be in the middle of Rocq'n'share 2025. What should we do? An in-person sharing day as a part of Rocq'n'share? Or do we postpone it?
+- Clarify the authorship of multinomials (before September if possible) https://github.com/math-comp/multinomials/issues/59
 - PR triage
 - pick a chair for next meeting
