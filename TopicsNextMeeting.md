@@ -34,6 +34,7 @@ Access code: 274 025 04030
 
 ### Topics queue:
 
+- Large scale documentation of mathcomp: phase 1
 - Clarify the authorship of multinomials (before September if possible) https://github.com/math-comp/multinomials/issues/59
 - PR triage
 - pick a chair for next meeting
