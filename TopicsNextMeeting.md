@@ -36,7 +36,7 @@ Access code: 274 025 04030
 
 - quick announce: nasty filename (absence of) conflict now fixed in master: https://github.com/rocq-prover/rocq/pull/20601 \
   Nix and OPAM should now behave the same in case of duplicated file
-- Large scale documentation of mathcomp: phase 1
+- Large scale documentation of mathcomp: phase 1 request for annotations
 - Clarify the authorship of multinomials (before September if possible) https://github.com/math-comp/multinomials/issues/59
 - https://github.com/math-comp/math-comp/wiki still reads "Next Sharing day: 2025-05-28" did we decide something?
 - PR triage
