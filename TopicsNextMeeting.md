@@ -27,13 +27,15 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-05-28 meeting:
+### 2025-06-11 meeting:
 
-- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
+- quick announce: nasty filename (absence of) conflict now fixed in master: https://github.com/rocq-prover/rocq/pull/20601 \
+  Nix and OPAM should now behave the same in case of duplicated file
 - Large scale documentation of mathcomp: phase 1
 - Clarify the authorship of multinomials (before September if possible) https://github.com/math-comp/multinomials/issues/59
 - PR triage
