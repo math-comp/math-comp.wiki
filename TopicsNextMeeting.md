@@ -27,21 +27,13 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-06-11 meeting:
+### 2025-07-09 meeting:
 
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
-- quick announce: nasty filename (absence of) conflict now fixed in master: https://github.com/rocq-prover/rocq/pull/20601 \
-  Nix and OPAM should now behave the same in case of duplicated file
-- Large scale documentation of mathcomp: phase 1 request for annotations
-  (Théo will show us the tool he just put online.)
-- AI ongoing efforts on mathcomp.
-  (Théo will present his work so far.)
-- Clarify the authorship of multinomials (before September if possible) https://github.com/math-comp/multinomials/issues/59
-- https://github.com/math-comp/math-comp/wiki still reads "Next Sharing day: 2025-05-28" did we decide something?
-- Export all_boot in all_order,... ? (c.f. [#math-comp users > Error with syntax levels all_fingroup vs all_algebra](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/Error.20with.20syntax.20levels.20all_fingroup.20vs.20all_algebra/with/523275229) )
+- add topics here
 - PR triage
 - pick a chair for next meeting
