@@ -1,0 +1,3 @@
+- Notation breakage and selective transitive imports
+- New rewrite pattern selection mechanism
+- 
