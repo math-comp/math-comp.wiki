@@ -34,6 +34,7 @@ Access code: 274 025 04030
 
 ### Topics queue:
 
+- discuss alternatives to [RFC#108](https://github.com/rocq-prover/rfcs/pull/108): having `}` act as `all: by []. }`
 - add topics here
 - PR triage
 - pick a chair for next meeting
