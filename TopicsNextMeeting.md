@@ -27,20 +27,13 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-07-09 meeting:
+### 2025-07-23 meeting:
 
-- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
-- discuss alternatives to [RFC#108](https://github.com/rocq-prover/rfcs/pull/108): having `}` act as `all: by []. }`
-- long pending PR for the online documentation by Alessandro
-  + https://github.com/math-comp/math-comp.github.io/pull/109
-- Sakaguchi-san observed that the paper
-  Florent Bréhard, Assia Mahboubi, Damien Pous. A certificate-based approach to formally verified approximations. ITP 2019.
-  should maybe be removed from the MathComp publications [list](https://math-comp.github.io/papers.html)
-  ref: https://github.com/math-comp/math-comp.github.io/pull/113#issuecomment-3008108193
 - add topics here
 - PR triage
 - pick a chair for next meeting
