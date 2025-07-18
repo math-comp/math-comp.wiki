@@ -34,6 +34,8 @@ Access code: 274 025 04030
 
 ### Topics queue:
 
+- appoint secretary for this meeting
+- bullet, indentation,... (again)
 - add topics here
 - PR triage
 - pick a chair for next meeting
