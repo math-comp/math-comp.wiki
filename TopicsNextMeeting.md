@@ -36,6 +36,7 @@ Access code: 274 025 04030
 
 - appoint secretary for this meeting
 - bullet, indentation,... (again)
+- guidelines for docstring annotations
 - add topics here
 - PR triage
 - pick a chair for next meeting
