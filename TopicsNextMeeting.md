@@ -35,7 +35,10 @@ Access code: 274 025 04030
 ### Topics queue:
 
 - appoint secretary for this meeting
-- bullet, indentation,... (again)
+- ssreflect: having an intro pattern syntax `=> [ip1 | ip2.. | ip3]` as syntactic sugar for `=> [ip1 | ip2 | ip2 | ip2 | ip3]` (a bit like the current `tac; [tac1 | tac2.. | tac3]` ltac syntax) could be nice?
+- ssreflect: having a rewrite syntax `rewrite [pat1][pat2]rule` to act as syntactic sugar for `rewrite [pat1]rule [pat2]rule` could be nice (for instance `rewrite [LHS][RHS]rule`)
+- what about having `rw` a shorter alias for `rewrite`?
+- bullet, indentation, controling number of resulting goals... (again)
 - guidelines for docstring annotations
 - add topics here
 - PR triage
