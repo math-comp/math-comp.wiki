@@ -27,10 +27,10 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-07-23 meeting:
+### 2025-08-20 meeting:
 
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: Lynda (taking notes, can be decided at the beginning of the meeting)
+- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
 
 ### Topics queue:
 
