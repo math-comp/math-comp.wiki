@@ -36,7 +36,7 @@ Access code: 274 025 04030
 
 - appoint secretary for this meeting
 - releasing?
-- HB.about broken with elpi 3?
+- HB.about broken with elpi 3? (c.f. [HB#552](https://github.com/math-comp/hierarchy-builder/issues/552) )
 - `lra` without Stdlib [#1448](https://github.com/math-comp/math-comp/pull/1448)
 - REX on use of `Elpi derive.param2`
   * nice, possible improvements:
