@@ -51,6 +51,7 @@ Access code: 274 025 04030
 - what about having `rw` a shorter alias for `rewrite`?
 - bullet, indentation, controling number of resulting goals... (again)
 - guidelines for docstring annotations
+- PR 1439
 - add topics here
 - PR triage
 - pick a chair for next meeting
