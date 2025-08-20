@@ -54,4 +54,5 @@ Access code: 274 025 04030
 - PR 1439
 - add topics here
 - PR triage
+- rocqnavi for mathcomp?
 - pick a chair for next meeting
