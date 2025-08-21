@@ -40,6 +40,8 @@ Access code: 274 025 04030
 - what about having `rw` a shorter alias for `rewrite`?
 - bullet, indentation, controling number of resulting goals... (again)
 - guidelines for docstring annotations
+- make `zmodType` coerce to `groupType`
+- rename `natexp` to `natpow`
 - add topics here
 - PR triage
 - pick a chair for next meeting
