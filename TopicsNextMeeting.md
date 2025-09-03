@@ -44,6 +44,7 @@ Access code: 274 025 04030
 - make `zmodType` coerce to `groupType`
 - rename `natexp` to `natpow`
 - build a corpus mathcomp++ vs mathlib-- for LLM training
+- lra [#1448](https://github.com/math-comp/math-comp/pull/1448) and ring/field [#1456](https://github.com/math-comp/math-comp/pull/1456)
 - add topics here
 - PR triage
 - pick a chair for next meeting
