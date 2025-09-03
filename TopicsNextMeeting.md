@@ -27,7 +27,7 @@ Access code: 274 025 04030
 ```
 
 
-### 2025-09-03 meeting:
+### 2025-09-17 meeting:
 
 - *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
@@ -35,13 +35,8 @@ Access code: 274 025 04030
 ### Topics queue:
 
 - appoint secretary for this meeting
-- version in next Rocq Platform [#1458](https://github.com/math-comp/math-comp/issues/1458)
-- ssreflect: having an intro pattern syntax `=> [ip1 | ip2.. | ip3]` as syntactic sugar for `=> [ip1 | ip2 | ip2 | ip2 | ip3]` (a bit like the current `tac; [tac1 | tac2.. | tac3]` ltac syntax) could be nice?
-- ssreflect: having a rewrite syntax `rewrite [pat1][pat2]rule` to act as syntactic sugar for `rewrite [pat1]rule [pat2]rule` could be nice (for instance `rewrite [LHS][RHS]rule`)
-- what about having `rw` a shorter alias for `rewrite`?
 - bullet, indentation, controling number of resulting goals... (again)
-- guidelines for docstring annotations
-- make `zmodType` coerce to `groupType`
+- make `zmodType` coerce to `groupType` and general discussion around the hierarchy for one law (group, zmodType,...) vs two law structures (ring,...)
 - rename `natexp` to `natpow`
 - build a corpus mathcomp++ vs mathlib-- for LLM training
 - lra [#1448](https://github.com/math-comp/math-comp/pull/1448) and ring/field [#1456](https://github.com/math-comp/math-comp/pull/1456)
