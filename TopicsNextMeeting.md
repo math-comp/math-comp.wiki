@@ -43,6 +43,7 @@ Access code: 274 025 04030
 - guidelines for docstring annotations
 - make `zmodType` coerce to `groupType`
 - rename `natexp` to `natpow`
+- build a corpus mathcomp++ vs mathlib-- for LLM training
 - add topics here
 - PR triage
 - pick a chair for next meeting
