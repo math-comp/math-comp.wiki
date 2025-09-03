@@ -40,6 +40,7 @@ Access code: 274 025 04030
 - rename `natexp` to `natpow`
 - build a corpus mathcomp++ vs mathlib-- for LLM training
 - lra [#1448](https://github.com/math-comp/math-comp/pull/1448) and ring/field [#1456](https://github.com/math-comp/math-comp/pull/1456)
+- on the model of `rw` for `rewrite` discuss aliases for other tactics
 - add topics here
 - PR triage
 - pick a chair for next meeting
