@@ -45,7 +45,7 @@ Feel free to contribute! If you experience problems with writing, please contact
 There are two regular meetings that are open to everybody:
 1. the MathComp-dev meeting 🛠️ 
   - This meeting takes place every 2 weeks, on Wednesday 10AM (Paris Time, i.e., CEST = UTC+2 summer time or CET = UTC+1 otherwise).
-  - Next fortnightly meetings are: **2025-09-17**, 2025-10-01, 2025-10-15,...
+  - Next fortnightly meetings are: **2025-10-15**, 2025-10-29, 2025-11-12,...
   - ✍️ You can put to the agenda any topic of interest at the bottom of the
     [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
   - To join, follow instructions in the above page (if the meeting is not created yet, please wait a few minutes)
@@ -61,6 +61,7 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2025
+  + October 1st: no meeting (ITP)
   + [[September 17 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-17]]
   + [[September 03 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-03]]
   + [[August 20 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-08-20]]
