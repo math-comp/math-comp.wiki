@@ -18,6 +18,7 @@ The registration is **not mandatory**, but it would help us have more visibility
 
 - Kazuhiko Sakaguchi 10:00-11:30 then 13:00-17:00 (I would like to work on Multinomials)
 - Pierre Roux 13:00-17:00 (but essentially busy on HB with algebraic univ session)
+- Quentin Vermande 10:00-11:30 then 13:00-17:00
 
 ### Meeting details
 
