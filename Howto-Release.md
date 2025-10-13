@@ -35,7 +35,7 @@ Current model:
   ${names of the release managers}
   ```
 - send the same contents to a new topic `v${version} release` in the stream `#math-comp-devs`
-- edit files `CHANGELOG.md` and `CHANGELOG_UNRELEASED.md`
+- edit files `CHANGELOG.md` and `CHANGELOG_UNRELEASED.md` (the latter need to be generated with `doc/changelog/generate-release-changelog.sh`)
   + check that supported Coq versions are listed
   + update `CHANGELOG_UNRELEASED.md` to regroup entries about the same file together (sort entries by some topological order of compilation).
   + move the contents of `CHANGELOG_UNRELEASED.md` at the head of `CHANGELOG.md` and update dates and releases
