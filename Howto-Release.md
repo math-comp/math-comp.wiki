@@ -36,11 +36,12 @@ Current model:
   ```
 - send the same contents to a new topic `v${version} release` in the stream `#math-comp-devs`
 - edit files `CHANGELOG.md` and `CHANGELOG_UNRELEASED.md` (the latter need to be generated with `doc/changelog/generate-release-changelog.sh`)
-  + check that supported Coq versions are listed
   + update `CHANGELOG_UNRELEASED.md` to regroup entries about the same file together (sort entries by some topological order of compilation).
   + move the contents of `CHANGELOG_UNRELEASED.md` at the head of `CHANGELOG.md` and update dates and releases
-  + empty `CHANGELOG_UNRELEASED.md` (either empty the sub-sections, or restore the state from the commit at the previous release)
+  + remove all files in `doc/changelog/*` that are now in `CHANGELOG_UNRELEASED.md`
+  + remove `CHANGELOG_UNRELEASED.md`
   + update the links at the top of `CHANGELOG.md` to point-jump to the last releases
+  + check that supported Coq versions are listed
   + check whether version numbers in `INSTALL.md` must be updated
   + compute and add the list of contributors with the following command (update the names of the tags, here we list contributors from 1.12.0 to now, fixme: apply mailmap also to coauthors):
   ```sh
