@@ -35,13 +35,6 @@ Access code: 274 025 04030
 ### Topics queue:
 
 - appoint secretary for this meeting
-- short 2.5.0 release status
-- short algebraic universes status?
-- bullet, indentation, controling number of resulting goals... (again)
-- build a corpus mathcomp++ vs mathlib-- for LLM training
-- on the model of `rw` for `rewrite` discuss aliases for other tactics
-- dropping 8.20 [#1451](https://github.com/math-comp/math-comp/pull/1451)
-- micromega situation [#1456](https://github.com/math-comp/math-comp/pull/1456)
 - add topics here
 - PR triage
 - pick a chair for next meeting
