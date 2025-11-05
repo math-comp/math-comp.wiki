@@ -35,6 +35,10 @@ Access code: 274 025 04030
 ### Topics queue:
 
 - appoint secretary for this meeting
+- splitting `ssralg.v` ([#1275](https://github.com/math-comp/math-comp/issues/1275))
+  + Currently, `ssralg.v` is about 7.7k lines long. We will probably need to split it soon.
+  + The change is not urgent, unless someone wants to add more structures (e.g., `unitSemiRingType`, `semiFieldType`, `unitSemiAlgType`) very soon.
+  + How should we split the file, e.g., creating a new file dedicated to `unit(Semi)RingType` and below? What should be the names of the new files?
 - add topics here
 - PR triage
 - pick a chair for next meeting
