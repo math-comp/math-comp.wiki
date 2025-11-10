@@ -39,6 +39,7 @@ Access code: 274 025 04030
   + Currently, `ssralg.v` is about 7.7k lines long. We will probably need to split it soon.
   + The change is not urgent, unless someone wants to add more structures very soon, e.g., `unitSemiRingType`, `semiFieldType`, `unitSemiAlgType`, and Euclidean domains ([#742](https://github.com/math-comp/math-comp/issues/742)).
   + How should we split the file, e.g., creating a new file dedicated to `unit(Semi)RingType` and below? What should be the names of the new files?
+- a semiring morphism structure with a commutativity condition ([1493](https://github.com/math-comp/math-comp/issues/1493))
 - add topics here
 - PR triage
 - pick a chair for next meeting
