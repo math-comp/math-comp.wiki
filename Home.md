@@ -61,6 +61,7 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2025
+  + [[November 12 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-12]]
   + [[October 15 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-10-15]]
   + October 1st: no meeting (ITP)
   + [[September 17 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-17]]
