@@ -6,6 +6,8 @@ The topics of the next Math Comp meeting are taken from this list. Please append
 
 This time: https://inria.webex.com/inria-en/j.php?MTID=m4eb3e8ccf90feb51900d889e329f1862
 
+(if the meeting is not created yet, please wait a few minutes)
+
 ```
 Mathcomp fortnightly meeting
 Hosted by Cyril Cohen
