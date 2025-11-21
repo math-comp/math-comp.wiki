@@ -16,7 +16,7 @@ Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp
 TBA
 
 Registered participants:
-- TBA
+- Pierre Roux (9-11:30, 13:30-17)
 
 ## 12th ed.: 2025-09-24
 
