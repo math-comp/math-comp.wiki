@@ -1,10 +1,8 @@
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#meetings]]
 
-The topics of the next Math Comp meeting are taken from this list. Please append your topic
+## How to join
 
-~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~
-
-This time: https://inria.webex.com/inria-en/j.php?MTID=m4eb3e8ccf90feb51900d889e329f1862
+https://inria.webex.com/inria-en/j.php?MTID=m4eb3e8ccf90feb51900d889e329f1862
 
 (if the meeting is not created yet, please wait a few minutes)
 
@@ -28,15 +26,17 @@ Join by phone
 Access code: 274 025 04030
 ```
 
+~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
 
-### 2025-11-26 meeting:
+## Topics queue
 
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
-
-### Topics queue:
-
+The topics of the next MathComp meeting are taken from this list. Please append your topic:
 - appoint secretary for this meeting
 - add topics here
 - PR triage
 - pick a chair for next meeting
+
+### 2025-11-26 meeting
+
+- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
