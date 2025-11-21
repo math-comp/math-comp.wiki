@@ -48,7 +48,7 @@ There are two regular meetings that are open to everybody:
   - Next fortnightly meetings are: **2025-11-26**, 2025-12-10, 2026-01-07, 2026-01-21, 2026-02-04, ...
   - ✍️ You can put to the agenda any topic of interest at the bottom of the
     [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] page.
-  - To join, follow instructions in the above page (if the meeting is not created yet, please wait a few minutes)
+  - To join, see the page for the [[topics for the next meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]].
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month (unless announced otherwise)
   - Next Sharing day: **2025-11-26**
