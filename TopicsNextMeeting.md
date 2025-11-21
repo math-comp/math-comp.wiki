@@ -1,5 +1,11 @@
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#meetings]]
 
+The topics of the next MathComp meeting are taken from this list. Please append your topic:
+- appoint secretary for this meeting
+- add topics here
+- PR triage
+- pick a chair for next meeting
+
 ## How to join
 
 https://inria.webex.com/inria-en/j.php?MTID=m4eb3e8ccf90feb51900d889e329f1862
@@ -27,14 +33,6 @@ Access code: 274 025 04030
 ```
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
-
-## Topics queue
-
-The topics of the next MathComp meeting are taken from this list. Please append your topic:
-- appoint secretary for this meeting
-- add topics here
-- PR triage
-- pick a chair for next meeting
 
 ### 2025-11-26 meeting
 
