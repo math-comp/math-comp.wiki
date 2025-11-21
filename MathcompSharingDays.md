@@ -1,6 +1,6 @@
 # MathComp Sharing Days 🥳 
 
-The MathComp sharing days are an opportunity to share your experience using MathComp with newcomers, if you have questions about using the MathComp library and discussions about more advanced projects using MathComp are also welcome. The meetings happen every last Wednesday of the month (Paris timezone).
+The MathComp sharing days are an opportunity to share your experience using MathComp with newcomers, if you have questions about using the MathComp library, or for discussions about more advanced projects using MathComp are also welcome. The meetings happen every last Wednesday of the month (Paris timezone).
 
 See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting on how to join.
 
@@ -81,7 +81,7 @@ To be announced on Zulip and Discourse.
 
 The meeting will take place at https://rendez-vous.renater.fr/mathcomp.
 
-~/ ! \ Due to issues with renater, moving temporarily to https://jitsi.riot.im/mathcomp~ (back on renater for the afternoon)
+Warning: Due to issues with renater, moving temporarily to https://jitsi.riot.im/mathcomp~ (back on renater for the afternoon)
 
 Registered participants:
 - Reynald Affeldt 09:00-12:00 then 14:00-17:00 (tentative, I would like to work on PRs to MathComp-Analysis and MathComp)
