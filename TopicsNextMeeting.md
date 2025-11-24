@@ -2,6 +2,8 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 - appoint secretary for this meeting
+- short algebraic universes status?
+- bullet, indentation, controling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
 
