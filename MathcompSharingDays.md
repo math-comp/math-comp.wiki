@@ -13,7 +13,9 @@ Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp
 
 ## 13th ed.: 2025-11-26
 
-TBA
+Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/Thirteenth.20Mathcomp.20sharing.20day/near/559040957) and [Discourse](https://discourse.rocq-prover.org/t/thirteenth-mathcomp-sharing-day/2850).
+
+The meeting will start with a regular fortnightly MathComp meeting. See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indications on the topics of the meeting and on how to join.
 
 Registered participants:
 - Pierre Roux (9-11:30, 13:30-17)
