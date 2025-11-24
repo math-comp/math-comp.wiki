@@ -17,6 +17,7 @@ TBA
 
 Registered participants:
 - Pierre Roux (9-11:30, 13:30-17)
+- Kazuhiko Sakaguchi 10:00-11:30 then 13:00-15:00
 
 ## 12th ed.: 2025-09-24
 
