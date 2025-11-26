@@ -20,6 +20,7 @@ The meeting will start with a regular fortnightly MathComp meeting. See https://
 Registered participants:
 - Pierre Roux (10:00-11:30, 13:30-17)
 - Kazuhiko Sakaguchi 10:00-11:30 then 13:00-15:00
+- Quentin Vermande 10:30-11:30 then 13:00-17:00
 
 ## 12th ed.: 2025-09-24
 
