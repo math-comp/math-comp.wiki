@@ -18,7 +18,7 @@ Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-ma
 The meeting will start with a regular fortnightly MathComp meeting. See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indications on the topics of the meeting and on how to join.
 
 Registered participants:
-- Pierre Roux (9-11:30, 13:30-17)
+- Pierre Roux (10:00-11:30, 13:30-17)
 - Kazuhiko Sakaguchi 10:00-11:30 then 13:00-15:00
 
 ## 12th ed.: 2025-09-24
