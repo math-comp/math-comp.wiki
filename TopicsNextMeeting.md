@@ -7,6 +7,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - Feedback on Nix CI (cf. https://github.com/pi8027/stablesort/pull/41 https://github.com/math-comp/mczify/pull/66)
 - Strategies/disciplines in splitting large files: `order.v` ([#1508](https://github.com/math-comp/math-comp/issues/1508)), `ssralg.v` ([#1504](https://github.com/math-comp/math-comp/pull/1504)), and `ssrnum.v` ([#1338](https://github.com/math-comp/math-comp/pull/1338))
   + Uniformize the name of the re-exportation files ([#1505](https://github.com/math-comp/math-comp/issues/1505))
+  + Re-exportation between files
   + Re-exportation between `Theory` modules: https://github.com/math-comp/math-comp/pull/1504#discussion_r2572085188 https://github.com/math-comp/math-comp/pull/1338#discussion_r2573123605
   + Related to the point above: renaming `Order.LTheory`, `Order.CTheory`, and `Order.TTheory` to `Order.Theory` ([#1508](https://github.com/math-comp/math-comp/issues/1508))
 - PR triage
