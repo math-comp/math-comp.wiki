@@ -4,8 +4,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - appoint secretary for this meeting
 - bullet, indentation, controling number of resulting goals... (again)
 - Renaming `GRing.exp` ([#1503](https://github.com/math-comp/math-comp/pull/1503))
-- (partially) ordered (semi)normed module: [#1513](https://github.com/math-comp/math-comp/pull/1513) and  [#1338](https://github.com/math-comp/math-comp/pull/1338)
-- quick report on the rewrite -> rw renaming and addition to Prelude.v https://github.com/rocq-prover/rocq/pull/21478
 - PR triage
 - pick a chair for next meeting
 
