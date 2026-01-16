@@ -4,7 +4,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - appoint secretary for this meeting
 - bullet, indentation, controling number of resulting goals... (again)
 - Renaming `GRing.exp` ([#1503](https://github.com/math-comp/math-comp/pull/1503))
-- moving interval.v from algebra to order (c.f. https://github.com/math-comp/math-comp/pull/1521#discussion_r2690744993 )
+- moving interval.v from algebra to order (c.f., https://github.com/math-comp/math-comp/pull/1521#discussion_r2690744993 )
+- ssreflect (with rewrite -> rw) in Prelude (c.f., https://github.com/rocq-prover/rocq/pull/21478 )
 - PR triage
 - pick a chair for next meeting
 
