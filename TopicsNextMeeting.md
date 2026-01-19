@@ -7,6 +7,15 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - moving interval.v from algebra to order (c.f., https://github.com/math-comp/math-comp/pull/1521#discussion_r2690744993 )
 - ssreflect (with rewrite -> rw) in Prelude (c.f., https://github.com/rocq-prover/rocq/pull/21478 )
 - HB.howto broken?
+  ```coq
+  From HB Require Import structures.
+
+  HB.mixin Record hasB T := Mixin { b : unit; }.
+  HB.mixin Record hasA T := Mixin { a : bool; }.
+  HB.structure Definition A := { T of hasA T}.
+
+  HB.howto A.type.  (* runs forever *)
+  ```
 - PR triage
 - pick a chair for next meeting
 
