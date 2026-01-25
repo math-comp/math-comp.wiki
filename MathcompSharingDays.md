@@ -19,6 +19,7 @@ See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indic
 
 Registered participants:
 - Quentin Vermande 10:00-11:30, 13:00-17:00
+- Quentin Vermande 10:00-12:00, 13:30-17:00
 
 
 ## 13th ed.: 2025-11-26
