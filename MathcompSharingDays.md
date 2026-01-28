@@ -15,7 +15,7 @@ Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp
 
 Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/Fourteenth.20Mathcomp.20sharing.20day.2C.20January.2028th.202026/near/569715057) and [Discourse](https://discourse.rocq-prover.org/t/fourteenth-mathcomp-sharing-days/2912).
 
-See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting for more indications on how to join.
+See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more indications on how to join.
 
 Registered participants:
 - Quentin Vermande 10:00-11:30, 13:00-15:30
