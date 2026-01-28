@@ -18,7 +18,7 @@ Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-ma
 See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more indications on how to join.
 
 Registered participants:
-- Quentin Vermande 10:00-11:30, 13:00-15:30
+- Quentin Vermande 10:00-11:30, 13:00-16:30
 - Pierre Roux 10:00-12:00, 13:30-17:00
 
 
