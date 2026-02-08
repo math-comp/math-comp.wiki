@@ -5,6 +5,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - bullet, indentation, controling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
+- update the paper list on MathComp's website with recent papers (from CPP 2026 in particular)
 
 ## How to join
 
