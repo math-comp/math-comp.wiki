@@ -2,6 +2,7 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 - appoint secretary for this meeting
+- new `rw` goal order (c.f., [#math-comp private > question about the behavior of &#96;rewrite&#96;](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/question.20about.20the.20behavior.20of.20.60rewrite.60/with/572622831) )
 - bullet, indentation, controling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
