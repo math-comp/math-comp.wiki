@@ -19,6 +19,7 @@ See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join fo
 
 Registered participants:
 - Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00
+- Pierre Roux 10:00-12:00, 14:00-16:30
 
 ## 14th ed.: 2026-01-28
 
