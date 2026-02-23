@@ -2,9 +2,7 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 - appoint secretary for this meeting
-- new `rw` goal order (c.f., [#math-comp private > question about the behavior of &#96;rewrite&#96;](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/question.20about.20the.20behavior.20of.20.60rewrite.60/with/572622831) )
-- syntax for anonymous binders (currently `of T & ... & T`, c.f., https://github.com/rocq-prover/rocq/pull/21611 )
-- syntax for `if <term> is <pattern> then _ else _` (c.f., https://github.com/rocq-prover/rocq/pull/21609 )
+- we need to release (MC 2.5 doesn't compile on Rocq 9.2)
 - bullet, indentation, controling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
@@ -18,7 +16,7 @@ https://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/ha
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
 
-### 2025-11-26 meeting
+### 2026-03-04 meeting
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
