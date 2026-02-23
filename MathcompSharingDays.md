@@ -13,7 +13,7 @@ Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp
 
 ## 15th ed.: 2026-02-25
 
-To be announced on Zulip and Discourse.
+Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/Fifteenth.20Mathcomp.20sharing.20day.2C.20February.2025th.202026/near/575312688) and [Discourse](https://discourse.rocq-prover.org/t/fifteenth-mathcomp-sharing-day/2944).
 
 See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more indications on how to join.
 
