@@ -20,6 +20,10 @@ See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join fo
 Registered participants:
 - Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00
 - Pierre Roux 10:00-12:00, 14:00-16:30
+- Alessandro Bruni 10:00-11:00
+- Changrong Xue 10:00-11:00
+- Reynald Affeldt 14:00-16:00
+- Takafumi Saikawa 10:00-12:00
 
 ## 14th ed.: 2026-01-28
 
