@@ -3,7 +3,13 @@
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 - appoint secretary for this meeting
 - we need to release (MC 2.5 doesn't compile on Rocq 9.2)
-- bullet, indentation, controling number of resulting goals... (again)
+- revise how we handle PR: many people reported being unwilling to contribute to mathcomp because it is intimidating or too hard; we have to find a way to welcome and integrate more PR. Example guidelines:
+  1. systematically **thank** people for contribution
+  2. lower the entry cost: be benevolent about minor changes, or push them ourselves,
+  3. do not review drafts without approval from the author.
+- we need to find someone to maintain the website (Reynald will not do it anymore)
+- we need to find someone to do frequent backports from `mathcomp-analysis` / `unstable.v` (Reynald will not do it anymore)
+- bullet, indentation, controlling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
 - update the paper list on MathComp's website with recent papers (from CPP 2026 in particular)
