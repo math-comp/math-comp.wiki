@@ -9,6 +9,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   3. do not review drafts without approval from the author.
 - we need to find someone to maintain the website (Reynald will not do it anymore)
 - we need to find someone to do frequent backports from `mathcomp-analysis` / `unstable.v` (Reynald will not do it anymore)
+- https://github.com/math-comp/math-comp/pull/1544
 - bullet, indentation, controlling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
