@@ -10,6 +10,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - we need to find someone to maintain the website (Reynald will not do it anymore)
 - we need to find someone to do frequent backports from `mathcomp-analysis` / `unstable.v` (Reynald will not do it anymore)
 - https://github.com/math-comp/math-comp/pull/1544
+- zulip topics to communicate PRs "ready for review"
 - bullet, indentation, controlling number of resulting goals... (again)
 - PR triage
 - pick a chair for next meeting
