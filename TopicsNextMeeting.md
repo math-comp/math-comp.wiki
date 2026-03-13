@@ -28,4 +28,4 @@ https://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/ha
 ### 2026-03-18 meeting (at *1PM* CET = UTC+1)
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
+- *Secretary*: Reynald (taking notes, can be decided at the beginning of the meeting)
