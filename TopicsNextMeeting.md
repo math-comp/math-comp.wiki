@@ -25,7 +25,7 @@ https://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/ha
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
 
-### 2026-03-04 meeting
+### 2026-03-18 meeting (at *1PM* CET = UTC+1)
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, can be decided at the beginning of the meeting)
