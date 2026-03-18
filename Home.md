@@ -23,11 +23,11 @@ Feel free to contribute! If you experience problems with writing, please contact
 - Main library:
   + [[SSReflect manual in HTML|https://coq.inria.fr/refman/proof-engine/ssreflect-proof-language.html]]
     * original version: [[SSReflect manual Version 17 in pdf|https://inria.hal.science/inria-00258384v17/file/main.pdf]] (a bit old but still mostly accurate and compact presentation)
-  + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_3_0/libgraph.html]]
-  + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_3_0/index.html]]
+  + [[Mathematical Components library graph|https://math-comp.github.io/htmldoc_2_5_0/libgraph.html]]
+  + [[Mathematical Components library index|https://math-comp.github.io/htmldoc_2_5_0/index.html]]
   + The discussions accompanying [[issues|https://github.com/math-comp/math-comp/issues]] and [[pull requests|https://github.com/math-comp/math-comp/pulls]] are informative.
 - [[Using the Search command|Search]] to discover definitions and lemmas 🔍 
-- More libraries: see [[MathComp's organization on github|https://github.com/math-comp]] or [[Rcoq community|https://github.com/rocq-community]]
+- More libraries: see [[MathComp's organization on github|https://github.com/math-comp]] or [[Rocq community|https://github.com/rocq-community]]
 - Applications: see the many [[papers|https://math-comp.github.io/papers.html]]
 - For libraries predating MathComp 2 (2023): [[Porting Coq scripts to MathComp 2|https://github.com/math-comp/math-comp/blob/master/etc/porting_to_mathcomp2/porting.pdf]]
 
@@ -69,14 +69,13 @@ The meetings were online unless specified otherwise.
   + [[2025-11-26|https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-26]]
   + [[2025-11-12|https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-12]]
   + [[2025-10-15|https://github.com/math-comp/math-comp/wiki/Minutes-2025-10-15]]
-  + 2025-10-01: canceled
   + [[2025-09-17|https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-17]]
   + [[2025-09-03|https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-03]]
   + [[2025-08-20|https://github.com/math-comp/math-comp/wiki/Minutes-2025-08-20]]
   + [[2025-07-23|https://github.com/math-comp/math-comp/wiki/Minutes-2025-07-23]]
   + [[2025-07-09|https://github.com/math-comp/math-comp/wiki/Minutes-2025-07-09]]
   + [[2025-06-11|https://github.com/math-comp/math-comp/wiki/Minutes-2025-06-11]]
-  + [[2025-05-28 https://github.com/math-comp/math-comp/wiki/Minutes-2025-05-28]]
+  + [[2025-05-28|https://github.com/math-comp/math-comp/wiki/Minutes-2025-05-28]]
   + [[2025-05-14|https://github.com/math-comp/math-comp/wiki/Minutes-2025-05-14]]
   + [[2025-04-30|https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-30]]
   + [[2025-04-16|https://github.com/math-comp/math-comp/wiki/Minutes-2025-04-16]]
