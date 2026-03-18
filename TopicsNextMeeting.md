@@ -39,7 +39,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 ## How to join
 
 https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
-~~https://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/hash/390ff5dc3d08630a3a56d9d890075e2f666b202c~~
+~~https ://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/hash/390ff5dc3d08630a3a56d9d890075e2f666b202c~~
 
 (if the meeting has not started yet, please wait a few minutes)
 
