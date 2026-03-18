@@ -1,3 +1,5 @@
+Minutes from 2017 to 2024:
+
 - 2024
   + [[December 11 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-12-11]]
   + [[November 27 | https://github.com/math-comp/math-comp/wiki/Minutes-2024-11-27]]
