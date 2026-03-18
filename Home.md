@@ -61,16 +61,16 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2026
-  + [2026-03-18|https://github.com/math-comp/math-comp/wiki/Minutes-2026-03-18]
-  + [2026-01-21|https://github.com/math-comp/math-comp/wiki/Minutes-2026-01-21]
-  + [2026-01-07|https://github.com/math-comp/math-comp/wiki/Minutes-2026-01-07]
+  + [[2026-03-18|https://github.com/math-comp/math-comp/wiki/Minutes-2026-03-18]]
+  + [[2026-01-21|https://github.com/math-comp/math-comp/wiki/Minutes-2026-01-21]]
+  + [[2026-01-07|https://github.com/math-comp/math-comp/wiki/Minutes-2026-01-07]]
 - 2025
-  + [[December 10 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-12-10]]
-  + [[November 26 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-26]]
-  + [[November 12 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-12]]
-  + [[October 15 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-10-15]]
-  + October 1st: no meeting (ITP)
-  + [[September 17 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-17]]
+  + [[2025-12-10|https://github.com/math-comp/math-comp/wiki/Minutes-2025-12-10]]
+  + [[2025-11-26|https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-26]]
+  + [[2025-11-12|https://github.com/math-comp/math-comp/wiki/Minutes-2025-11-12]]
+  + [[2025-10-15|https://github.com/math-comp/math-comp/wiki/Minutes-2025-10-15]]
+  + 2025-10-01: canceled
+  + [[2025-09-17|https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-17]]
   + [[September 03 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-09-03]]
   + [[August 20 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-08-20]]
   + [[July 23 | https://github.com/math-comp/math-comp/wiki/Minutes-2025-07-23]]
