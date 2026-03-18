@@ -1,21 +1,40 @@
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
-- appoint secretary for this meeting
+
 - we need to release (MC 2.5 doesn't compile on Rocq 9.2)
-- revise how we handle PR: many people reported being unwilling to contribute to mathcomp because it is intimidating or too hard; we have to find a way to welcome and integrate more PR. Example guidelines:
+
+- revise how we handle PR: many people reported being unwilling to contribute to mathcomp because it is intimidating or too hard;
+  we have to find a way to welcome and integrate more PR.
+
+  Example guidelines:
   1. systematically **thank** people for contribution
   2. lower the entry cost: be benevolent about minor changes, or push them ourselves,
   3. do not review drafts without approval from the author.
-- we need to find someone to maintain the website (Reynald will not do it anymore)
-- we need to find someone to do frequent backports from `mathcomp-analysis` / `unstable.v` (Reynald will not do it anymore)
-- https://github.com/math-comp/math-comp/pull/1544
+
+- PR triage (30 minutes)
+
+  + rocqnavi doc generation: https://github.com/math-comp/math-comp/pull/1534
+    * ref: https://github.com/math-comp/analysis/wiki/How-to-document
+
+  + normed vector types: https://github.com/math-comp/analysis/pull/1718
+
+  + status of Hahn-Banach: https://github.com/math-comp/analysis/pull/1889
+
+  + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
+
+  + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
+
 - zulip topics to communicate PRs "ready for review"
-- https://github.com/math-comp/math-comp/issues/1555
+
+- rule regarding deprecation:
+  + do not systematically delete deprecation warning after two cycles without a good reason
+
+- Recruiting: 
+  + Wanted: someone to maintain the website (mostly add conference papers about MathComp)
+  + Wanted: somegone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
+
 - bullet, indentation, controlling number of resulting goals... (again)
-- PR triage
-- pick a chair for next meeting
-- update the paper list on MathComp's website with recent papers (from CPP 2026 in particular)
 
 ## How to join
 
