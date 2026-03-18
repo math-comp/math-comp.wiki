@@ -38,7 +38,17 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 ## How to join
 
-https://webinaire.numerique.gouv.fr/meeting/signin/invite/74330/creator/23124/hash/390ff5dc3d08630a3a56d9d890075e2f666b202c
+cyril.cohen@inria.fr is inviting you to a meeting.
+
+Join the meeting:
+https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
+
+To join by phone instead, tap this: 0988830010,,7067542374#
+
+Looking for a different dial-in number?
+See meeting dial-in numbers: https://rendez-vous.renater.fr/meet/static/dialInInfo.html?room=zw4q6-f243e-tsmlq
+
+If also dialing-in through a room phone, join without connecting to audio: https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq#config.startSilent=true
 
 (if the meeting has not started yet, please wait a few minutes)
 
