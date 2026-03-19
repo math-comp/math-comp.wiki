@@ -2,11 +2,6 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
-- The names of subdirectories, e.g., `alg(_theory)/` and `num(_theory)/`: https://github.com/math-comp/math-comp/issues/1557
-
-- Revising the deprecation protocol: https://github.com/math-comp/math-comp/pull/1563
-  + When we deprecate internal definitions or lemmas, do we need to deprecate them?
-
 - PR triage (30 minutes)
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
@@ -18,6 +13,13 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Reviewer/co-maintainer of [the `lra`/`nra`/`psatz`/`ring`/`field` tactics](https://github.com/math-comp/math-comp/pull/1456): https://github.com/math-comp/math-comp/pull/1456#issuecomment-3355704106
 
 - bullet, indentation, controlling number of resulting goals... (again)
+
+- The names of subdirectories, e.g., `alg(_theory)/` and `num(_theory)/`: https://github.com/math-comp/math-comp/issues/1557
+
+- Revising the deprecation protocol: https://github.com/math-comp/math-comp/pull/1563
+  + When we deprecate internal definitions or lemmas, do we need to deprecate them?
+
+- Add new topic here
 
 ## How to join
 
