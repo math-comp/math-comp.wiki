@@ -11,7 +11,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
 
 - Recruiting:
-  + Wanted: somegone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
+  + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
   + Reviewer/co-maintainer of [the `lra`/`nra`/`psatz`/`ring`/`field` tactics](https://github.com/math-comp/math-comp/pull/1456): https://github.com/math-comp/math-comp/pull/1456#issuecomment-3355704106
 
 - bullet, indentation, controlling number of resulting goals... (again)
