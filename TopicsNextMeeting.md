@@ -4,6 +4,9 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - The names of subdirectories, e.g., `alg(_theory)/` and `num(_theory)/`: https://github.com/math-comp/math-comp/issues/1557
 
+- Revising the deprecation protocol: https://github.com/math-comp/math-comp/pull/1563
+  + When we deprecate internal definitions or lemmas, do we need to deprecate them?
+
 - PR triage (30 minutes)
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
