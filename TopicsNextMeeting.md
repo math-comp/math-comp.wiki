@@ -8,7 +8,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + `to_real`, `to_nneg`, and Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
-  + deprecating `GRing.addr_closed`: https://github.com/math-comp/math-comp/pull/1551
+  + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
 
 - Recruiting:
   + Wanted: somegone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
