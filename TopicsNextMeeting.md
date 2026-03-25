@@ -33,7 +33,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
 
-### 2026-03-18 meeting (at *1PM* CET = UTC+1)
+### 2026-03-18 meeting (at *1PM* CEST = UTC+2)
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: Reynald (taking notes, can be decided at the beginning of the meeting)
