@@ -2,6 +2,8 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
+- algebra file/directory naming (c.f., https://github.com/math-comp/math-comp/issues/1557 )
+
 - PR triage (30 minutes)
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
