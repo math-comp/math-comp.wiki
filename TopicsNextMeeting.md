@@ -1,6 +1,6 @@
-# Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
+# **France shifted to summertime, check your clock for 13:00 CEST**
 
-**France shifted to summertime, check your clock for 13:00 CEST**
+# Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
