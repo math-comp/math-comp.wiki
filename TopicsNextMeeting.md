@@ -1,5 +1,7 @@
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
 
+**France shifted to summertime, check your clock for 13:00 CEST**
+
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - The names of subdirectories, e.g., `alg(_theory)/` and `num(_theory)/`, and their re-exportation files, i.e., `all_<name_of_directory>.v`:
