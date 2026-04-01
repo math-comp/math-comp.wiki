@@ -35,6 +35,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
   + Revising the deprecation protocol: https://github.com/math-comp/math-comp/pull/1563
     * When we deprecate internal definitions or lemmas, do we need to deprecate them?
+    * `Fact` vs. `_subproof` vs. `#[local]`
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + `to_real`, `to_nneg`, and Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
