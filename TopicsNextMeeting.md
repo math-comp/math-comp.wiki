@@ -50,6 +50,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - postponed:
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
 
+- any sensible way to introduce a disjoint union "operator"
+
 - Add new topic here
 
 ## How to join
