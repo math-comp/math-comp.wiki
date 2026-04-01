@@ -6,16 +6,33 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - The names of subdirectories, e.g., `alg(_theory)/` and `num(_theory)/`, and their re-exportation files, i.e., `all_<name_of_directory>.v`:
   + https://github.com/math-comp/math-comp/issues/1557
-  + https://github.com/math-comp/math-comp/pull/1547
-  + https://github.com/math-comp/math-comp/issues/1505
+    * observation: `algebra/{alg,num}` are short, more informative names may help navigation
+    * observation: `algebra/alg/algebra.v` is hardly readable for a beginner
+    * observation: `alg` is to remember that we split `ssralg.v`
+    * NB: `ring_quotient.v`, `countalg.v`, `finalg.v` to `alg/`
+    * NB: `archimedean.v` not to be moved (why?)
+    * propositions:
+      - `num` -> `numerics`?
+      - `alg` -> `alg_hierarchy`, `alg_structures`?
+      - `alg` -> `algebraic_structures`? `num` -> `numeric_structures`?
+      - `algebra.v` -> `ring.v`? (modulo conflict with algebra tactics)
+    * observation: with `all_directoryname.v` files, an end-user application will start with
+      `Require Import all_abc all_cde etc.`; wouldn't `Require Import informativename1 informativename2` be better?
+      `all_` look superfluous
+      - proposition: what about using the `algebra/algebra.v` convention so that we can do `Require Import algebra`?
+      - NB: in MCA, this is `dir_theory/dir.v` in `theories` and `all_file.v` are used at the opam package level
+  + https://github.com/math-comp/math-comp/pull/1547 (alg -> alg_hierarchy, num_theory -> num_hierarchy)
+  + https://github.com/math-comp/math-comp/issues/1505 (naming of reexportation files)
 
 - PR triage (30 minutes)
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + `to_real`, `to_nneg`, and Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
-  + https://github.com/math-comp/math-comp/pull/1552
-  + https://github.com/math-comp/analysis/pull/1910, https://github.com/math-comp/analysis/pull/1848
+  + `and3` projections : https://github.com/math-comp/math-comp/pull/1552
+  + closure of an open interval:
+    * https://github.com/math-comp/analysis/pull/1910
+    * generalized by https://github.com/math-comp/analysis/pull/1848
   + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
 
 - Recruiting:
