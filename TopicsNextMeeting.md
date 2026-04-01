@@ -14,6 +14,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + `to_real`, `to_nneg`, and Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
+  + https://github.com/math-comp/math-comp/pull/1552
 
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
