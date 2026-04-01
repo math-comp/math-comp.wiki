@@ -16,6 +16,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
   + https://github.com/math-comp/math-comp/pull/1552
   + https://github.com/math-comp/analysis/pull/1910, https://github.com/math-comp/analysis/pull/1848
+  + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
 
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
