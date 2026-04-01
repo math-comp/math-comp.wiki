@@ -28,10 +28,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + `and3` projections : https://github.com/math-comp/math-comp/pull/1552
   + closure of an open interval:
     * https://github.com/math-comp/analysis/pull/1910
-```
-Lemma closure_itvoo (R : realFieldType) (a b : R) : a < b ->
-  closure `]a, b[%classic = `[a, b]%classic.
-```
+``` Lemma closure_itvoo (R : realFieldType) (a b : R) : a < b -> closure `]a, b[%classic = `[a, b]%classic. ```
 
     * generalized by https://github.com/math-comp/analysis/pull/1848
 `is_endless_porderType`, etc.
