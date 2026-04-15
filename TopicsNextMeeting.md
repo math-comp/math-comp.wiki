@@ -6,6 +6,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - lra/nra/psatz/ring/field without Stdlib ( https://github.com/math-comp/math-comp/pull/1456/ )
 - indentation checking ( https://github.com/rocq-prover/rfcs/pull/108 )
+- 2.6.0 release status
 - PR triaging:
   + exp -> pow: https://github.com/math-comp/math-comp/pull/1544
   + closure of an open interval:
