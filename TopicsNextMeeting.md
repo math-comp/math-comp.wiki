@@ -19,6 +19,12 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + deprecating the old `addr_closed`: https://github.com/math-comp/math-comp/pull/1551
   + tensor PR: https://github.com/math-comp/math-comp/pull/1535
+  + addition of sub-structures to MathComp-Analysis:
+    we have a use case with Hahn-Banach (https://github.com/math-comp/analysis/pull/1889),
+    we would like to merge it quickly to MathComp-Analysis to go on working on functional analysis,
+    however some intermediate structures about numerics belong to MathComp,
+    can we discuss how to proceed? (retrofitting to MathComp while experimenting in MathComp-Analysis without
+    being blocked)
 
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
