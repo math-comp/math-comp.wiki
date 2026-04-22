@@ -5,6 +5,7 @@
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - https://github.com/math-comp/math-comp/pull/1581 and https://github.com/math-comp/math-comp/pull/1582
+- `#[local] Lemma` or `#[local] Fact`
 - PR/issue triaging:
   + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
     * by PR https://github.com/math-comp/analysis/pull/1848
