@@ -13,7 +13,13 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * `is_endless_porderType`, etc.
   + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
-
+  + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
+    * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
+    * find a new name for `truncnD` so that we can add the symmetric one
+  + Eliminate the dependency from `orderedzmod` to `rings_modules_and_algebras`: https://github.com/math-comp/math-comp/pull/1560
+    * currently blocked by the fact that `nmodule` does not provide the `Algebra.Theory` module
+  + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
+    * decide what we do with the `DeprecatedSubOrder` module (do we still need instances on `sub_type`?): https://github.com/math-comp/math-comp/pull/1560
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
 
