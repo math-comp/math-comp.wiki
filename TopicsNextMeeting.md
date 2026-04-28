@@ -17,6 +17,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
     * this one has a pretty long TODO list and looking for volunteers
+    * Name conflicts of `ltEprod` and `lt_pair`
     * Remove `[POrder of T by <:]` and `[Order of T by <:]` https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
     * Also, eventually remove the suborder instances on `sub_type`?
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
