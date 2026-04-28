@@ -16,7 +16,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
     * this one has a pretty long TODO list and looking for volunteers
-    * decide what we do with the `DeprecatedSubOrder` module (do we still need instances on `sub_type`?): https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
+    * Remove `[POrder of T by <:]` and `[Order of T by <:]` https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
+    * Also, eventually remove the suborder instances on `sub_type`?
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
     * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
     * find a new name for `truncnD` so that we can add the symmetric one
