@@ -8,6 +8,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - https://github.com/math-comp/math-comp/pull/1581 and https://github.com/math-comp/math-comp/pull/1582
 - `#[local] Lemma` or `#[local] Fact` and `Let`
 - About [#1456 (lra/nra/psatz/ring/field without Stdlib)](https://github.com/math-comp/math-comp/pull/1456/) should we have a `field by tac` (:= `by field?; tac` without the warning) variant
+- [#1586 Documented but missing notations](https://github.com/math-comp/math-comp/pull/1586)
 - PR/issue triaging:
   + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
     * by PR https://github.com/math-comp/analysis/pull/1848
