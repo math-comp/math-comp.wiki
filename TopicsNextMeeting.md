@@ -4,11 +4,6 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
-- let's put `real_closed` into MathComp?
-- https://github.com/math-comp/math-comp/pull/1581 and https://github.com/math-comp/math-comp/pull/1582
-- `#[local] Lemma` or `#[local] Fact` and `Let`
-- About [#1456 (lra/nra/psatz/ring/field without Stdlib)](https://github.com/math-comp/math-comp/pull/1456/) should we have a `field by tac` (:= `by field?; tac` without the warning) variant
-- [#1586 Documented but missing notations](https://github.com/math-comp/math-comp/pull/1586)
 - PR/issue triaging:
   + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
     * by PR https://github.com/math-comp/analysis/pull/1848
@@ -23,7 +18,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
     * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
     * find a new name for `truncnD` so that we can add the symmetric one
-  + missing notations: https://github.com/math-comp/math-comp/pull/1586
   + tensor: https://github.com/math-comp/math-comp/pull/1535
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
