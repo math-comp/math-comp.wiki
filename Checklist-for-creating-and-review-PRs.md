@@ -59,12 +59,23 @@ Efficiency concerns may arise when manipulating more than one pull request on a 
 To do per-file and per-line performance comparisons between the `master` branch and your PR (say, `<your-branch>` branch) at the same time, try the following bash script. (See also: [the timing targets of `coq_makefile`](https://coq.inria.fr/doc/V8.19.2/refman/practical-tools/utilities.html#timing-targets-and-performance-testing), in the Coq reference manual)
 
 ```bash
+#!/bin/bash
 shopt -s globstar # not needed in zsh
-git reset --hard master
-make -C mathcomp clean
-make -C mathcomp Makefile.coq
-TIMING=before make -C mathcomp -f Makefile.coq make-pretty-timed-before
-git reset --hard <your-branch>
+BEFORE=master
+AFTER=<your-branch>
+
+git checkout $(git merge-base $BEFORE $AFTER) -- .
+make clean
+make Makefile.coq
+TIMING=before make -f Makefile.coq make-pretty-timed-before
+
+git checkout $AFTER -- .
 touch **/*.v
-TIMING=after make -C mathcomp -f Makefile.coq make-pretty-timed-after
+make clean
+make Makefile.coq
+TIMING=after make -f Makefile.coq make-pretty-timed-after
+
+make -f Makefile.coq print-pretty-timed-diff
+
+git reset --hard
 ```
