@@ -71,7 +71,6 @@ TIMING=before make -f Makefile.coq make-pretty-timed-before
 
 git checkout $AFTER -- .
 touch **/*.v
-make clean
 make Makefile.coq
 TIMING=after make -f Makefile.coq make-pretty-timed-after
 
