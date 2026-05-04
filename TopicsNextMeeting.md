@@ -13,8 +13,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
     * this one has a pretty long TODO list and looking for volunteers
     * Name conflicts of `ltEprod` and `lt_pair`
-    * Remove `[POrder of T by <:]` and `[Order of T by <:]` https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
-    * Also, eventually remove the suborder instances on `sub_type`?
+    * Remove the suborder instances on `sub_type`? They look like a compat layer with MC1 introduced during the HB port. https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
     * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
     * find a new name for `truncnD` so that we can add the symmetric one
