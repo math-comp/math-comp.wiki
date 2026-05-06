@@ -11,7 +11,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
-    * this one has a pretty long TODO list and looking for volunteers
     * Name conflicts of `ltEprod` and `lt_pair`
     * Remove the suborder instances on `sub_type`? They look like a compat layer with MC1 introduced during the HB port. https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
     * Introduce sub-semilattice structures and further split `lattice.v`? (MC 2.7)
