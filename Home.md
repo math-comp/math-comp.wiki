@@ -51,7 +51,7 @@ There are two regular meetings that are open to everybody:
   - Next meetings: **2026-05-13**, 2026-05-27, 2026-06-10, etc.
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month.
-  - Next Sharing day: **2026-04-29** (tentative).
+  - Next Sharing day: **2026-05-27** (tentative).
 
 ## Notes for the MathComp dev meeting organizer
 
