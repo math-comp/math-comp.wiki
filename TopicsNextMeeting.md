@@ -4,6 +4,10 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
+- MathComp sharing days:
+  + May 27th: https://github.com/math-comp/math-comp/wiki/MathcompSharingDays#16th-ed-2026-05-27
+  + probably no sharing day in June (because of a workshop)
+  + July 29th is the last day of ITP'26. Can we exceptionally schedule one earlier in July (8th or 15th)?
 - PR/issue triaging:
   + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
     * by PR https://github.com/math-comp/analysis/pull/1848
