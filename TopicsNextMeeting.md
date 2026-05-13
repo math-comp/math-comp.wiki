@@ -13,7 +13,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
     * by PR https://github.com/math-comp/analysis/pull/1848
     * `is_endless_porderType`, etc.
-  + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`, see https://github.com/math-comp/analysis/pull/1913
+  + tensor: https://github.com/math-comp/math-comp/pull/1535
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
   + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
     * Name conflicts of `ltEprod` and `lt_pair`
@@ -22,7 +22,9 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
     * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
     * find a new name for `truncnD` so that we can add the symmetric one
-  + tensor: https://github.com/math-comp/math-comp/pull/1535
+  + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`
+    https://github.com/math-comp/analysis/blob/af08f5e9a149993baf055b8577020fef56f001ce/theories/normedtype_theory/tvs.v#L687
+    https://github.com/math-comp/math-comp/issues/1536
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
 
