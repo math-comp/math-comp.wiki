@@ -10,8 +10,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + July 29th is the last day of ITP'26. Can we exceptionally schedule one earlier in July (8th or 15th)?
 - PR/issue triaging:
   + issue #1959, norms should be valued in a realtype to formalise analysis https://github.com/math-comp/analysis/issues/1959
-  + generalized of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
-    * by PR https://github.com/math-comp/analysis/pull/1848
+  + generalization of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
+    * by PR https://github.com/math-comp/analysis/pull/1848 and https://github.com/math-comp/math-comp/pull/1597
     * `is_endless_porderType`, etc.
   + tensor: https://github.com/math-comp/math-comp/pull/1535
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
