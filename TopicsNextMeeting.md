@@ -4,21 +4,8 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
-- MathComp sharing days:
-  + May 27th: https://github.com/math-comp/math-comp/wiki/MathcompSharingDays#16th-ed-2026-05-27
-  + probably no sharing day in June (because of a workshop)
-  + July 29th is the last day of ITP'26. Can we exceptionally schedule one earlier in July (8th or 15th)?
 - PR/issue triaging:
-  + issue #1959, norms should be valued in a realtype to formalise analysis https://github.com/math-comp/analysis/issues/1959
-  + generalization of closure of an open interval (https://github.com/math-comp/analysis/pull/1910)
-    * by PR https://github.com/math-comp/analysis/pull/1848 and https://github.com/math-comp/math-comp/pull/1597
-    * `is_endless_porderType`, etc.
-  + tensor: https://github.com/math-comp/math-comp/pull/1535
   + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
-  + Split `order.v`: https://github.com/math-comp/math-comp/pull/1580
-    * Name conflicts of `ltEprod` and `lt_pair`
-    * Remove the suborder instances on `sub_type`? They look like a compat layer with MC1 introduced during the HB port. https://github.com/math-comp/math-comp/issues/1583 https://github.com/math-comp/math-comp/pull/1584
-    * Introduce sub-semilattice structures and further split `lattice.v`? (MC 2.7)
   + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
     * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
     * find a new name for `truncnD` so that we can add the symmetric one
