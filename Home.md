@@ -48,7 +48,7 @@ There are two regular meetings that are open to everybody:
     + i.e., CEST = UTC+2 summer time (from the last week of March until the last week of October)
     + or CET = UTC+1 o.w.
   - ✍️ You can put to the agenda any topic of interest.
-  - Next meetings: **2026-05-13**, 2026-05-27, 2026-06-10, etc.
+  - Next meetings: **2026-05-27**, 2026-06-10, 2026-06-17, etc.
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month.
   - Next Sharing day: **2026-05-27** (tentative).
