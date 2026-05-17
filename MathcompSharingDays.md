@@ -15,11 +15,12 @@ Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp
 
 To be announced on Zulip and Discourse.
 
-See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more indications on how to join.
+See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more instructions on how to join.
 
 Registered participants:
 - Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00
 - Reynald Affeldt 10:00-12:00 13:00-17:00 (Tokyo)
+- Marie Kerjean 10:00-12:00 13:00-17:00 (Tokyo)
 
 ## 15th ed.: 2026-02-25
 
