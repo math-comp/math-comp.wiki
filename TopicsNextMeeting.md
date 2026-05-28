@@ -5,13 +5,7 @@
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - PR/issue triaging:
-  + generalize RHS and LHS: https://github.com/math-comp/math-comp/issues/1555
-  + Archimedean lemmas: https://github.com/math-comp/math-comp/pull/1510
-    * find a new name for the old Archimedean mixin (now a factory) `NumDomain_hasFloorCeilTruncn`
-    * find a new name for `truncnD` so that we can add the symmetric one
-  + Documentation on the necessity to use an explicit scalar law `s` in `{linear _ -> _ | s}`
-    https://github.com/math-comp/analysis/blob/af08f5e9a149993baf055b8577020fef56f001ce/theories/normedtype_theory/tvs.v#L687
-    https://github.com/math-comp/math-comp/issues/1536
+  + ?
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
 
@@ -28,7 +22,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 ~~[[Instructions to join the meeting|https://github.com/math-comp/math-comp/wiki/Help-Visio-Inria]]~~ (old instructions?)
 
-### 2026-05-27 meeting (at *1PM* CEST = UTC+2)
+### 2026-06-10 meeting (at *1PM* CEST = UTC+2)
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: Reynald (taking notes, can be decided at the beginning of the meeting)
+- *Secretary*: Reynald (taking notes, alternative secretary can be decided at the beginning of the meeting)
