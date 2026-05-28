@@ -10,6 +10,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
 
 - bullet, indentation, controlling number of resulting goals... (again)
+- Printing issue with the name of structures defined in `nmodule.v` https://github.com/math-comp/math-comp/issues/1564
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
 
