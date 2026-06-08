@@ -4,7 +4,9 @@
 
 # Nix installation
 
-Follow the instructions at https://nixos.org/download.html
+[NB: this section overlaps with https://github.com/rocq-community/coq-nix-toolbox/blob/master/README.md]
+
+Follow the instructions at https://nixos.org/download.html.
 
 Pre-requisite for the rest. Needs to be done once on a machine.
 
