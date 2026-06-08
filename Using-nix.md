@@ -4,7 +4,7 @@
 
 # Nix installation
 
-[NB: this section overlaps with https://github.com/rocq-community/coq-nix-toolbox/blob/master/README.md]
+NB: this section overlaps with https://github.com/rocq-community/coq-nix-toolbox/blob/master/README.md
 
 Follow the instructions at https://nixos.org/download.html.
 
