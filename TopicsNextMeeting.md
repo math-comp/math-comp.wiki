@@ -6,7 +6,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - PR/issue triaging:
   + https://github.com/math-comp/analysis/pull/1970 Who's willing to work on that ? 
-  + https://github.com/math-comp/analysis/pull/1889 Hahn-Banach PR's CI does go through, as this PR depends on some intermediate lemmas which have been merged in mathcomp (last released version). So depending if we compile with the most recent version of mathcomp or not, the additional lemmas need to be added to the PR or not, and as the CI checks both versions, it fails.
+  
 - Recruiting:
   + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
 
