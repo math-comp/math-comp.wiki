@@ -4,14 +4,8 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
-- PR/issue triaging:
-  + https://github.com/math-comp/analysis/pull/1970 Who's willing to work on that ? 
-  
-- Recruiting:
-  + Wanted: someone to do the frequent backports from `mathcomp-analysis` / `unstable.v`
-
 - bullet, indentation, controlling number of resulting goals... (again)
-- Printing issue with the name of structures defined in `nmodule.v` https://github.com/math-comp/math-comp/issues/1564
+
 - Instances on `fun ... => key ...` https://github.com/rocq-prover/rocq/issues/22095 https://github.com/math-comp/hierarchy-builder/pull/594 https://github.com/math-comp/math-comp/pull/1607
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
