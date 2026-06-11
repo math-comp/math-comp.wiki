@@ -4,7 +4,7 @@
 
 # Nix installation
 
-NB: this section overlaps with https://github.com/rocq-community/coq-nix-toolbox/blob/master/README.md
+NB: this section overlaps with the [documentation of the rocq-nix-toolbox](https://github.com/rocq-community/coq-nix-toolbox/blob/master/README.md).
 
 Follow the instructions at https://nixos.org/download.html.
 
@@ -32,7 +32,9 @@ In a directory containing a `default.nix` or `shell.nix` file:
 ```bash
 nix-shell
 ```
-[NB: for MathComp-Analysis `nix-shell --argstr job mathcomp-analysis-single` (temporary fix [2026-06-08])]
+[NB: exception: for MathComp-Analysis, do `nix-shell --argstr job mathcomp-analysis-single`,
+ as of [2026-06-08] this is a temporary situation, that should be fixed soon by
+ [PR 1993](https://github.com/math-comp/analysis/pull/1993)]
 
 - This will download and build the required packages, wait until you get a shell.
 - You need to type this command every time you open a new terminal.
@@ -40,6 +42,12 @@ nix-shell
 If appropriate configuration files are present at the root of the directory, you should now be a in context where you can develop on the current library.
 
 You are now in the correct work environment. You can run `make` and do whatever you are accustomed to do with Rocq.
+
+## Nix Example: Work with the last version of the rocq-nix-toolbox
+
+```coq
+nix-shell https://github.com/rocq-community/coq-nix-toolbox/archive/master.tar.gz --arg do-nothing true
+```
 
 ## Nix Example: Instantaneously work on a branch
 
