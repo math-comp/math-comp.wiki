@@ -32,9 +32,6 @@ In a directory containing a `default.nix` or `shell.nix` file:
 ```bash
 nix-shell
 ```
-[NB: exception: for MathComp-Analysis, do `nix-shell --argstr job mathcomp-analysis-single`,
- as of [2026-06-08] this is a temporary situation, that should be fixed soon by
- [PR 1993](https://github.com/math-comp/analysis/pull/1993)]
 
 - This will download and build the required packages, wait until you get a shell.
 - You need to type this command every time you open a new terminal.
