@@ -11,6 +11,15 @@ Generic announcement:
 Dear Rocq/Coq and [Mathematical components library](https://github.com/math-comp/math-comp) users, we are pleased to announce our [insert number here]th [“Mathcomp sharing day”](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays). On [insert data here], from 10am to 5pm Paris time, MathComp users, from enthusiasts to experts, are welcome to casually meetup online and engage in various activity from contributing to MathComp (fixing bugs, solving issues, adding features, integrating external developments to MathComp, etc) to discussions on future directions of MathComp.
 ```
 
+## 17th ed.: 2026-07-15
+
+To be announced on Zulip and Discourse.
+
+See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more instructions on how to join.
+
+Registered participants:
+- Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00
+
 ## 16th ed.: 2026-05-27
 
 Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237981-Announcements/topic/New.20announcements.20on.20Discourse/near/595853535) and [Discourse](https://discourse.rocq-prover.org/t/sixteenth-mathcomp-sharing-day/3031).
