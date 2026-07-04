@@ -19,6 +19,7 @@ See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join fo
 
 Registered participants:
 - Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00
+- Reynald Affeldt 10:00-17:00 (Tokyo)
 
 ## 16th ed.: 2026-05-27
 
