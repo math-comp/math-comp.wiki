@@ -8,6 +8,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - Instances on `fun ... => key ...` https://github.com/rocq-prover/rocq/issues/22095 https://github.com/math-comp/hierarchy-builder/pull/594 https://github.com/math-comp/math-comp/pull/1607
 
+- serious slowdown (x4) on Coq-Combi between 2.5.0 and 2.6.0: https://github.com/math-comp/Coq-Combi/pull/18
+
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
 
 ## How to join
