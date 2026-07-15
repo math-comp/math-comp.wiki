@@ -18,7 +18,7 @@ Announced on [Zulip](https://rocq-prover.zulipchat.com/#narrow/channel/237981-An
 See https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting#how-to-join for more instructions on how to join.
 
 Registered participants:
-- Kazuhiko Sakaguchi 10:00-11:30, 13:00-17:00 (UTC+2)
+- Kazuhiko Sakaguchi 7:00-9:00, ~10:00-11:30,~ 13:00-17:00 (UTC+2)
 - Reynald Affeldt 10:00-17:00 (Tokyo)
 - Pierre Roux 9:00-12:00 14:00-17:00 (UTC+2)
 
