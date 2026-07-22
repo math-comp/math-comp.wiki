@@ -13,6 +13,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - PR triage
   + [#1580](https://github.com/math-comp/math-comp/pull/1580): Split `order.v`
   + [#1600](https://github.com/math-comp/math-comp/pull/1600): Remove `pz` (potentially-zero)
+- [#math-comp users > compile time and memory consumption](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/compile.20time.20and.20memory.20consumption/with/611929297)
 - pick a date/chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
