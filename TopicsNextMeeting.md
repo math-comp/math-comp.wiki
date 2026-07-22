@@ -4,6 +4,7 @@
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
+- pick a secretary
 - bullet, indentation, controlling number of resulting goals... (again)
 - Instances on `fun ... => key ...` https://github.com/rocq-prover/rocq/issues/22095 https://github.com/math-comp/hierarchy-builder/pull/594 https://github.com/math-comp/math-comp/pull/1607
 - serious slowdown (x4) on Coq-Combi between 2.5.0 and 2.6.0: https://github.com/math-comp/Coq-Combi/pull/18
@@ -12,6 +13,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - PR triage
   + [#1580](https://github.com/math-comp/math-comp/pull/1580): Split `order.v`
   + [#1600](https://github.com/math-comp/math-comp/pull/1600): Remove `pz` (potentially-zero)
+- pick a date/chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
 
@@ -26,5 +28,5 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 ### 2026-06-10 meeting (at *1PM* CEST = UTC+2)
 
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: Reynald (taking notes, alternative secretary can be decided at the beginning of the meeting)
+- *Chair*: Pierre (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
+- *Secretary*: ? (taking notes, alternative secretary can be decided at the beginning of the meeting)
