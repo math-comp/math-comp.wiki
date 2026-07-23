@@ -6,14 +6,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - pick a secretary
 - bullet, indentation, controlling number of resulting goals... (again)
-- Instances on `fun ... => key ...` https://github.com/rocq-prover/rocq/issues/22095 https://github.com/math-comp/hierarchy-builder/pull/594 https://github.com/math-comp/math-comp/pull/1607
-- serious slowdown (x4) on Coq-Combi between 2.5.0 and 2.6.0: https://github.com/math-comp/Coq-Combi/pull/18
-- Printing issue with the name of structures defined in `nmodule.v` https://github.com/math-comp/math-comp/issues/1564
-- drop 9.0 ? [#1622](https://github.com/math-comp/math-comp/pull/1622)
-- PR triage
-  + [#1580](https://github.com/math-comp/math-comp/pull/1580): Split `order.v`
-  + [#1600](https://github.com/math-comp/math-comp/pull/1600): Remove `pz` (potentially-zero)
-- [#math-comp users > compile time and memory consumption](https://rocq-prover.zulipchat.com/#narrow/channel/237664-math-comp-users/topic/compile.20time.20and.20memory.20consumption/with/611929297)
+- pairs Lean/Rocq see [#FMPSI26 > Lean to Rocq : rating candidate pairs.](https://rocq-prover.zulipchat.com/#narrow/channel/612115-FMPSI26/topic/Lean.20to.20Rocq.20.3A.20rating.20candidate.20pairs.2E/with/606646727)
 - pick a date/chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
