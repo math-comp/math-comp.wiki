@@ -5,8 +5,10 @@
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
-- bullet, indentation, controlling number of resulting goals... (again)
 - pairs Lean/Rocq see [#FMPSI26 > Lean to Rocq : rating candidate pairs.](https://rocq-prover.zulipchat.com/#narrow/channel/612115-FMPSI26/topic/Lean.20to.20Rocq.20.3A.20rating.20candidate.20pairs.2E/with/606646727)
+- content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
+- what to do with so much red in the CI ? robustness of gitlab CI ?
+- bullet, indentation, controlling number of resulting goals... (again)
 - pick a date/chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
