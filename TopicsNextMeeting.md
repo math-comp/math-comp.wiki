@@ -8,6 +8,14 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - pairs Lean/Rocq see [#FMPSI26 > Lean to Rocq : rating candidate pairs.](https://rocq-prover.zulipchat.com/#narrow/channel/612115-FMPSI26/topic/Lean.20to.20Rocq.20.3A.20rating.20candidate.20pairs.2E/with/606646727)
 - content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
 - what to do with so much red in the CI ? robustness of gitlab CI ?
+- PR triage
+  - [#1641](https://github.com/math-comp/math-comp/pull/1641)
+  - [#1631](https://github.com/math-comp/math-comp/pull/1631)
+  - [#1627](https://github.com/math-comp/math-comp/pull/1627)
+  - [#1623](https://github.com/math-comp/math-comp/pull/1623)
+  - [#1616](https://github.com/math-comp/math-comp/pull/1616)
+  - [#1611](https://github.com/math-comp/math-comp/pull/1611)
+  - [#1202](https://github.com/math-comp/math-comp/pull/1202)
 - bullet, indentation, controlling number of resulting goals... (again)
 - pick a date/chair for next meeting
 
