@@ -17,6 +17,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   - [#1611](https://github.com/math-comp/math-comp/pull/1611)
   - [#1202](https://github.com/math-comp/math-comp/pull/1202)
 - bullet, indentation, controlling number of resulting goals... (again)
+- rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - pick a date/chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
