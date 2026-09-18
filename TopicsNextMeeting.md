@@ -1,4 +1,4 @@
-# **France shifted to summertime, check your clock for 14:30 CEST**
+# **France shifted to summertime, check your clock for 9:30 CEST**
 
 # Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
 
