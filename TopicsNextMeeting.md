@@ -12,6 +12,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   - [#1616](https://github.com/math-comp/math-comp/pull/1616)
   - [#1611](https://github.com/math-comp/math-comp/pull/1611)
   - [#1202](https://github.com/math-comp/math-comp/pull/1202)
+  - [analysis#1963](https://github.com/math-comp/analysis/pull/1963)
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - pick a date/chair for next meeting
