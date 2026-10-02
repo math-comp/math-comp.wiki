@@ -1,6 +1,24 @@
-# **France shifted to summertime, check your clock for 9:30 CEST**
+# Topics for the next meeting
 
-# Topics for the [[next meeting|https://github.com/math-comp/math-comp/wiki#minutes-of-the-regular-mathcomp-dev-meeting-]]
+## Time:
+
+- France CEST(UTC + 2) 09:30
+- Japan JST 16:30 (when summer time in France)
+
+## How to join
+
+https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
+
+(if the meeting has not started yet, please wait a few minutes)
+
+## 2026-10-16 meeting
+
+- *Chair*: leading the meeting, to be decided at each meeting for the next one, should send the reminder or cancel if no topics
+  + by default: Cyril
+- *Secretary*: taking notes, alternative secretary can be decided at the beginning of the meeting
+  + by default: Reynald
+
+# Topics
 
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
@@ -17,17 +35,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + What's the status on decorelation of norm codomain and scalar field [#1605](https://github.com/math-comp/math-comp/pull/1605) ?
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
-- pick a date/chair for next meeting
+- pick a chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
 
-## How to join
 
-https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
-
-(if the meeting has not started yet, please wait a few minutes)
-
-### 2026-10-16 meeting (at *2.30PM* CEST = UTC+2)
-
-- *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
-- *Secretary*: ? (taking notes, alternative secretary can be decided at the beginning of the meeting)
