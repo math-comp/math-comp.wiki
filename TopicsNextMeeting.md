@@ -6,14 +6,15 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - pick a secretary
 - content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
+  + as a follow-up of the last meeting
+- list our needs and limits w.r.t. AI (in particular to help with future PRs), e.g.:
+  + brute-forcing a result is not ok for a library
+  + accept only things that we would have wanted as human beings
+  + etc.
 - PR triage
-  - [#1627](https://github.com/math-comp/math-comp/pull/1627)
-  - [#1623](https://github.com/math-comp/math-comp/pull/1623)
-  - [#1616](https://github.com/math-comp/math-comp/pull/1616)
-  - [#1611](https://github.com/math-comp/math-comp/pull/1611)
-  - [#1202](https://github.com/math-comp/math-comp/pull/1202)
-  - [analysis#1963](https://github.com/math-comp/analysis/pull/1963)
-  - What's the status on decorelation of norm codomain and scalar field [#1605](https://github.com/math-comp/math-comp/pull/1605) ?
+  + [#1627](https://github.com/math-comp/math-comp/pull/1627)
+    * provided Florent attends
+  + What's the status on decorelation of norm codomain and scalar field [#1605](https://github.com/math-comp/math-comp/pull/1605) ?
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - pick a date/chair for next meeting
@@ -26,7 +27,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 (if the meeting has not started yet, please wait a few minutes)
 
-### 2026-10-02 meeting (at *2.30PM* CEST = UTC+2)
+### 2026-10-16 meeting (at *2.30PM* CEST = UTC+2)
 
 - *Chair*: Cyril (leading the meeting, to be decided at each meeting for the next one, should send the reminder / cancel if no topics)
 - *Secretary*: ? (taking notes, alternative secretary can be decided at the beginning of the meeting)
