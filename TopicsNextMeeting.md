@@ -23,6 +23,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
+- Rocq [#22559](https://github.com/rocq-prover/rocq/pull/22559)
 - content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
   + as a follow-up of the last meeting
 - list our needs and limits w.r.t. AI (in particular to help with future PRs), e.g.:
