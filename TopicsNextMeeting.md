@@ -30,6 +30,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + brute-forcing a result is not ok for a library
   + accept only things that we would have wanted as human beings
   + etc.
+- Since the MathComp meetings have been moved to Fridays, shall we move the sharing days to Fridays?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
     * provided Florent attends
