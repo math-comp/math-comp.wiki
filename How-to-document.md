@@ -3,9 +3,9 @@
 The purpose of this wiki entry is to summarize how to document
 MathComp scripts so that:
 - they are useful, and
-- they render ok with the MathComp documentation tool based on `coqdoc`.
+- they render ok with the MathComp documentation tool `Rocqnavi`.
 
-The generated HTML pages contain most comments and the code without the proofs
+The generated HTML pages contain most comments and the code without unfoldable proof scripts
 (and no `Local` lemmas which appear as blank lines).
 
 Basic rules for comments in scripts:
@@ -45,9 +45,9 @@ Basic rules for comments in scripts:
 (* Acknowledgments: people                                                   *)
 (*****************************************************************************)
 ```
-- we may indicate clearly when a comment is a todo (`TODO`:) or a memo (`NB:`)
+- we may indicate clearly when a comment is a todo (`TODO:`) or a memo (`NB:`)
   + however, TODOs should better be github issues
-  + it is better to put the date and the name of the author with a TODO or an NB
+  + it is better to put the date and the name of the author with a TODO or a NB
 - comments inside the source code can also use markdown:
 ```
 (**md comment *)
