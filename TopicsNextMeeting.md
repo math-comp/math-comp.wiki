@@ -1,5 +1,7 @@
 # Topics for the next meeting
 
+<img width="270" height="216" alt="rocqy-chocolat" src="https://github.com/user-attachments/assets/e3e468a9-7d60-40d4-90ed-75fea50c4f3f" />
+
 ## Time:
 
 - France CEST(UTC + 2) 09:30
