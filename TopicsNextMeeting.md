@@ -36,6 +36,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
     * provided Florent attends
+  + [#1647](https://github.com/math-comp/math-comp/pull/1647)
+  + [#1623](https://github.com/math-comp/math-comp/pull/1623) and [#1616](https://github.com/math-comp/math-comp/pull/1616)
   + What's the status on decorelation of norm codomain and scalar field [#1605](https://github.com/math-comp/math-comp/pull/1605) ?
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
