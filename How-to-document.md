@@ -16,24 +16,31 @@ Basic rules for comments in scripts:
     from actually reading the documentation. There are some exceptions for some
     particularly important theorems.
 - only sentences are expected to end with a "."
+- sections and bullets are the ones of markdown
 - typical header:
 ```
-(*****************************************************************************)
-(*                             Centered Title                                *)
+(**md*************************************************************************)
+(* # Centered Title                                                          *)
 (*                                                                           *)
 (* Some introductory text: what is this file about, instructions to use this *)
 (* file, etc.                                                                *)
 (*                                                                           *)
 (* Reference: bib entry if any                                               *)
 (*                                                                           *)
-(* * Section Name                                                            *)
-(*   definition == prose explanation of the definition and its parameters    *)
-(*     notation == prose explanation, scope information should appear nearby *)
-(*   structType == name of structures should make clear the corresponding    *)
-(*                 HB structure with the following sentence:                 *) 
-(*                 "The HB class is Xyz."                                    *)
-(*     shortcut := a shortcut can be explained with (pseudo-)code instead of *)
-(*                 prose                                                     *)
+(* ## Section Name                                                           *)
+(*                                                                           *)
+(* `definition`                                                              *)
+(* : prose explanation of the definition and its parameters                  *)
+(*                                                                           *)
+(* `notation`                                                                *)
+(* : prose explanation, scope information should appear nearby               *)
+(*                                                                           *)
+(* `structType`                                                              *)
+(* : name of structures should make clear the corresponding HB structure     *)
+(* : HB structure with the following sentence: "The HB class is Xyz."        *)
+(*                                                                           *)
+(* `shortcut`                                                                *)
+(* : := a shortcut can be explained with (pseudo-)code instead of prose.     *)
 (*                                                                           *)
 (* Acknowledgments: people                                                   *)
 (*****************************************************************************)
@@ -41,15 +48,7 @@ Basic rules for comments in scripts:
 - we may indicate clearly when a comment is a todo (`TODO`:) or a memo (`NB:`)
   + however, TODOs should better be github issues
   + it is better to put the date and the name of the author with a TODO or an NB
-- section names can also appear within the file
+- comments inside the source code can also use markdown:
 ```
-(** * level1sectionname *)
-(** ** level2sectionname *)
-```
-- bullets:
-```
-(* blah
-- blah1
-- blah2
-*)
+(**md comment *)
 ```
