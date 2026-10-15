@@ -1,6 +1,6 @@
 # Topics for the next meeting
 
-<img width="270" height="216" alt="rocqy-chocolat" src="https://github.com/user-attachments/assets/e3e468a9-7d60-40d4-90ed-75fea50c4f3f" />
+<img width="1350" height="1080" alt="rocqy-chocolat" src="https://github.com/user-attachments/assets/cec36ce0-afb4-42f1-ab06-530176238426" />
 
 ## Time:
 
