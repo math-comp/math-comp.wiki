@@ -28,10 +28,13 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - Rocq [#22559](https://github.com/rocq-prover/rocq/pull/22559)
 - content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
   + as a follow-up of the last meeting
-- list our needs and limits w.r.t. AI (in particular to help with future PRs), e.g.:
-  + brute-forcing a result is not ok for a library
-  + accept only things that we would have wanted as human beings
-  + etc.
+- list our needs and limits w.r.t. AI (in particular to help with future PRs).
+  + e.g.:
+    * brute-forcing a result is not ok for a library
+    * accept only things that we would have wanted as human beings
+    * etc.
+  + examples of PR:
+    * https://github.com/math-comp/math-comp/pull/1611
 - Since the MathComp meetings have been moved to Fridays, shall we move the sharing days to Fridays?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
