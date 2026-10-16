@@ -41,6 +41,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + What's the status on decorelation of norm codomain and scalar field [#1605](https://github.com/math-comp/math-comp/pull/1605) ?
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
+- change the link for the visio (renater's service being discontinued next December)
 - pick a chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
