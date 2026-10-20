@@ -29,6 +29,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + as a follow-up of the last meeting
 - list our needs and limits w.r.t. AI (in particular to help with future PRs)
   + cont'd from last meeting
+- Quick account on how is going the PR adapting MathComp to univ poly ?
 - Since the MathComp meetings have been moved to Fridays, shall we move the sharing days to Fridays?
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
