@@ -25,12 +25,9 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
-- content of algebraic_hierarchy.v [#1642](https://github.com/math-comp/math-comp/pull/1642#issuecomment-5439089137)
-  + as a follow-up of the last meeting
 - list our needs and limits w.r.t. AI (in particular to help with future PRs)
   + cont'd from last meeting
 - Quick account on how is going the PR adapting MathComp to univ poly ?
-- Since the MathComp meetings have been moved to Fridays, shall we move the sharing days to Fridays?
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
