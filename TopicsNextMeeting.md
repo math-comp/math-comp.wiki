@@ -34,6 +34,9 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * provided Florent attends
   + [#1647](https://github.com/math-comp/math-comp/pull/1647)
   + [#1623](https://github.com/math-comp/math-comp/pull/1623) and [#1616](https://github.com/math-comp/math-comp/pull/1616)
+  + [#1656](https://github.com/math-comp/math-comp/pull/1656) (start port of `near` to MathComp)
+  + [#1654](https://github.com/math-comp/math-comp/pull/1654) (quotient of left modules)
+  + [#1657](https://github.com/math-comp/math-comp/pull/1657) (using preorder for intervals)
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
