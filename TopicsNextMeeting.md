@@ -39,6 +39,8 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * This is a first step towards merging [Tensor spaces](https://github.com/math-comp/analysis/pull/1970)
   + [#1657](https://github.com/math-comp/math-comp/pull/1657) (using preorder for intervals)
   + Robot-rocq as a library of scalar product that has been useful for robotics, differential equations, statistics, and verification of security protocols. It would make sense to have it in MathComp. How?
+  + semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
+  + transitive order type below a preorder (requirement for bridge with floating points in Flocq)
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
