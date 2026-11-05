@@ -13,7 +13,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 (if the meeting has not started yet, please wait a few minutes)
 
-## 2026-10-16 meeting
+## 2026-11-?? meeting
 
 - *Chair*: leading the meeting, to be decided at each meeting for the next one, should send the reminder or cancel if no topics
   + by default: Cyril
