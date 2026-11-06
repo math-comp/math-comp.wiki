@@ -28,6 +28,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - list our needs and limits w.r.t. AI (in particular to help with future PRs)
   + cont'd from last meeting
 - Quick account on how is going the PR adapting MathComp to univ poly ?
+- [#1648](https://github.com/math-comp/math-comp/pull/1648) (Adapt to Rocq [#22548](https://github.com/rocq-prover/rocq/pull/22548) )
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
