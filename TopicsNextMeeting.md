@@ -29,6 +29,9 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + cont'd from last meeting
 - Quick account on how is going the PR adapting MathComp to univ poly ?
 - [#1648](https://github.com/math-comp/math-comp/pull/1648) (Adapt to Rocq [#22548](https://github.com/rocq-prover/rocq/pull/22548) )
+- Robot-rocq as a library of scalar product that has been useful for robotics, differential equations, statistics, and verification of security protocols. It would make sense to have it in MathComp. How?
+- semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
+- transitive order type below a preorder (requirement for bridge with floating points in Flocq)
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
@@ -39,9 +42,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#1654](https://github.com/math-comp/math-comp/pull/1654) (quotient of left modules)
     * This is a first step towards merging [Tensor spaces](https://github.com/math-comp/analysis/pull/1970)
   + [#1657](https://github.com/math-comp/math-comp/pull/1657) (using preorder for intervals)
-  + Robot-rocq as a library of scalar product that has been useful for robotics, differential equations, statistics, and verification of security protocols. It would make sense to have it in MathComp. How?
-  + semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
-  + transitive order type below a preorder (requirement for bridge with floating points in Flocq)
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
