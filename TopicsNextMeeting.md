@@ -32,6 +32,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - Robot-rocq as a library of scalar product that has been useful for robotics, differential equations, statistics, and verification of security protocols. It would make sense to have it in MathComp. How?
 - semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
 - transitive order type below a preorder (requirement for bridge with floating points in Flocq)
+- [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
@@ -49,7 +50,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
-- [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
 - MathComp sharing day on Nov. 30th?
 - pick a chair for next meeting
 
