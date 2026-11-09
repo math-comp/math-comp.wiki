@@ -49,6 +49,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
   + [#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
+  + [#2086](https://github.com/math-comp/analysis/pull/2086) (Rintegral_gt0)
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
     * to include lemmas such as [these][https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497]
 - bullet, indentation, controlling number of resulting goals... (again)
