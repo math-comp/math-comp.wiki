@@ -42,6 +42,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#1623](https://github.com/math-comp/math-comp/pull/1623) and [#1616](https://github.com/math-comp/math-comp/pull/1616)
   + "That's enough! The end is near." ^_^ [#1656](https://github.com/math-comp/math-comp/pull/1656) (start port of `near` to MathComp)
     * real-closed PR: [#93](https://github.com/math-comp/real-closed/pull/93)
+    * related MathComp issue: [#1655](https://github.com/math-comp/math-comp/issues/1655)
   + [#1654](https://github.com/math-comp/math-comp/pull/1654) (quotient of left modules)
     * This is a first step towards merging [Tensor spaces](https://github.com/math-comp/analysis/pull/1970)
   + [#1657](https://github.com/math-comp/math-comp/pull/1657) (using preorder for intervals)
