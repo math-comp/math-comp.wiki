@@ -44,11 +44,11 @@ Feel free to contribute! If you experience problems with writing, please contact
 
 There are two regular meetings that are open to everybody:
 1. [[the MathComp-dev meeting|https://github.com/math-comp/math-comp/wiki/TopicsNextMeeting]] 🛠️ 
-  - This meeting takes place every 2 weeks, on Friday 14:30, Paris Time
+  - This meeting takes place every 2 weeks, on Monday 14:00, Paris Time
     + i.e., CEST = UTC+2 summer time (from the last week of March until the last week of October)
     + or CET = UTC+1 o.w.
   - ✍️ You can put to the agenda any topic of interest.
-  - Next meetings: 2026-11-?? (TBD)
+  - Next meetings: 2026-11-17
 2. [Mathcomp sharing days](https://github.com/math-comp/math-comp/wiki/MathcompSharingDays) 🥳 
   - This meeting takes place the last Wednesday of every month.
   - Next Sharing days: TBD
@@ -61,6 +61,7 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2026
+  + [[2026-11-10|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9011%E2%80%9010]]
   + [[2026-10-23|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9010%E2%80%9023]]
   + [[2026-10-16|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9010%E2%80%9016]]
   + [[2026-10-02|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9010%E2%80%9002]]
