@@ -33,6 +33,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
 - transitive order type below a preorder (requirement for bridge with floating points in Flocq)
 - [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
+- Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
   + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
