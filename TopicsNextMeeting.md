@@ -4,8 +4,8 @@
 
 ## Time:
 
-- France CEST(UTC + 2) 09:30
-- Japan JST 16:30 (when summer time in France)
+- France CEST(UTC + 2) 14:00
+- Japan JST 22:00 (when winter time in France)
 
 ## How to join
 
@@ -13,7 +13,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 (if the meeting has not started yet, please wait a few minutes)
 
-## 2026-11-?? meeting
+## 2026-11-17 meeting
 
 - *Chair*: leading the meeting, to be decided at each meeting for the next one, should send the reminder or cancel if no topics
   + by default: Cyril
@@ -25,17 +25,11 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
-- list our needs and limits w.r.t. AI (in particular to help with future PRs)
-  + cont'd from last meeting
-- Quick account on how is going the PR adapting MathComp to univ poly ?
-- [#1648](https://github.com/math-comp/math-comp/pull/1648) (Adapt to Rocq [#22548](https://github.com/rocq-prover/rocq/pull/22548) )
-- Robot-rocq as a library of scalar product that has been useful for robotics, differential equations, statistics, and verification of security protocols. It would make sense to have it in MathComp. How?
-- semiRingType depending on Monoid (requirement for bridge with floating points in Flocq)
-- transitive order type below a preorder (requirement for bridge with floating points in Flocq)
+- (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
 - [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
+  + TODO
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
-  + [#1605](https://github.com/math-comp/math-comp/pull/1605) Short but might be important, could we write what's the status on this ?
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
     * provided Florent attends
   + [#1647](https://github.com/math-comp/math-comp/pull/1647)
@@ -59,5 +53,3 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - pick a chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
-
-
