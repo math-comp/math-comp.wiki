@@ -40,12 +40,15 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#1654](https://github.com/math-comp/math-comp/pull/1654) (quotient of left modules)
     * This is a first step towards merging [Tensor spaces](https://github.com/math-comp/analysis/pull/1970)
   + [#1657](https://github.com/math-comp/math-comp/pull/1657) (using preorder for intervals)
-  + [#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
-  + [#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
-    * related to [#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
-  + [#2086](https://github.com/math-comp/analysis/pull/2086) (Rintegral_gt0)
+  + [analysis#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
+  + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
+    * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
+  + [analysis#2086](https://github.com/math-comp/analysis/pull/2086) (Rintegral_gt0)
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
-    * to include lemmas such as [these][https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497]
+    * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
+  + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
+    * There are still some rough edges, but it's done, and it compiles. We can get rid of `freeg.v`.
+    * It likely breaks CoqEAL, Rocq-Combi, and CAD (not tested).
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
