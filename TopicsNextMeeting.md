@@ -47,7 +47,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
     * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
   + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
-    * There are still some rough edges, but it's done, and it compiles. We can get rid of `freeg.v`.
+    * There are still some rough edges, but it's done, and it compiles. We can probably get rid of `freeg.v`, though it was used by [elliptic-curves-ssr](https://github.com/strub/elliptic-curves-ssr/blob/e736f1581d81c902bf56c7320e65ae28725a3cfd/src/ecgroup.v#L13).
     * It likely breaks CoqEAL, Rocq-Combi, and CAD (not tested).
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
