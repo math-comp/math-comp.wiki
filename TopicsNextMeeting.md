@@ -28,6 +28,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
 - [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
   + TODO
+- Decoupling norm codomain types
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
