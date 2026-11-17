@@ -38,7 +38,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
   > Human understanding, accountability, and sustainable development practices remain essential.
   
-  Compared to the Rocq prover CoC we may want to add the following:
+  Compared to the Rocq prover AI policy we may want to add the following:
   > - If you translate a math-comp project, you are required to cite the original authors as the main authors of the development and you need their explicit consent to redistribute the code.
   > - Moreover, if you extend a translated development, you are required to translate back your extensions.
 
