@@ -67,6 +67,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
     * There are still some rough edges, but it's done, and it compiles. `freeg.v` is no longer needed.
     * It also eliminates the dependency on Bigenough, although the proofs are no longer written in the spirit of Bigenough. A smarter bigop mechanism that automatically infers the range from the body could further improve the situation.
+    * The [porting of CoqEAL](https://github.com/rocq-community/coqeal/pull/128) is in progress.
   + [multinomials#139](https://github.com/math-comp/multinomials/pull/139) The evaluation function `mmap` in `monalg.v` should be generalised, but it's unclear how to do so.
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
