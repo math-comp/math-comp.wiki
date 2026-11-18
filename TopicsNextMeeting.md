@@ -25,6 +25,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
+- CI red again :(
 - (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
   Proposal
   > As in Rocq and its satellite projects, AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
