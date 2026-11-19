@@ -72,7 +72,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [multinomials#139](https://github.com/math-comp/multinomials/pull/139) The evaluation function `mmap` in `monalg.v` should be generalised, but it's unclear how to do so.
   + [#1677](https://github.com/math-comp/math-comp/pull/1677): Replace `Fact` with `Let`
     * It doesn't seem to work for a non-negligible number of `Fact`s.
-    * Shall we try to replace `Fact` with `Definition` (for `key`, `lock`, `display`, etc.) or `Local Fact` instead? Using `Local Fact` can be a transition phase; we can later try to replace it with `Let` again.
+    * Shall we try to replace `Fact` with `Definition` (for `key`, `lock`, `display`, etc.) or `Local Fact` (for the rest) instead? Using `Local Fact` can be a transition phase; we can later try to replace it with `Let` again.
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
