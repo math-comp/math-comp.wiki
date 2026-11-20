@@ -72,7 +72,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [multinomials#139](https://github.com/math-comp/multinomials/pull/139) The evaluation function `mmap` in `monalg.v` should be generalised, but it's unclear how to do so.
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
     * [Replacing them with `Let`](https://github.com/math-comp/math-comp/pull/1677) was not very successful.
-    * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `rat.fracqMM` instead of `fracqMM`.
+    * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
