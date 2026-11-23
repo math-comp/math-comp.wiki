@@ -47,7 +47,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
     * provided Florent attends
-  + [#1647](https://github.com/math-comp/math-comp/pull/1647)
   + [#1623](https://github.com/math-comp/math-comp/pull/1623) and [#1616](https://github.com/math-comp/math-comp/pull/1616)
   + "That's enough! The end is near." ^_^ [#1656](https://github.com/math-comp/math-comp/pull/1656) (start port of `near` to MathComp)
     * real-closed PR: [#93](https://github.com/math-comp/real-closed/pull/93)
