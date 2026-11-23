@@ -4,7 +4,7 @@
 
 ## Time:
 
-- France CEST(UTC + 2) 14:00
+- France CET(UTC + 1) 14:00
 - Japan JST 22:00 (when winter time in France)
 
 ## How to join
@@ -13,7 +13,7 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 
 (if the meeting has not started yet, please wait a few minutes)
 
-## 2026-11-17 meeting
+## 2026-12-07 meeting
 
 - *Chair*: leading the meeting, to be decided at each meeting for the next one, should send the reminder or cancel if no topics
   + by default: Cyril
@@ -25,8 +25,6 @@ https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
-- CI red again :(
-  + An attempt to fix Apery: https://github.com/rocq-community/apery/pull/45
 - (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
   Proposal
   > As in Rocq and its satellite projects, AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
@@ -45,10 +43,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   > - Moreover, if you extend a translated development, you are required to translate back your extensions.
 
 
-- [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
-  + TODO
-- Porting real-closed to math-comp
-- Decoupling norm codomain types, elpi trouble (https://github.com/LPCIC/coq-elpi/issues/1132)
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
