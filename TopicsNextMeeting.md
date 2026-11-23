@@ -47,6 +47,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - [Bits](https://github.com/rocq-community/bits) and [Apery](https://github.com/rocq-community/apery) still depend on Algebra Tactics, but they shouldn't. Who will do the porting?
   + TODO
+- Porting real-closed to math-comp
 - Decoupling norm codomain types, elpi trouble (https://github.com/LPCIC/coq-elpi/issues/1132)
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
