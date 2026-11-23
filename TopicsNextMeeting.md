@@ -26,6 +26,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 
 - pick a secretary
 - CI red again :(
+  + An attempt to fix Apery: https://github.com/rocq-community/apery/pull/45
 - (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
   Proposal
   > As in Rocq and its satellite projects, AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
