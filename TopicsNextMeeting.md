@@ -64,7 +64,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [analysis#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
   + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
-  + [analysis#2086](https://github.com/math-comp/analysis/pull/2086) (Rintegral_gt0)
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
     * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
   + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
