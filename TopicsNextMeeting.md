@@ -57,6 +57,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
     * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
+  + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
   + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
     * There are still some rough edges, but it's done, and it compiles. `freeg.v` is no longer needed.
     * It also eliminates the dependency on Bigenough, although the proofs are no longer written in the spirit of Bigenough. A smarter bigop mechanism that automatically infers the range from the body could further improve the situation.
@@ -70,7 +71,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
-- MathComp sharing day on Nov. 30th?
 - pick a chair for next meeting
 
 ~~- any sensible way to introduce a disjoint union "operator"? (Re: https://github.com/math-comp/analysis/issues/1914)~~
