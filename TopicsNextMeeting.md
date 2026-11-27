@@ -66,8 +66,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
     * [Replacing them with `Let`](https://github.com/math-comp/math-comp/pull/1677) was not very successful.
     * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
-  + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numdomain.v`
-    * This PR uses `Local Fact` suggested above to get rid of the `Num.Internals` module.
   + [#1697](https://github.com/math-comp/math-comp/pull/1697) Sub commutative (semi)algebras (`subComSemiAlgType`, `subComNzSemiAlgType`, `subComAlgType`, and `subComNzAlgType`)
   + [#1693](https://github.com/math-comp/math-comp/pull/1693) Unit semiring, semi-integral domain, and semifield
     * This PR breaks Algebra Tactics and `algebra/*_tactic.v` and may make Apery more difficult to port.
