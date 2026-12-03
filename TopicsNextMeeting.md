@@ -61,7 +61,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * There are still some rough edges, but it's done, and it compiles. `freeg.v` is no longer needed.
     * It also eliminates the dependency on Bigenough, although the proofs are no longer written in the spirit of Bigenough. A smarter bigop mechanism that automatically infers the range from the body could further improve the situation.
     * The [porting of CoqEAL](https://github.com/rocq-community/coqeal/pull/128) is in progress.
-  + [multinomials#139](https://github.com/math-comp/multinomials/pull/139) The evaluation function `mmap` in `monalg.v` should be generalised, but it's unclear how to do so.
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
     * [Replacing them with `Let`](https://github.com/math-comp/math-comp/pull/1677) was not very successful.
     * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
