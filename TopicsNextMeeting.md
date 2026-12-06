@@ -57,10 +57,10 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
     * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
   + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
-  + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
-    * There are still some rough edges, but it's done, and it compiles. `freeg.v` is no longer needed.
-    * It also eliminates the dependency on Bigenough, although the proofs are no longer written in the spirit of Bigenough. A smarter bigop mechanism that automatically infers the range from the body could further improve the situation.
-    * The [porting of CoqEAL](https://github.com/rocq-community/coqeal/pull/128) is in progress.
+  + [#1675](https://github.com/math-comp/math-comp/pull/1675) Add some Archimedean lemmas and deprecate `truncEfloor`
+    * Input is needed for addressing some naming issues.
+  + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numeric_hierarchy/`
+  + [#1705](https://github.com/math-comp/math-comp/pull/1705) Generalise `BSide_min` and `BSide_max` to `preorderType`
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
     * [Replacing them with `Let`](https://github.com/math-comp/math-comp/pull/1677) was not very successful.
     * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
