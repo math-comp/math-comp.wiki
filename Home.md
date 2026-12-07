@@ -61,6 +61,7 @@ Please update this page if you change the name of the meeting. You can use the `
 
 The meetings were online unless specified otherwise.
 - 2026
+  + [[2026-12-07|https://github.com/math-comp/math-comp/wiki/Minutes%E2%80%902026%E2%80%9012%E2%80%9007]]
   + [[2026-11-23|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9011%E2%80%9023]]
   + [[2026-11-10|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9011%E2%80%9010]]
   + [[2026-10-23|https://github.com/math-comp/math-comp/wiki/Minutes-2026%E2%80%9010%E2%80%9023]]
