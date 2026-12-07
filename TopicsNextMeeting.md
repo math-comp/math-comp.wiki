@@ -27,7 +27,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
 - pick a secretary
 - (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
   Proposal
-  > As in Rocq and its satellite projects, AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
+  > As in [Rocq and its satellite projects](https://rocq-prover.org/policies/ai-policy), AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
   > - Understand what you submit. You must review, understand, and be able to explain every contribution, including AI-assisted code, proofs, documentation, and reviews. We want to keep the project in the hands of humans.
   > - Respect reviewers’ time. Submit focused, tested changes with concise explanations. Avoid bulk-generated PRs and walls of generated text. Maintainers may decline contributions whose review cost outweighs their value.
   > - Be transparent. Disclose how you used an AI, not which agent or model you used.
