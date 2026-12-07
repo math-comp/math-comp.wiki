@@ -40,7 +40,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   
   Compared to the Rocq prover AI policy we may want to add the following:
   > - If you translate a math-comp project, you are required to cite the original authors as the main authors of the development and you need their explicit consent to redistribute the code.
-  > - Moreover, if you extend a translated development from a math-comp project, you are required to translate back your extensions to the given math-comp project.
+  > - Moreover, if you extend a translated development from a math-comp project, you are expected to translate back your extensions to the given math-comp project.
 
 - [Manifest](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/Proposal.3A.20a.20manifest.20for.20the.20Mathematical.20Components.20project/with/645567410) proposal
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
