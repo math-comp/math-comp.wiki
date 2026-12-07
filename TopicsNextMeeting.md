@@ -9,7 +9,9 @@
 
 ## How to join
 
-https://rendez-vous.renater.fr/zw4q6-f243e-tsmlq
+- **Web link:** https://visio.numerique.gouv.fr/rdv-math-cmp
+- **Sip terminal:** sip:3.1846496065@rdv.visio.renater.fr
+
 
 (if the meeting has not started yet, please wait a few minutes)
 
