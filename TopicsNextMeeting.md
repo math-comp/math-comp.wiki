@@ -56,7 +56,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
   + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
   + [#1675](https://github.com/math-comp/math-comp/pull/1675) Add some Archimedean lemmas and deprecate `truncEfloor`
-    * Input is needed for addressing some naming issues.
+    * Input is needed on a naming issue: `floor_default` or `floorNreal`.
   + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numeric_hierarchy/`
   + [#1705](https://github.com/math-comp/math-comp/pull/1705) Generalise `BSide_min` and `BSide_max` to `preorderType`
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
