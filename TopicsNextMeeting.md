@@ -42,7 +42,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   > - If you translate a math-comp project, you are required to cite the original authors as the main authors of the development and you need their explicit consent to redistribute the code.
   > - Moreover, if you extend a translated development, you are required to translate back your extensions.
 
-
+- [Manifest](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/Proposal.3A.20a.20manifest.20for.20the.20Mathematical.20Components.20project/with/645567410) proposal
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
@@ -54,8 +54,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [analysis#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
   + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
-  + creation of an `algebra_classical` file in `classical` in mathcomp-analysis
-    * to include lemmas such as [these](https://github.com/mkerjean/analysis/blob/9a5c52b71659f859ee890beb8f63e853757ed51e/theories/functional_analysis/hahn_banach_theorem.v#L497)
   + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
   + [#1675](https://github.com/math-comp/math-comp/pull/1675) Add some Archimedean lemmas and deprecate `truncEfloor`
     * Input is needed for addressing some naming issues.
