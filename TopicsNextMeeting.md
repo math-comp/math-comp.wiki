@@ -31,7 +31,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   > - Understand what you submit. You must review, understand, and be able to explain every contribution, including AI-assisted code, proofs, documentation, and reviews. We want to keep the project in the hands of humans.
   > - Respect reviewers’ time. Submit focused, tested changes with concise explanations. Avoid bulk-generated PRs and walls of generated text. Maintainers may decline contributions whose review cost outweighs their value.
   > - Be transparent. Disclose how you used an AI, not which agent or model you used.
-  > - Respect legal obligations. Do due diligence to ensure that your AI-generated code is not reproducing / directly derived from an existing code (or that its licensing terms are respected) and that you are allowed to include it in the Rocq project under its own licensing terms.  Do not submit generated material whose origin or right to reuse is uncertain.
+  > - Respect legal obligations. Do due diligence to ensure that your AI-generated code is not reproducing / directly derived from an existing code (or that its licensing terms are respected) and that you are allowed to include it in the math-comp project under its own licensing terms.  Do not submit generated material whose origin or right to reuse is uncertain.
   > - Consider environmental costs. Use AI deliberately and proportionately. Increased output is not a goal in itself; prioritize useful, maintainable work over volume.
 
   > Satellite projects may adapt these guidelines to their maintenance capacity and technical needs.
@@ -40,7 +40,7 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   
   Compared to the Rocq prover AI policy we may want to add the following:
   > - If you translate a math-comp project, you are required to cite the original authors as the main authors of the development and you need their explicit consent to redistribute the code.
-  > - Moreover, if you extend a translated development, you are required to translate back your extensions.
+  > - Moreover, if you extend a translated development from a math-comp project, you are required to translate back your extensions to the given math-comp project.
 
 - [Manifest](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/Proposal.3A.20a.20manifest.20for.20the.20Mathematical.20Components.20project/with/645567410) proposal
 - Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
