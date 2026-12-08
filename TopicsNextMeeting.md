@@ -53,12 +53,9 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + "That's enough! The end is near." ^_^ [#1656](https://github.com/math-comp/math-comp/pull/1656) (start port of `near` to MathComp)
     * real-closed PR: [#93](https://github.com/math-comp/real-closed/pull/93)
     * related MathComp issue: [#1655](https://github.com/math-comp/math-comp/issues/1655)
-  + [analysis#2094](https://github.com/math-comp/analysis/pull/2094) (`open_nbhs`)
   + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
   + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
-  + [#1675](https://github.com/math-comp/math-comp/pull/1675) Add some Archimedean lemmas and deprecate `truncEfloor`
-    * Input is needed on a naming issue: `floor_default` or `floorNreal`.
   + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numeric_hierarchy/`
   + [#1705](https://github.com/math-comp/math-comp/pull/1705) Generalise `BSide_min` and `BSide_max` to `preorderType`
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
