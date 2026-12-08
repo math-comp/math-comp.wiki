@@ -27,25 +27,6 @@
 The topics of the next MathComp meeting are taken from this list. Please append your topic:
 
 - pick a secretary
-- (cont'd from last meeting) list our needs and limits w.r.t. AI (in particular to help with future PRs)
-  Proposal
-  > Human understanding, accountability, and sustainable development practices remain essential.
-
-  > As in [Rocq and its satellite projects](https://rocq-prover.org/policies/ai-policy), AI assistance is permitted in math-comp projects. Contributors and maintainers remain responsible for their work:
-  > - Understand what you submit. You must review, understand, and be able to explain every contribution, including AI-assisted code, proofs, documentation, and reviews. We want to keep the project in the hands of humans.
-  > - Respect reviewers’ time. Submit focused, tested changes with concise explanations. Avoid bulk-generated PRs and walls of generated text. Maintainers may decline contributions whose review cost outweighs their value.
-  > - Be transparent. Disclose how you used an AI, not which agent or model you used.
-  > - Respect legal obligations. Do due diligence to ensure that your AI-generated code is not reproducing / directly derived from an existing code (or that its licensing terms are respected) and that you are allowed to include it in the math-comp project under its own licensing terms.  Do not submit generated material whose origin or right to reuse is uncertain.
-  > - Consider environmental costs. Use AI deliberately and proportionately. Increased output is not a goal in itself; prioritize useful, maintainable work over volume.
-
-
-  
-  Compared to the Rocq prover AI policy we may want to add the following:
-  > - If you translate a math-comp project, you are required to cite the original authors as the main authors of the development and you need their explicit consent to redistribute the code.
-  > - Moreover, if you extend a translated development from a math-comp project, you are expected to translate back your extensions to the given math-comp project.
-
-- [Manifest](https://rocq-prover.zulipchat.com/#narrow/channel/283123-math-comp-private/topic/Proposal.3A.20a.20manifest.20for.20the.20Mathematical.20Components.20project/with/645567410) proposal
-- Analysis: rework/replace `PseudoMetric` with an actual pseudometric?
 - PR triage
   + [#1627](https://github.com/math-comp/math-comp/pull/1627)
     * provided Florent attends
@@ -55,7 +36,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * related MathComp issue: [#1655](https://github.com/math-comp/math-comp/issues/1655)
   + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
-  + [#1631](https://github.com/math-comp/math-comp/pull/1631) preorder for sum
   + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numeric_hierarchy/`
   + [#1705](https://github.com/math-comp/math-comp/pull/1705) Generalise `BSide_min` and `BSide_max` to `preorderType`
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
