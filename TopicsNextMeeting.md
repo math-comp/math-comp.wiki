@@ -48,6 +48,13 @@ The topics of the next MathComp meeting are taken from this list. Please append 
   + [#1696](https://github.com/math-comp/math-comp/pull/1696) Add missing quotient (semi)ring and (semi)module structures
     * The construction in `Module Quotient` seems to be specific to the case where we have `-%R`. Is there any "semi" equivalent of the construction?
     * [#1693](https://github.com/math-comp/math-comp/pull/1693) is needed for adding `unitSemiRingQuotType`, `semiIdomainQuotType`, and `semiFieldQuotType`.
+  + [multinomials#145](https://github.com/math-comp/multinomials/pull/145) Structures of scale functions and more general evaluation function
+    * It introduces new structures of scale functions of type `U -> V -> V` (like `GRing.Scale.law`), and uses them to redefine `mmap` (the evaluation function of multinomials) in a more general way.
+    * These structures should be moved to `rings_modules_and_algebras.v`. However, it's unclear whether we should keep the existing `preLaw`, `semiLaw`, and `law` or not.
+  + [multinomials#116](https://github.com/math-comp/multinomials/pull/116) Replace the infrastructure of `mpoly` with `monalg`
+    * There are still some rough edges, but it's done, and it compiles. `freeg.v` is no longer needed.
+    * It also eliminates the dependency on Bigenough, although the proofs are no longer written in the spirit of Bigenough. A smarter bigop mechanism that automatically infers the range from the body could further improve the situation.
+    * The [porting of CoqEAL](https://github.com/rocq-community/coqeal/pull/128) is in progress.
 - bullet, indentation, controlling number of resulting goals... (again)
 - rewrite syntax for goal selection? (rewrite only main goal, all but main goal,...)
 - change the link for the visio (renater's service being discontinued next December)
