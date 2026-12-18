@@ -36,7 +36,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * related MathComp issue: [#1655](https://github.com/math-comp/math-comp/issues/1655)
   + [analysis#1720](https://github.com/math-comp/analysis/pull/1720) (Mertens theorems)
     * related to [analysis#2163](https://github.com/math-comp/analysis/pull/2163) (`number_theory` subdir)
-  + [#1689](https://github.com/math-comp/math-comp/pull/1689) Cleanup `numeric_hierarchy/`
   + [#1679](https://github.com/math-comp/math-comp/pull/1679) Replace `Fact` with `Local Fact` (for internal lemmas) or `Definition` (for `key`, `lock`, `display`, etc.)
     * [Replacing them with `Let`](https://github.com/math-comp/math-comp/pull/1677) was not very successful.
     * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
