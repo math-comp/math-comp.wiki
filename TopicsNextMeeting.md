@@ -41,8 +41,6 @@ The topics of the next MathComp meeting are taken from this list. Please append 
     * `Local Fact` seems good enough for preventing users from accidentally using internal lemmas; they would no longer appear in `Search` (not tested), and their names become longer, e.g., `fracqMM` becomes `rat.fracqMM`.
   + [#1697](https://github.com/math-comp/math-comp/pull/1697) Sub commutative (semi)algebras (`subComSemiAlgType`, `subComNzSemiAlgType`, `subComAlgType`, and `subComNzAlgType`)
   + [#1693](https://github.com/math-comp/math-comp/pull/1693) Unit semiring, semi-integral domain, and semifield
-    * This PR breaks Algebra Tactics and `algebra/*_tactic.v` and may make Apery more difficult to port.
-    * [#1697](https://github.com/math-comp/math-comp/pull/1697) is needed for completing the sub (semi)algebra hierarchy.
   + [#1696](https://github.com/math-comp/math-comp/pull/1696) Add missing quotient (semi)ring and (semi)module structures
     * The construction in `Module Quotient` seems to be specific to the case where we have `-%R`. Is there any "semi" equivalent of the construction?
     * [#1693](https://github.com/math-comp/math-comp/pull/1693) is needed for adding `unitSemiRingQuotType`, `semiIdomainQuotType`, and `semiFieldQuotType`.
